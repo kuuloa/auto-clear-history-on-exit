@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "關閉 Chrome 時清除歷史記錄和所選瀏覽資料，未完成時於下次啟動時自動重試。"
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "已啟用"
+  },
+  "pauseBtn": {
+    "message": "暫停"
+  },
+  "pause30": {
+    "message": "30 分鐘"
+  },
+  "pause60": {
+    "message": "1 小時"
+  },
+  "pauseToday": {
+    "message": "今天剩餘時間"
+  },
+  "pauseManual": {
+    "message": "直到手動恢復"
+  },
+  "pausedUntil": {
+    "message": "已暫停（至 $TIME$）",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "已暫停（手動恢復）"
+  },
+  "resumeBtn": {
+    "message": "恢復"
+  },
+  "tabBasic": {
+    "message": "設定"
+  },
+  "tabExclude": {
+    "message": "保持登入"
+  },
+  "tabFaq": {
+    "message": "常見問題"
+  },
+  "sectionPreset": {
+    "message": "清理模式"
+  },
+  "presetSafeTitle": {
+    "message": "安全：僅歷史記錄"
+  },
+  "presetSafeDesc": {
+    "message": "預設模式，較不影響登入狀態"
+  },
+  "presetStandardTitle": {
+    "message": "標準：歷史記錄與快取"
+  },
+  "presetStandardDesc": {
+    "message": "適合日常瀏覽的輕度清理"
+  },
+  "presetStrongTitle": {
+    "message": "完整：包含 Cookie 與儲存空間"
+  },
+  "presetStrongDesc": {
+    "message": "會登出 Google 等網站，可能暫停同步"
+  },
+  "sectionDataToClear": {
+    "message": "關閉時清除的資料"
+  },
+  "browsingHistory": {
+    "message": "瀏覽記錄"
+  },
+  "cache": {
+    "message": "快取"
+  },
+  "cookies": {
+    "message": "Cookie"
+  },
+  "cookieSyncWarning": {
+    "message": "會登出 Google 等網站，並可能暫停 Chrome 同步。不會從 Chrome 個人資料中移除帳戶。"
+  },
+  "downloadHistory": {
+    "message": "下載記錄"
+  },
+  "formData": {
+    "message": "表單資料"
+  },
+  "localStorage": {
+    "message": "本機儲存空間"
+  },
+  "sectionExclude": {
+    "message": "保持登入的網站（保留 Cookie）"
+  },
+  "keepLoginNote": {
+    "message": "清除 Cookie 時，這些網域的 Cookie 不會被刪除。"
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "例如 google.com"
+  },
+  "addBtn": {
+    "message": "新增"
+  },
+  "emptyExclude": {
+    "message": "尚未新增保持登入的網站"
+  },
+  "clearNow": {
+    "message": "立即清除"
+  },
+  "clearing": {
+    "message": "正在清除…"
+  },
+  "cleared": {
+    "message": "已清除！"
+  },
+  "presetApplied": {
+    "message": "清理模式已更新"
+  },
+  "keepAdded": {
+    "message": "已新增至保持登入清單"
+  },
+  "keepAlreadyAdded": {
+    "message": "已新增"
+  },
+  "invalidDomain": {
+    "message": "請輸入有效的網域"
+  },
+  "clearFailed": {
+    "message": "清除失敗"
+  },
+  "footerMsg": {
+    "message": "關閉最後一個視窗時清理；若中斷，將於下次啟動時重試。"
+  },
+  "settingsReviewLink": {
+    "message": "撰寫評論（選填）"
+  },
+  "settingsReviewNote": {
+    "message": "在 Chrome 線上應用程式商店分享使用體驗。歡迎所有意見。"
+  },
+  "confirmCookiesEnable": {
+    "message": "清除 Cookie 會登出保持登入清單以外的網站。若包含 Google Cookie，Chrome 同步可能暫停。是否啟用？"
+  },
+  "confirmCookiesClear": {
+    "message": "將刪除保持登入清單以外的 Cookie。這會登出 Google 等網站，並可能暫停 Chrome 同步。是否繼續？"
+  },
+  "confirmStrongPreset": {
+    "message": "完整模式會清除歷史記錄、快取、Cookie、下載記錄、表單資料和本機儲存空間。會登出 Google 等網站，並可能暫停 Chrome 同步。是否繼續？"
+  },
+  "notifExit": {
+    "message": "已於關閉時清除"
+  },
+  "notifStartup": {
+    "message": "已於啟動時完成上次清理"
+  },
+  "notifManual": {
+    "message": "已手動清除"
+  },
+  "notifAuto": {
+    "message": "已自動清除"
+  },
+  "notifDeleted": {
+    "message": "已刪除：$TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "尚無清理記錄"
+  },
+  "lastClearEmptyDetail": {
+    "message": "關閉最後一個視窗時清理，若中斷則於下次啟動時重試。"
+  },
+  "lastClearTitle": {
+    "message": "上次清理：$TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / 已刪除：$TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "上次清理失敗：$TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "未完成的資料將於下次啟動時重試。請檢查設定或使用「立即清除」。"
+  },
+  "onboardingTitle": {
+    "message": "從安全設定開始"
+  },
+  "onboardingSafe": {
+    "message": "預設僅清除瀏覽記錄。"
+  },
+  "onboardingCookies": {
+    "message": "若要登出網站，請啟用 Cookie（預設關閉）。"
+  },
+  "onboardingGoogle": {
+    "message": "刪除 Google Cookie 可能暫停 Chrome 同步。"
+  },
+  "onboardingDone": {
+    "message": "使用此設定"
+  },
+  "onboardingKeepLogins": {
+    "message": "設定保持登入清單"
+  },
+  "privacyPromise": {
+    "message": "隱私權：不儲存或傳送瀏覽網址。設定僅儲存在此瀏覽器中。"
+  },
+  "sectionFaq": {
+    "message": "常見問題"
+  },
+  "faqMacQ": {
+    "message": "在 macOS 上關閉視窗會觸發清理嗎？"
+  },
+  "faqMacA": {
+    "message": "通常會在關閉最後一個視窗時開始清理。若 Chrome 在完成前結束或被強制結束，將於下次啟動時重試。"
+  },
+  "faqGoogleQ": {
+    "message": "清除 Cookie 會登出 Google 嗎？"
+  },
+  "faqGoogleA": {
+    "message": "會，除非 Google 在保持登入清單中。這會清除 Google 網頁工作階段，並可能暫停 Chrome 同步，但不會從 Chrome 個人資料中移除帳戶。"
+  },
+  "faqAccountHistoryQ": {
+    "message": "會刪除 Google 帳戶的搜尋記錄嗎？"
+  },
+  "faqAccountHistoryA": {
+    "message": "不會。僅清除 Chrome 本機歷史記錄。Google 儲存的記錄需在「網路和應用程式活動」中另外管理。"
+  },
+  "faqCookieQ": {
+    "message": "清除 Cookie 會如何？"
+  },
+  "faqCookieA": {
+    "message": "此選項預設關閉。啟用後會登出許多網站。請先將要保留的網站加入保持登入清單。"
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "分享使用體驗"
+  },
+  "reviewPromptTitle": {
+    "message": "願意分享 Auto Clear History 的使用體驗嗎？"
+  },
+  "reviewPromptBody": {
+    "message": "可以在 Chrome 線上應用程式商店公開評論，或透過電子郵件私下提供意見。歡迎正面回饋與改善建議。"
+  },
+  "reviewPromptReview": {
+    "message": "撰寫評論"
+  },
+  "reviewPromptFeedback": {
+    "message": "寄送意見"
+  },
+  "reviewPromptLater": {
+    "message": "稍後"
+  },
+  "reviewPromptDismiss": {
+    "message": "不再顯示"
+  },
+  "feedbackEmailBody": {
+    "message": "您好，Kuuloa：\n\n我對 Auto Clear History on Exit 有以下意見：\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "此問卷不會自動傳送任何內容。您的選擇僅儲存在此瀏覽器中。"
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History - 已完成"
+  },
+  "desktopNotifExitTitle": {
+    "message": "瀏覽資料已清除"
+  },
+  "desktopNotifExit": {
+    "message": "Chrome 關閉時"
+  },
+  "desktopNotifStartup": {
+    "message": "已於啟動時完成上次清理"
+  },
+  "desktopNotifManual": {
+    "message": "手動"
+  },
+  "desktopNotifSettings": {
+    "message": "開啟設定"
+  },
+  "desktopNotifExitBody": {
+    "message": "已於關閉 Chrome 時完成清理（$TIME$）。點擊開啟設定。",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "已刪除：$TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "清理：$TRIGGER$（$TIME$）：\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "上次工作階段資料已清除"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "資料已於上次關閉 Chrome 時清除（$TIME$）。僅此通知延遲顯示。",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "未能確認上次結束時是否完成。本次啟動時已完成清理（$TIME$）。",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "刪除結果"
+  },
+  "serviceTemplates": {
+    "message": "選擇要保護的服務"
+  },
+  "serviceTemplatesNote": {
+    "message": "這些是設定範本，不代表已驗證登入狀態。請在清理後檢查登入。組織的單一登入可能需要加入其他網站。"
+  },
+  "serviceGoogleNote": {
+    "message": "保護範圍包含整個 google.com 的 Cookie。網站儲存空間僅保護下列位址。"
+  },
+  "serviceGitHubNote": {
+    "message": "包含 GitHub 和 Gist。企業網域和外部登入服務需另外加入。"
+  },
+  "protectionScope": {
+    "message": "查看保護範圍"
+  },
+  "protectSiteData": {
+    "message": "同時保護快取和本機儲存空間"
+  },
+  "protectSiteDataNote": {
+    "message": "適用於已選擇刪除的資料類型。受保護網站的瀏覽紀錄仍會刪除。原有的僅保護 Cookie 設定在儲存前不會改變。"
+  },
+  "customOrigins": {
+    "message": "加入其他登入網站"
+  },
+  "customOriginNote": {
+    "message": "僅儲存通訊協定、主機名稱和連接埠。請逐一加入子網域；不儲存路徑和查詢參數。"
+  },
+  "legacyCookieSites": {
+    "message": "網域清單與現有設定"
+  },
+  "removeProtection": {
+    "message": "移除 $SITE$",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "移除不支援的服務設定"
+  },
+  "reviewChanges": {
+    "message": "查看變更"
+  },
+  "discardChanges": {
+    "message": "捨棄變更"
+  },
+  "changesDiscarded": {
+    "message": "已還原儲存的設定"
+  },
+  "unsavedChanges": {
+    "message": "變更尚未儲存。自動清理仍使用已儲存的設定。"
+  },
+  "settingsSaved": {
+    "message": "設定已儲存，未刪除任何資料。"
+  },
+  "settingsChanged": {
+    "message": "已儲存的設定有所變更。請捨棄目前的草稿，查看最新設定後繼續。"
+  },
+  "previewSaveTitle": {
+    "message": "儲存前確認設定"
+  },
+  "previewClearTitle": {
+    "message": "確認本次清理"
+  },
+  "previewDelete": {
+    "message": "刪除"
+  },
+  "previewKeep": {
+    "message": "保留"
+  },
+  "previewAllTime": {
+    "message": "時間範圍：不限時間"
+  },
+  "previewAllSites": {
+    "message": "所有網站"
+  },
+  "previewExceptProtected": {
+    "message": "受保護網站除外"
+  },
+  "previewNoTargets": {
+    "message": "未選取資料類型"
+  },
+  "previewProtectedTypes": {
+    "message": "受保護網站：$TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "儲存設定不會執行清理。新設定將於下次清理時生效。"
+  },
+  "confirmSave": {
+    "message": "儲存設定"
+  },
+  "confirmClear": {
+    "message": "依此設定刪除"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "部分保護設定無效。修正前不會刪除 Cookie、快取和本機儲存空間。請檢查服務、網域和位址清單。"
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "Cookie 已受保護，但選取的快取或本機儲存空間仍會被刪除，可能影響登入。請擴大保護範圍或變更刪除的資料類型。"
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "網站儲存空間僅保護指定的完整來源位址，不自動包含所有子網域。Cookie 可能依整個可註冊網域進行保護。"
+  },
+  "fixProtection": {
+    "message": "擴大保護範圍並查看"
+  },
+  "reportCompleted": {
+    "message": "清理作業已完成"
+  },
+  "reportPartial": {
+    "message": "部分清理作業未完成"
+  },
+  "reportFailed": {
+    "message": "清理失敗"
+  },
+  "reportBlocked": {
+    "message": "因保護設定問題略過清理"
+  },
+  "reportUnknown": {
+    "message": "無法確認是否完成"
+  },
+  "reportRunning": {
+    "message": "正在清理"
+  },
+  "reportRetry": {
+    "message": "啟動時重試"
+  },
+  "reportNotChecked": {
+    "message": "結果顯示 Chrome 的處理回應，未獨立檢查是否仍有殘留資料。登入檢查由您自行確認。"
+  },
+  "reportProtectionApplied": {
+    "message": "已套用保護排除規則"
+  },
+  "reportSiteProtection": {
+    "message": "保護設定：Cookie、快取和本機儲存空間。請查看各類型的處理結果。"
+  },
+  "reportCookieProtection": {
+    "message": "保護設定：僅 Cookie。請查看各類型的處理結果。"
+  },
+  "reportPrivacy": {
+    "message": "詳細報告僅儲存在此裝置，最多保留 20 次、7 天。不記錄瀏覽過的網址、頁面標題或 Cookie 值。"
+  },
+  "resultCompleted": {
+    "message": "Chrome 已回報處理完成"
+  },
+  "resultFailed": {
+    "message": "Chrome 未回報處理成功"
+  },
+  "resultBlocked": {
+    "message": "未執行：保護設定無效"
+  },
+  "loginCheckTitle": {
+    "message": "檢查登入狀態"
+  },
+  "openService": {
+    "message": "開啟 $SERVICE$",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "我仍維持登入"
+  },
+  "loginSignedOut": {
+    "message": "我已被登出"
+  },
+  "loginNotChecked": {
+    "message": "尚未檢查登入狀態"
+  },
+  "loginUserKept": {
+    "message": "您已確認：登入維持"
+  },
+  "loginUserSignedOut": {
+    "message": "您已回報：已登出"
+  },
+  "loginTroubleshoot": {
+    "message": "請檢查相關登入網站、組織單一登入、其他清理工具、Chrome 結束設定及工作階段是否到期。可在登入保護中加入缺少的位址。"
+  },
+  "reportChangedSettings": {
+    "message": "本次清理後設定已變更。請使用新設定執行清理，再記錄登入檢查結果。"
+  },
+  "sectionNotifications": {
+    "message": "通知"
+  },
+  "notificationModeLabel": {
+    "message": "自動清除後"
+  },
+  "notificationModeAuto": {
+    "message": "僅前 3 次"
+  },
+  "notificationModeAlways": {
+    "message": "每次"
+  },
+  "notificationModeOff": {
+    "message": "關閉"
+  },
+  "notificationModeNote": {
+    "message": "通知會自動關閉。你隨時可以在「刪除結果」分頁查看結果。"
+  },
+  "notificationModeSaved": {
+    "message": "已儲存通知設定"
+  },
+  "desktopNotifAutoLast": {
+    "message": "這是最後一則自動清除通知。你可以在設定中重新開啟。"
+  }
+}

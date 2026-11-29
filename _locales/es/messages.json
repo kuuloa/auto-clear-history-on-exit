@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Borra el historial de Chrome y los datos que elijas al cerrar. Si la limpieza se interrumpe, se reintenta al iniciar."
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "Activado"
+  },
+  "pauseBtn": {
+    "message": "Pausar"
+  },
+  "pause30": {
+    "message": "30 min"
+  },
+  "pause60": {
+    "message": "1 hora"
+  },
+  "pauseToday": {
+    "message": "Resto del día"
+  },
+  "pauseManual": {
+    "message": "Hasta reanudar"
+  },
+  "pausedUntil": {
+    "message": "En pausa (hasta las $TIME$)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "En pausa (reanudación manual)"
+  },
+  "resumeBtn": {
+    "message": "Reanudar"
+  },
+  "tabBasic": {
+    "message": "Ajustes"
+  },
+  "tabExclude": {
+    "message": "Conservar sesión"
+  },
+  "tabFaq": {
+    "message": "Preguntas"
+  },
+  "sectionPreset": {
+    "message": "Modo de borrado"
+  },
+  "presetSafeTitle": {
+    "message": "Seguro: solo historial"
+  },
+  "presetSafeDesc": {
+    "message": "Modo predeterminado que ayuda a mantener tus sesiones"
+  },
+  "presetStandardTitle": {
+    "message": "Estándar: historial y caché"
+  },
+  "presetStandardDesc": {
+    "message": "Limpieza ligera para la navegación diaria"
+  },
+  "presetStrongTitle": {
+    "message": "Completo: también cookies y almacenamiento"
+  },
+  "presetStrongDesc": {
+    "message": "Cierra sesiones, incluida Google; puede pausar la sincronización"
+  },
+  "sectionDataToClear": {
+    "message": "Datos que se borran al cerrar"
+  },
+  "browsingHistory": {
+    "message": "Historial de navegación"
+  },
+  "cache": {
+    "message": "Caché"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookieSyncWarning": {
+    "message": "Cierra las sesiones de sitios web, incluida Google, y puede pausar la sincronización de Chrome. No elimina la cuenta de tu perfil de Chrome."
+  },
+  "downloadHistory": {
+    "message": "Historial de descargas"
+  },
+  "formData": {
+    "message": "Datos de formularios"
+  },
+  "localStorage": {
+    "message": "Almacenamiento local"
+  },
+  "sectionExclude": {
+    "message": "Sitios donde conservar la sesión (cookies)"
+  },
+  "keepLoginNote": {
+    "message": "Al borrar las cookies, se excluyen las de estos dominios."
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "Ej.: google.com"
+  },
+  "addBtn": {
+    "message": "Añadir"
+  },
+  "emptyExclude": {
+    "message": "Aún no hay sitios en la lista"
+  },
+  "clearNow": {
+    "message": "Borrar ahora"
+  },
+  "clearing": {
+    "message": "Borrando…"
+  },
+  "cleared": {
+    "message": "¡Datos borrados!"
+  },
+  "presetApplied": {
+    "message": "Modo de borrado actualizado"
+  },
+  "keepAdded": {
+    "message": "Añadido a la lista para conservar la sesión"
+  },
+  "keepAlreadyAdded": {
+    "message": "Ya está en la lista"
+  },
+  "invalidDomain": {
+    "message": "Introduce un dominio válido"
+  },
+  "clearFailed": {
+    "message": "No se pudieron borrar los datos"
+  },
+  "footerMsg": {
+    "message": "Borra al cerrar la última ventana. Si se interrumpe, vuelve a intentarlo al iniciar Chrome."
+  },
+  "settingsReviewLink": {
+    "message": "Escribir una reseña (opcional)"
+  },
+  "settingsReviewNote": {
+    "message": "Comparte tu experiencia en Chrome Web Store. Todos los comentarios son bienvenidos."
+  },
+  "confirmCookiesEnable": {
+    "message": "El borrado de cookies cierra las sesiones de sitios fuera de la lista «Conservar sesión». Si se incluyen las cookies de Google, puede pausarse la sincronización de Chrome. ¿Activar el borrado de cookies?"
+  },
+  "confirmCookiesClear": {
+    "message": "Se borrarán las cookies de sitios fuera de la lista «Conservar sesión». Esto cierra sesiones, incluida Google, y puede pausar la sincronización de Chrome. ¿Continuar?"
+  },
+  "confirmStrongPreset": {
+    "message": "El modo completo borra el historial, la caché, las cookies, el historial de descargas, los datos de formularios y el almacenamiento local. Cierra sesiones, incluida Google, y puede pausar la sincronización de Chrome. ¿Continuar?"
+  },
+  "notifExit": {
+    "message": "Borrado al cerrar"
+  },
+  "notifStartup": {
+    "message": "Limpieza anterior completada al iniciar"
+  },
+  "notifManual": {
+    "message": "Borrado manual"
+  },
+  "notifAuto": {
+    "message": "Borrado automático"
+  },
+  "notifDeleted": {
+    "message": "Datos borrados: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "Aún no hay registro de borrado"
+  },
+  "lastClearEmptyDetail": {
+    "message": "Borra al cerrar la última ventana y vuelve a intentarlo al iniciar si se interrumpe."
+  },
+  "lastClearTitle": {
+    "message": "Último borrado: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / Datos borrados: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "Falló el último borrado: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "Se volverá a intentar borrar los datos pendientes al iniciar. Revisa los ajustes o pulsa «Borrar ahora»."
+  },
+  "onboardingTitle": {
+    "message": "Empieza con una configuración segura"
+  },
+  "onboardingSafe": {
+    "message": "De forma predeterminada, solo se borra el historial de navegación."
+  },
+  "onboardingCookies": {
+    "message": "Activa Cookies para cerrar las sesiones de sitios web (desactivado de forma predeterminada)."
+  },
+  "onboardingGoogle": {
+    "message": "Borrar las cookies de Google puede pausar la sincronización de Chrome."
+  },
+  "onboardingDone": {
+    "message": "Usar estos ajustes"
+  },
+  "onboardingKeepLogins": {
+    "message": "Elegir sesiones a conservar"
+  },
+  "privacyPromise": {
+    "message": "Privacidad: no se guardan ni envían las URL visitadas. Los ajustes se guardan solo en este navegador."
+  },
+  "sectionFaq": {
+    "message": "Preguntas frecuentes"
+  },
+  "faqMacQ": {
+    "message": "¿Se borran los datos al cerrar una ventana en macOS?"
+  },
+  "faqMacA": {
+    "message": "Normalmente, los datos se borran al cerrar la última ventana. Si Chrome se cierra, o se fuerza su cierre, antes de terminar, se vuelve a intentar el borrado al iniciar Chrome."
+  },
+  "faqGoogleQ": {
+    "message": "¿Borrar las cookies cierra mi sesión de Google?"
+  },
+  "faqGoogleA": {
+    "message": "Sí, salvo que Google esté en «Conservar sesión». Se borra la sesión web de Google y puede pausarse la sincronización de Chrome, pero no se elimina la cuenta de tu perfil de Chrome."
+  },
+  "faqAccountHistoryQ": {
+    "message": "¿Borra el historial de búsqueda de mi cuenta de Google?"
+  },
+  "faqAccountHistoryA": {
+    "message": "No. Borra el historial local de Chrome. El historial que guarda Google se gestiona por separado en «Actividad en la Web y en Aplicaciones»."
+  },
+  "faqCookieQ": {
+    "message": "¿Qué ocurre al borrar las cookies?"
+  },
+  "faqCookieA": {
+    "message": "El borrado de cookies está desactivado de forma predeterminada. Al activarlo, se cierran las sesiones de muchos sitios. Añade primero los sitios que quieras mantener a «Conservar sesión»."
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "Comparte tu experiencia"
+  },
+  "reviewPromptTitle": {
+    "message": "¿Quieres contar cómo te funciona Auto Clear History?"
+  },
+  "reviewPromptBody": {
+    "message": "Puedes escribir una reseña pública en Chrome Web Store o enviar comentarios privados por correo. Las experiencias positivas y las ideas de mejora son igualmente bienvenidas."
+  },
+  "reviewPromptReview": {
+    "message": "Escribir reseña"
+  },
+  "reviewPromptFeedback": {
+    "message": "Enviar comentarios"
+  },
+  "reviewPromptLater": {
+    "message": "Más tarde"
+  },
+  "reviewPromptDismiss": {
+    "message": "No volver a mostrar"
+  },
+  "feedbackEmailBody": {
+    "message": "Hola, Kuuloa:\n\nTengo comentarios sobre Auto Clear History on Exit:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "Esta encuesta no envía nada automáticamente. Tu elección se guarda solo en este navegador."
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History - Listo"
+  },
+  "desktopNotifExitTitle": {
+    "message": "Datos de navegación borrados"
+  },
+  "desktopNotifExit": {
+    "message": "Al cerrar Chrome"
+  },
+  "desktopNotifStartup": {
+    "message": "Limpieza anterior completada al iniciar"
+  },
+  "desktopNotifManual": {
+    "message": "Manual"
+  },
+  "desktopNotifSettings": {
+    "message": "Abrir ajustes"
+  },
+  "desktopNotifExitBody": {
+    "message": "El borrado automático terminó al cerrar Chrome ($TIME$). Haz clic para abrir los ajustes.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "Datos borrados: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "Borrado: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "Datos de la sesión anterior eliminados"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "Los datos ya se eliminaron al cerrar Chrome ($TIME$). Esta notificación se muestra con retraso.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "No se confirmó la finalización al cerrar la última vez. La limpieza se completó en este inicio ($TIME$).",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "Resultados"
+  },
+  "serviceTemplates": {
+    "message": "Elige los servicios que quieres proteger"
+  },
+  "serviceTemplatesNote": {
+    "message": "Son plantillas de configuración, no verificaciones de sesión. Comprueba tu acceso después de la limpieza. El SSO de tu organización puede requerir otros sitios."
+  },
+  "serviceGoogleNote": {
+    "message": "Se protegen las cookies de todo google.com. El almacenamiento de sitios solo se protege en las direcciones indicadas."
+  },
+  "serviceGitHubNote": {
+    "message": "Incluye GitHub y Gist. Añade por separado los dominios empresariales y los proveedores de acceso externos."
+  },
+  "protectionScope": {
+    "message": "Ver alcance de la protección"
+  },
+  "protectSiteData": {
+    "message": "Proteger también caché y almacenamiento local"
+  },
+  "protectSiteDataNote": {
+    "message": "Se aplica a los tipos seleccionados para borrar. El historial de los sitios protegidos se sigue borrando. La protección anterior de solo cookies no cambia hasta que guardes."
+  },
+  "customOrigins": {
+    "message": "Otro sitio de inicio de sesión"
+  },
+  "customOriginNote": {
+    "message": "Solo se guardan el protocolo, el servidor y el puerto. Añade cada subdominio por separado; no se guardan rutas ni parámetros de consulta."
+  },
+  "legacyCookieSites": {
+    "message": "Dominios y configuración anterior"
+  },
+  "removeProtection": {
+    "message": "Quitar $SITE$",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "Quitar configuración de servicio no compatible"
+  },
+  "reviewChanges": {
+    "message": "Revisar cambios"
+  },
+  "discardChanges": {
+    "message": "Descartar cambios"
+  },
+  "changesDiscarded": {
+    "message": "Se ha cargado la configuración guardada"
+  },
+  "unsavedChanges": {
+    "message": "Hay cambios sin guardar. La limpieza automática sigue usando la configuración guardada."
+  },
+  "settingsSaved": {
+    "message": "Configuración guardada. No se han borrado datos."
+  },
+  "settingsChanged": {
+    "message": "La configuración guardada ha cambiado. Descarta este borrador y revisa la configuración actual antes de continuar."
+  },
+  "previewSaveTitle": {
+    "message": "Revisar antes de guardar"
+  },
+  "previewClearTitle": {
+    "message": "Revisar esta limpieza"
+  },
+  "previewDelete": {
+    "message": "Borrar"
+  },
+  "previewKeep": {
+    "message": "Conservar"
+  },
+  "previewAllTime": {
+    "message": "Periodo: desde siempre"
+  },
+  "previewAllSites": {
+    "message": "todos los sitios"
+  },
+  "previewExceptProtected": {
+    "message": "excepto los sitios protegidos"
+  },
+  "previewNoTargets": {
+    "message": "No hay tipos de datos seleccionados"
+  },
+  "previewProtectedTypes": {
+    "message": "Sitios protegidos: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "Guardar no ejecuta la limpieza. La configuración se aplicará en la próxima limpieza."
+  },
+  "confirmSave": {
+    "message": "Guardar configuración"
+  },
+  "confirmClear": {
+    "message": "Borrar con esta configuración"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "Hay ajustes de protección no válidos. No se borrarán cookies, caché ni almacenamiento local hasta corregirlos. Revisa los servicios, dominios y direcciones."
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "Las cookies están protegidas, pero se borrarán la caché o el almacenamiento local seleccionados. Esto puede afectar al acceso. Amplía la protección o cambia los tipos de datos."
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "El almacenamiento solo se protege en las direcciones exactas, no en todos los subdominios. Las cookies pueden protegerse en todo el dominio registrable."
+  },
+  "fixProtection": {
+    "message": "Ampliar protección y revisar"
+  },
+  "reportCompleted": {
+    "message": "Limpieza completada"
+  },
+  "reportPartial": {
+    "message": "Algunas tareas de limpieza no se completaron"
+  },
+  "reportFailed": {
+    "message": "La limpieza ha fallado"
+  },
+  "reportBlocked": {
+    "message": "Limpieza omitida por un problema de protección"
+  },
+  "reportUnknown": {
+    "message": "No se pudo confirmar la finalización"
+  },
+  "reportRunning": {
+    "message": "Limpieza en curso"
+  },
+  "reportRetry": {
+    "message": "Reintentado al iniciar"
+  },
+  "reportNotChecked": {
+    "message": "Se muestra la respuesta de Chrome. No se ha comprobado de forma independiente si quedan datos. Tú confirmas las comprobaciones de sesión."
+  },
+  "reportProtectionApplied": {
+    "message": "Se aplicaron las exclusiones de protección"
+  },
+  "reportSiteProtection": {
+    "message": "Protección configurada: cookies, caché y almacenamiento local. Consulta el resultado de cada tipo."
+  },
+  "reportCookieProtection": {
+    "message": "Protección configurada: solo cookies. Consulta el resultado de cada tipo."
+  },
+  "reportPrivacy": {
+    "message": "Informes detallados: hasta 20 ejecuciones durante 7 días en este dispositivo. No se registran URL visitadas, títulos ni valores de cookies."
+  },
+  "resultCompleted": {
+    "message": "Chrome notificó la finalización"
+  },
+  "resultFailed": {
+    "message": "Chrome no notificó una finalización correcta"
+  },
+  "resultBlocked": {
+    "message": "Omitido: configuración de protección no válida"
+  },
+  "loginCheckTitle": {
+    "message": "Comprueba tu sesión"
+  },
+  "openService": {
+    "message": "Abrir $SERVICE$",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "Mi sesión seguía abierta"
+  },
+  "loginSignedOut": {
+    "message": "Mi sesión se había cerrado"
+  },
+  "loginNotChecked": {
+    "message": "No se ha comprobado el estado de la sesión"
+  },
+  "loginUserKept": {
+    "message": "Confirmado por ti: sesión conservada"
+  },
+  "loginUserSignedOut": {
+    "message": "Indicado por ti: sesión cerrada"
+  },
+  "loginTroubleshoot": {
+    "message": "Revisa los sitios de acceso relacionados, el SSO, otros limpiadores, los ajustes de cierre de Chrome y la caducidad de sesión. Añade las direcciones que falten a Mantener sesión."
+  },
+  "reportChangedSettings": {
+    "message": "La configuración cambió después de esta ejecución. Ejecuta la limpieza con los nuevos ajustes antes de registrar una comprobación de sesión."
+  },
+  "sectionNotifications": {
+    "message": "Notificaciones"
+  },
+  "notificationModeLabel": {
+    "message": "Tras la limpieza automática"
+  },
+  "notificationModeAuto": {
+    "message": "Solo las 3 primeras veces"
+  },
+  "notificationModeAlways": {
+    "message": "Siempre"
+  },
+  "notificationModeOff": {
+    "message": "Desactivadas"
+  },
+  "notificationModeNote": {
+    "message": "Las notificaciones se cierran solas. Los resultados se pueden consultar siempre en la pestaña «Resultados»."
+  },
+  "notificationModeSaved": {
+    "message": "Ajuste de notificaciones guardado"
+  },
+  "desktopNotifAutoLast": {
+    "message": "Esta es la última notificación de limpieza automática. Se pueden volver a activar en los ajustes."
+  }
+}

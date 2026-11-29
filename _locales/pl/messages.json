@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Usuwaj historię Chrome przy zamykaniu. Chroń wybrane dane logowania i sprawdzaj wyniki czyszczenia."
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "Włączone"
+  },
+  "pauseBtn": {
+    "message": "Wstrzymaj"
+  },
+  "pause30": {
+    "message": "30 min"
+  },
+  "pause60": {
+    "message": "1 godzina"
+  },
+  "pauseToday": {
+    "message": "Do końca dnia"
+  },
+  "pauseManual": {
+    "message": "Do wznowienia"
+  },
+  "pausedUntil": {
+    "message": "Wstrzymano (do $TIME$)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "Wstrzymano (wznów ręcznie)"
+  },
+  "resumeBtn": {
+    "message": "Wznów"
+  },
+  "tabBasic": {
+    "message": "Ustawienia"
+  },
+  "tabExclude": {
+    "message": "Zachowaj logowanie"
+  },
+  "tabFaq": {
+    "message": "Pytania"
+  },
+  "sectionPreset": {
+    "message": "Tryb czyszczenia"
+  },
+  "presetSafeTitle": {
+    "message": "Bezpieczny: tylko historia"
+  },
+  "presetSafeDesc": {
+    "message": "Tryb domyślny, który rzadziej powoduje wylogowanie"
+  },
+  "presetStandardTitle": {
+    "message": "Standardowy: historia i pamięć podręczna"
+  },
+  "presetStandardDesc": {
+    "message": "Lekkie czyszczenie do codziennego użytku"
+  },
+  "presetStrongTitle": {
+    "message": "Dokładny: także pliki cookie i dane witryn"
+  },
+  "presetStrongDesc": {
+    "message": "Wylogowuje m.in. z Google; może wstrzymać synchronizację"
+  },
+  "sectionDataToClear": {
+    "message": "Dane usuwane przy zamykaniu"
+  },
+  "browsingHistory": {
+    "message": "Historia przeglądania"
+  },
+  "cache": {
+    "message": "Pamięć podręczna"
+  },
+  "cookies": {
+    "message": "Pliki cookie"
+  },
+  "cookieSyncWarning": {
+    "message": "Wylogowuje z witryn, w tym z Google, i może wstrzymać synchronizację Chrome. Nie usuwa konta z profilu Chrome."
+  },
+  "downloadHistory": {
+    "message": "Historia pobierania"
+  },
+  "formData": {
+    "message": "Dane formularzy"
+  },
+  "localStorage": {
+    "message": "Pamięć lokalna"
+  },
+  "sectionExclude": {
+    "message": "Witryny z zachowanym logowaniem (pliki cookie)"
+  },
+  "keepLoginNote": {
+    "message": "Podczas czyszczenia pliki cookie tych domen są pomijane."
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "np. google.com"
+  },
+  "addBtn": {
+    "message": "Dodaj"
+  },
+  "emptyExclude": {
+    "message": "Nie dodano jeszcze żadnych witryn"
+  },
+  "clearNow": {
+    "message": "Wyczyść teraz"
+  },
+  "clearing": {
+    "message": "Czyszczenie…"
+  },
+  "cleared": {
+    "message": "Wyczyszczono!"
+  },
+  "presetApplied": {
+    "message": "Zmieniono tryb czyszczenia"
+  },
+  "keepAdded": {
+    "message": "Dodano do listy ochrony logowania"
+  },
+  "keepAlreadyAdded": {
+    "message": "Już dodano"
+  },
+  "invalidDomain": {
+    "message": "Wpisz prawidłową domenę"
+  },
+  "clearFailed": {
+    "message": "Czyszczenie nie powiodło się"
+  },
+  "footerMsg": {
+    "message": "Czyszczenie po zamknięciu ostatniego okna; po przerwaniu ponowna próba przy następnym uruchomieniu."
+  },
+  "settingsReviewLink": {
+    "message": "Napisz opinię (opcjonalnie)"
+  },
+  "settingsReviewNote": {
+    "message": "Podziel się doświadczeniem w Chrome Web Store. Każda opinia jest mile widziana."
+  },
+  "confirmCookiesEnable": {
+    "message": "Usunięcie plików cookie wyloguje Cię z witryn poza listą ochrony. Usunięcie plików cookie Google może wstrzymać synchronizację Chrome. Włączyć?"
+  },
+  "confirmCookiesClear": {
+    "message": "Pliki cookie witryn spoza listy ochrony zostaną usunięte. Wyloguje Cię to m.in. z Google i może wstrzymać synchronizację Chrome. Kontynuować?"
+  },
+  "confirmStrongPreset": {
+    "message": "Tryb dokładny usuwa historię, pamięć podręczną, pliki cookie, historię pobierania, dane formularzy i pamięć lokalną. Wylogowuje m.in. z Google i może wstrzymać synchronizację Chrome. Kontynuować?"
+  },
+  "notifExit": {
+    "message": "Wyczyszczono przy zamykaniu"
+  },
+  "notifStartup": {
+    "message": "Poprzednią sesję wyczyszczono przy uruchamianiu"
+  },
+  "notifManual": {
+    "message": "Wyczyszczono ręcznie"
+  },
+  "notifAuto": {
+    "message": "Wyczyszczono automatycznie"
+  },
+  "notifDeleted": {
+    "message": "Usunięto: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "Brak zapisanych wyników czyszczenia"
+  },
+  "lastClearEmptyDetail": {
+    "message": "Czyszczenie przy zamykaniu ostatniego okna; po przerwaniu ponowna próba przy uruchamianiu."
+  },
+  "lastClearTitle": {
+    "message": "Ostatnie czyszczenie: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / Usunięto: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "Ostatnie czyszczenie nie powiodło się: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "Pozostałe zadania zostaną ponowione przy następnym uruchomieniu. Sprawdź ustawienia lub wybierz „Wyczyść teraz”."
+  },
+  "onboardingTitle": {
+    "message": "Zacznij od bezpiecznych ustawień"
+  },
+  "onboardingSafe": {
+    "message": "Domyślnie usuwana jest tylko historia przeglądania."
+  },
+  "onboardingCookies": {
+    "message": "Włącz pliki cookie, jeśli chcesz wylogowywać się z witryn (domyślnie wyłączone)."
+  },
+  "onboardingGoogle": {
+    "message": "Usunięcie plików cookie Google może wstrzymać synchronizację Chrome."
+  },
+  "onboardingDone": {
+    "message": "Zacznij z tymi ustawieniami"
+  },
+  "onboardingKeepLogins": {
+    "message": "Ustaw ochronę logowania"
+  },
+  "privacyPromise": {
+    "message": "Prywatność: adresy odwiedzanych stron nie są zapisywane ani wysyłane. Ustawienia pozostają w tej przeglądarce."
+  },
+  "sectionFaq": {
+    "message": "Częste pytania"
+  },
+  "faqMacQ": {
+    "message": "Czy zamknięcie okna w macOS uruchamia czyszczenie?"
+  },
+  "faqMacA": {
+    "message": "Zwykle czyszczenie rozpoczyna się po zamknięciu ostatniego okna. Jeśli Chrome zakończy działanie wcześniej, także po wymuszonym zamknięciu, czyszczenie zostanie ponowione przy następnym uruchomieniu."
+  },
+  "faqGoogleQ": {
+    "message": "Czy usuwanie plików cookie wylogowuje z Google?"
+  },
+  "faqGoogleA": {
+    "message": "Tak, chyba że Google jest na liście ochrony. Usuwa sesję internetową Google i może wstrzymać synchronizację Chrome, ale nie usuwa konta z profilu Chrome."
+  },
+  "faqAccountHistoryQ": {
+    "message": "Czy usuwa historię wyszukiwania z konta Google?"
+  },
+  "faqAccountHistoryA": {
+    "message": "Nie. Usuwa lokalną historię Chrome. Historią przechowywaną przez Google zarządza się osobno w ustawieniach aktywności w internecie i aplikacjach."
+  },
+  "faqCookieQ": {
+    "message": "Co się stanie po usunięciu plików cookie?"
+  },
+  "faqCookieA": {
+    "message": "Usuwanie plików cookie jest domyślnie wyłączone. Po włączeniu wylogowuje z wielu witryn. Najpierw dodaj potrzebne witryny do listy ochrony."
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "Podziel się doświadczeniem"
+  },
+  "reviewPromptTitle": {
+    "message": "Jak sprawdza się u Ciebie Auto Clear History?"
+  },
+  "reviewPromptBody": {
+    "message": "Wybierz publiczną opinię w Chrome Web Store lub prywatną wiadomość e-mail. Czekamy zarówno na pozytywne opinie, jak i propozycje ulepszeń."
+  },
+  "reviewPromptReview": {
+    "message": "Napisz opinię"
+  },
+  "reviewPromptFeedback": {
+    "message": "Wyślij uwagi e-mailem"
+  },
+  "reviewPromptLater": {
+    "message": "Później"
+  },
+  "reviewPromptDismiss": {
+    "message": "Nie pokazuj ponownie"
+  },
+  "feedbackEmailBody": {
+    "message": "Cześć Kuuloa,\n\nMam uwagi dotyczące Auto Clear History on Exit:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "Ten formularz niczego nie wysyła automatycznie. Twój wybór jest zapisywany tylko w tej przeglądarce."
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History — gotowe"
+  },
+  "desktopNotifExitTitle": {
+    "message": "Dane przeglądania usunięte"
+  },
+  "desktopNotifExit": {
+    "message": "Przy zamykaniu Chrome"
+  },
+  "desktopNotifStartup": {
+    "message": "Poprzednią sesję wyczyszczono przy uruchamianiu"
+  },
+  "desktopNotifManual": {
+    "message": "Ręcznie"
+  },
+  "desktopNotifSettings": {
+    "message": "Otwórz ustawienia"
+  },
+  "desktopNotifExitBody": {
+    "message": "Automatyczne czyszczenie zakończono przy zamykaniu Chrome ($TIME$). Kliknij, aby otworzyć ustawienia.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "Usunięto: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "Wyczyszczono: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "Poprzednia sesja wyczyszczona"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "Dane usunięto przy ostatnim zamknięciu Chrome ($TIME$). To opóźnione powiadomienie.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "Nie potwierdzono zakończenia przy poprzednim zamknięciu. Czyszczenie zakończono przy tym uruchomieniu ($TIME$).",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "Wyniki"
+  },
+  "serviceTemplates": {
+    "message": "Wybierz usługi do ochrony"
+  },
+  "serviceTemplatesNote": {
+    "message": "To szablony ustawień, a nie potwierdzenie logowania. Po czyszczeniu sprawdź sesję. Firmowe SSO może wymagać dodatkowych witryn."
+  },
+  "serviceGoogleNote": {
+    "message": "Pliki cookie Google są chronione w domenie google.com. Dane witryn są chronione tylko pod poniższymi adresami."
+  },
+  "serviceGitHubNote": {
+    "message": "Obejmuje GitHub i Gist. Domeny firmowe i zewnętrznych dostawców logowania trzeba dodać osobno."
+  },
+  "protectionScope": {
+    "message": "Zobacz zakres ochrony"
+  },
+  "protectSiteData": {
+    "message": "Chroń też pamięć podręczną i lokalną"
+  },
+  "protectSiteDataNote": {
+    "message": "Dotyczy wybranych typów czyszczenia. Historia chronionych witryn nadal jest usuwana. Dotychczasowa ochrona samych plików cookie nie zmieni się do zapisania ustawień."
+  },
+  "customOrigins": {
+    "message": "Dodatkowa witryna logowania"
+  },
+  "customOriginNote": {
+    "message": "Zapisywane są tylko protokół, host i port. Każdą subdomenę dodaj osobno; ścieżki i parametry zapytań nie są zapisywane."
+  },
+  "legacyCookieSites": {
+    "message": "Lista domen i dotychczasowe ustawienia"
+  },
+  "removeProtection": {
+    "message": "Usuń $SITE$",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "Usuń nieobsługiwane ustawienie usługi"
+  },
+  "reviewChanges": {
+    "message": "Sprawdź zmiany"
+  },
+  "discardChanges": {
+    "message": "Odrzuć zmiany"
+  },
+  "changesDiscarded": {
+    "message": "Wczytano zapisane ustawienia"
+  },
+  "unsavedChanges": {
+    "message": "Zmiany nie są zapisane. Automatyczne czyszczenie nadal korzysta z zapisanych ustawień."
+  },
+  "settingsSaved": {
+    "message": "Ustawienia zapisane. Nie usunięto danych."
+  },
+  "settingsChanged": {
+    "message": "Zapisane ustawienia uległy zmianie. Odrzuć tę wersję roboczą i sprawdź aktualne ustawienia przed kontynuowaniem."
+  },
+  "previewSaveTitle": {
+    "message": "Sprawdź przed zapisaniem"
+  },
+  "previewClearTitle": {
+    "message": "Sprawdź to czyszczenie"
+  },
+  "previewDelete": {
+    "message": "Usuń"
+  },
+  "previewKeep": {
+    "message": "Zachowaj"
+  },
+  "previewAllTime": {
+    "message": "Zakres czasu: od początku"
+  },
+  "previewAllSites": {
+    "message": "wszystkie witryny"
+  },
+  "previewExceptProtected": {
+    "message": "z wyjątkiem chronionych witryn"
+  },
+  "previewNoTargets": {
+    "message": "Nie wybrano typów danych"
+  },
+  "previewProtectedTypes": {
+    "message": "Chronione witryny: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "Zapisanie nie uruchamia czyszczenia. Ustawienia będą użyte przy następnym czyszczeniu."
+  },
+  "confirmSave": {
+    "message": "Zapisz ustawienia"
+  },
+  "confirmClear": {
+    "message": "Usuń zgodnie z ustawieniami"
+  },
+  "cancel": {
+    "message": "Anuluj"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "Część ustawień ochrony jest nieprawidłowa. Pliki cookie, pamięć podręczna i lokalna będą pomijane do czasu poprawienia ustawień. Sprawdź listy usług, domen i adresów."
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "Pliki cookie są chronione, ale wybrana pamięć podręczna lub lokalna nadal zostanie usunięta. Może to wpłynąć na logowanie. Rozszerz ochronę lub zmień typy danych."
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "Ochrona danych witryn obejmuje dokładne adresy, a nie wszystkie subdomeny. Pliki cookie mogą być chronione w całej domenie rejestrowalnej."
+  },
+  "fixProtection": {
+    "message": "Rozszerz ochronę i sprawdź"
+  },
+  "reportCompleted": {
+    "message": "Czyszczenie zakończone"
+  },
+  "reportPartial": {
+    "message": "Niektóre zadania nie zostały zakończone"
+  },
+  "reportFailed": {
+    "message": "Czyszczenie nie powiodło się"
+  },
+  "reportBlocked": {
+    "message": "Pominięto czyszczenie, aby chronić witryny"
+  },
+  "reportUnknown": {
+    "message": "Nie potwierdzono zakończenia"
+  },
+  "reportRunning": {
+    "message": "Czyszczenie w toku"
+  },
+  "reportRetry": {
+    "message": "Ponowiono przy uruchamianiu"
+  },
+  "reportNotChecked": {
+    "message": "Wyniki opisują odpowiedź Chrome. Pozostałych danych nie sprawdzono niezależnie. Stan logowania potwierdzasz samodzielnie."
+  },
+  "reportProtectionApplied": {
+    "message": "W tej operacji zastosowano wykluczenia ochronne"
+  },
+  "reportSiteProtection": {
+    "message": "Ochrona: pliki cookie, pamięć podręczna i lokalna. Sprawdź wynik dla każdego typu."
+  },
+  "reportCookieProtection": {
+    "message": "Ochrona: tylko pliki cookie. Sprawdź wynik dla każdego typu."
+  },
+  "reportPrivacy": {
+    "message": "Szczegółowe raporty: do 20 operacji przez 7 dni na tym urządzeniu. Bez adresów odwiedzanych stron, tytułów stron ani wartości plików cookie."
+  },
+  "resultCompleted": {
+    "message": "Chrome potwierdził zakończenie"
+  },
+  "resultFailed": {
+    "message": "Chrome nie potwierdził pomyślnego zakończenia"
+  },
+  "resultBlocked": {
+    "message": "Pominięto: nieprawidłowe ustawienia ochrony"
+  },
+  "loginCheckTitle": {
+    "message": "Sprawdź logowanie"
+  },
+  "openService": {
+    "message": "Otwórz $SERVICE$",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "Nadal jestem zalogowany(-a)"
+  },
+  "loginSignedOut": {
+    "message": "Wylogowano mnie"
+  },
+  "loginNotChecked": {
+    "message": "Nie sprawdzono stanu logowania"
+  },
+  "loginUserKept": {
+    "message": "Twoje potwierdzenie: sesja zachowana"
+  },
+  "loginUserSignedOut": {
+    "message": "Twoje zgłoszenie: wylogowano"
+  },
+  "loginTroubleshoot": {
+    "message": "Sprawdź powiązane witryny logowania, firmowe SSO, inne narzędzia czyszczące, ustawienia zamykania Chrome i czas ważności sesji. Dodaj brakujące adresy do listy ochrony."
+  },
+  "reportChangedSettings": {
+    "message": "Ustawienia zmieniono po tej operacji. Przed zapisaniem kontroli logowania uruchom czyszczenie z nowymi ustawieniami."
+  },
+  "sectionNotifications": {
+    "message": "Powiadomienia"
+  },
+  "notificationModeLabel": {
+    "message": "Po automatycznym czyszczeniu"
+  },
+  "notificationModeAuto": {
+    "message": "Tylko pierwsze 3 razy"
+  },
+  "notificationModeAlways": {
+    "message": "Za każdym razem"
+  },
+  "notificationModeOff": {
+    "message": "Wyłączone"
+  },
+  "notificationModeNote": {
+    "message": "Powiadomienia zamykają się same. Wyniki zawsze znajdziesz na karcie „Wyniki”."
+  },
+  "notificationModeSaved": {
+    "message": "Zapisano ustawienie powiadomień"
+  },
+  "desktopNotifAutoLast": {
+    "message": "To ostatnie powiadomienie o automatycznym czyszczeniu. Możesz je ponownie włączyć w ustawieniach."
+  }
+}

@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Apague o histórico e os dados selecionados ao fechar o Chrome, com nova tentativa na próxima arranque."
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "Ativado"
+  },
+  "pauseBtn": {
+    "message": "Pausar"
+  },
+  "pause30": {
+    "message": "30 min"
+  },
+  "pause60": {
+    "message": "1 hora"
+  },
+  "pauseToday": {
+    "message": "Até o fim de hoje"
+  },
+  "pauseManual": {
+    "message": "Até retomar"
+  },
+  "pausedUntil": {
+    "message": "Pausado (até $TIME$)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "Pausado (retomada manual)"
+  },
+  "resumeBtn": {
+    "message": "Retomar"
+  },
+  "tabBasic": {
+    "message": "Definições"
+  },
+  "tabExclude": {
+    "message": "Manter login"
+  },
+  "tabFaq": {
+    "message": "Perguntas frequentes"
+  },
+  "sectionPreset": {
+    "message": "Modo de limpeza"
+  },
+  "presetSafeTitle": {
+    "message": "Seguro: só histórico"
+  },
+  "presetSafeDesc": {
+    "message": "Modo predefinido com menor risco de terminar sessão"
+  },
+  "presetStandardTitle": {
+    "message": "Normal: histórico + cache"
+  },
+  "presetStandardDesc": {
+    "message": "Limpeza leve para o dia a dia"
+  },
+  "presetStrongTitle": {
+    "message": "Completo: cookies e armazenamento também"
+  },
+  "presetStrongDesc": {
+    "message": "Desconecta sites, incluindo Google; pode pausar a sincronização"
+  },
+  "sectionDataToClear": {
+    "message": "Dados a apagar ao fechar"
+  },
+  "browsingHistory": {
+    "message": "Histórico de navegação"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookieSyncWarning": {
+    "message": "Desconecta sites, incluindo Google, e pode pausar o Chrome Sync. Não remove a conta do perfil do Chrome."
+  },
+  "downloadHistory": {
+    "message": "Histórico de downloads"
+  },
+  "formData": {
+    "message": "Dados de formulários"
+  },
+  "localStorage": {
+    "message": "Armazenamento local"
+  },
+  "sectionExclude": {
+    "message": "Sites para manter conectados (preservar cookies)"
+  },
+  "keepLoginNote": {
+    "message": "Os cookies destes domínios são excluídos da limpeza de cookies."
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "ex.: google.com"
+  },
+  "addBtn": {
+    "message": "Adicionar"
+  },
+  "emptyExclude": {
+    "message": "Nenhum site preservado ainda"
+  },
+  "clearNow": {
+    "message": "Limpar agora"
+  },
+  "clearing": {
+    "message": "Limpando…"
+  },
+  "cleared": {
+    "message": "Limpo!"
+  },
+  "presetApplied": {
+    "message": "Modo de limpeza atualizado"
+  },
+  "keepAdded": {
+    "message": "Adicionado à lista de exceções"
+  },
+  "keepAlreadyAdded": {
+    "message": "Já adicionado"
+  },
+  "invalidDomain": {
+    "message": "Introduza um domínio válido"
+  },
+  "clearFailed": {
+    "message": "Falha na limpeza"
+  },
+  "footerMsg": {
+    "message": "Limpa ao fechar a última janela; se interrompido, tenta novamente na próxima arranque."
+  },
+  "settingsReviewLink": {
+    "message": "Escrever avaliação (opcional)"
+  },
+  "settingsReviewNote": {
+    "message": "Partilhe a sua experiência na Chrome Web Store. Todos os comentários são bem-vindos."
+  },
+  "confirmCookiesEnable": {
+    "message": "A limpeza de cookies desconecta os sites fora da lista de exceções. Cookies do Google podem pausar o Chrome Sync. Ativar a limpeza?"
+  },
+  "confirmCookiesClear": {
+    "message": "Os cookies fora da lista de exceções serão apagados. Isso desconecta sites, incluindo Google, e pode pausar o Chrome Sync. Continuar?"
+  },
+  "confirmStrongPreset": {
+    "message": "O modo completo apaga histórico, cache, cookies, histórico de downloads, formulários e armazenamento local. Desconecta sites, incluindo Google, e pode pausar o Chrome Sync. Continuar?"
+  },
+  "notifExit": {
+    "message": "Limpo ao fechar"
+  },
+  "notifStartup": {
+    "message": "Limpeza anterior concluída na arranque"
+  },
+  "notifManual": {
+    "message": "Limpo manualmente"
+  },
+  "notifAuto": {
+    "message": "Limpo automaticamente"
+  },
+  "notifDeleted": {
+    "message": "Apagado: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "Nenhuma limpeza registada"
+  },
+  "lastClearEmptyDetail": {
+    "message": "Limpa ao fechar a última janela e tenta novamente na próxima arranque se interrompido."
+  },
+  "lastClearTitle": {
+    "message": "Última limpeza: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / Apagado: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "Última limpeza falhou: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "Os dados pendentes serão processados na próxima arranque. Verifique as definições ou use Limpar agora."
+  },
+  "onboardingTitle": {
+    "message": "Comece com definições seguras"
+  },
+  "onboardingSafe": {
+    "message": "Por predefinição, apenas o histórico de navegação é apagado."
+  },
+  "onboardingCookies": {
+    "message": "Ative Cookies para desconectar os sites (desativado por predefinição)."
+  },
+  "onboardingGoogle": {
+    "message": "Apagar cookies do Google pode pausar o Chrome Sync."
+  },
+  "onboardingDone": {
+    "message": "Usar estas definições"
+  },
+  "onboardingKeepLogins": {
+    "message": "Definir exceções de login"
+  },
+  "privacyPromise": {
+    "message": "Privacidade: URLs visitados não são guardados nem enviados. As definições ficam apenas neste navegador."
+  },
+  "sectionFaq": {
+    "message": "Perguntas frequentes"
+  },
+  "faqMacQ": {
+    "message": "Fechar uma janela no macOS inicia a limpeza?"
+  },
+  "faqMacA": {
+    "message": "Normalmente, a limpeza começa ao fechar a última janela. Se o Chrome encerrar antes de terminar, uma nova tentativa ocorre na próxima arranque."
+  },
+  "faqGoogleQ": {
+    "message": "A limpeza de cookies me desconecta do Google?"
+  },
+  "faqGoogleA": {
+    "message": "Sim, a menos que o Google esteja nas exceções. Apaga a sessão web do Google e pode pausar o Chrome Sync, mas não remove a conta do perfil."
+  },
+  "faqAccountHistoryQ": {
+    "message": "Apaga o histórico de pesquisa da Conta Google?"
+  },
+  "faqAccountHistoryA": {
+    "message": "Não. Apaga apenas o histórico local do Chrome. O histórico do Google é gerenciado separadamente em Atividade na Web e de aplicações."
+  },
+  "faqCookieQ": {
+    "message": "O que acontece ao apagar cookies?"
+  },
+  "faqCookieA": {
+    "message": "A opção vem desativada. Ao ativá-la, muitos sites serão desconectados. Adicione primeiro os sites que deseja preservar às exceções."
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "Partilhe a sua experiência"
+  },
+  "reviewPromptTitle": {
+    "message": "Como está a funcionar o Auto Clear History para si?"
+  },
+  "reviewPromptBody": {
+    "message": "Escolha uma avaliação pública na Chrome Web Store ou um comentário privado por e-mail. Experiências positivas e sugestões são igualmente bem-vindas."
+  },
+  "reviewPromptReview": {
+    "message": "Escrever avaliação"
+  },
+  "reviewPromptFeedback": {
+    "message": "Enviar comentário por e-mail"
+  },
+  "reviewPromptLater": {
+    "message": "Mais tarde"
+  },
+  "reviewPromptDismiss": {
+    "message": "Não mostrar novamente"
+  },
+  "feedbackEmailBody": {
+    "message": "Olá, Kuuloa,\n\nTenho um comentário sobre o Auto Clear History on Exit:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "Esta pesquisa não envia nada automaticamente. Sua escolha fica guardada apenas neste navegador."
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History – Concluído"
+  },
+  "desktopNotifExitTitle": {
+    "message": "Dados de navegação apagados"
+  },
+  "desktopNotifExit": {
+    "message": "Ao fechar o Chrome"
+  },
+  "desktopNotifStartup": {
+    "message": "Limpeza anterior concluída na arranque"
+  },
+  "desktopNotifManual": {
+    "message": "Manual"
+  },
+  "desktopNotifSettings": {
+    "message": "Abrir definições"
+  },
+  "desktopNotifExitBody": {
+    "message": "Limpeza concluída ao fechar o Chrome ($TIME$). Clique para abrir as definições.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "Apagado: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "Limpeza: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "Sessão anterior limpa"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "Os dados já foram apagados ao fechar o Chrome ($TIME$). Esta notificação está atrasada.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "A conclusão na saída anterior não foi confirmada. A limpeza foi concluída neste arranque ($TIME$).",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "Resultados"
+  },
+  "serviceTemplates": {
+    "message": "Escolha os serviços a proteger"
+  },
+  "serviceTemplatesNote": {
+    "message": "São modelos de configuração, não uma verificação da sessão. Confira o acesso após a limpeza. O SSO da organização pode exigir outros sites."
+  },
+  "serviceGoogleNote": {
+    "message": "Os cookies de todo google.com são protegidos. Os dados dos sites são protegidos apenas nos endereços abaixo."
+  },
+  "serviceGitHubNote": {
+    "message": "Inclui GitHub e Gist. Adicione separadamente domínios empresariais e fornecedores externos de acesso."
+  },
+  "protectionScope": {
+    "message": "Ver alcance da proteção"
+  },
+  "protectSiteData": {
+    "message": "Proteger também cache e armazenamento local"
+  },
+  "protectSiteDataNote": {
+    "message": "Aplica-se aos tipos selecionados para limpeza. O histórico dos sites protegidos continua a ser excluído. A proteção anterior de apenas cookies não muda até guardar."
+  },
+  "customOrigins": {
+    "message": "Outro site de acesso"
+  },
+  "customOriginNote": {
+    "message": "Apenas protocolo, host e porta são guardados. Adicione cada subdomínio separadamente; caminhos e parâmetros de consulta não são guardados."
+  },
+  "legacyCookieSites": {
+    "message": "Domínios e configurações anteriores"
+  },
+  "removeProtection": {
+    "message": "Remover $SITE$",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "Remover configuração de serviço incompatível"
+  },
+  "reviewChanges": {
+    "message": "Rever alterações"
+  },
+  "discardChanges": {
+    "message": "Descartar alterações"
+  },
+  "changesDiscarded": {
+    "message": "Configurações guardadas carregadas"
+  },
+  "unsavedChanges": {
+    "message": "Alterações não guardadas. A limpeza automática ainda usa as configurações guardadas."
+  },
+  "settingsSaved": {
+    "message": "Configurações guardadas. Nenhum dado foi excluído."
+  },
+  "settingsChanged": {
+    "message": "As configurações guardadas mudaram. Descarte este rascunho e confira as configurações atuais antes de continuar."
+  },
+  "previewSaveTitle": {
+    "message": "Rever antes de guardar"
+  },
+  "previewClearTitle": {
+    "message": "Rever esta limpeza"
+  },
+  "previewDelete": {
+    "message": "Excluir"
+  },
+  "previewKeep": {
+    "message": "Manter"
+  },
+  "previewAllTime": {
+    "message": "Período: todo o tempo"
+  },
+  "previewAllSites": {
+    "message": "todos os sites"
+  },
+  "previewExceptProtected": {
+    "message": "exceto os sites protegidos"
+  },
+  "previewNoTargets": {
+    "message": "Nenhum tipo de dados selecionado"
+  },
+  "previewProtectedTypes": {
+    "message": "Sites protegidos: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "Guardar não executa a limpeza. As configurações serão aplicadas na próxima limpeza."
+  },
+  "confirmSave": {
+    "message": "Guardar configurações"
+  },
+  "confirmClear": {
+    "message": "Excluir com estas configurações"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "Algumas configurações de proteção são inválidas. Cookies, cache e armazenamento local não serão excluídos até a correção. Confira serviços, domínios e endereços."
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "Os cookies estão protegidos, mas o cache ou armazenamento local selecionado será excluído. Isso pode afetar o acesso. Amplie a proteção ou altere os tipos de dados."
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "O armazenamento é protegido apenas nos endereços exatos, não em todos os subdomínios. Os cookies podem ser protegidos em todo o domínio registável."
+  },
+  "fixProtection": {
+    "message": "Ampliar proteção e rever"
+  },
+  "reportCompleted": {
+    "message": "Limpeza concluída"
+  },
+  "reportPartial": {
+    "message": "Algumas tarefas não foram concluídas"
+  },
+  "reportFailed": {
+    "message": "Falha na limpeza"
+  },
+  "reportBlocked": {
+    "message": "Limpeza ignorada por um problema de proteção"
+  },
+  "reportUnknown": {
+    "message": "Não foi possível confirmar a conclusão"
+  },
+  "reportRunning": {
+    "message": "Limpeza em curso"
+  },
+  "reportRetry": {
+    "message": "Nova tentativa ao iniciar"
+  },
+  "reportNotChecked": {
+    "message": "Os resultados mostram a resposta do Chrome. Não houve verificação independente de dados restantes. O utilizador confirma as verificações de acesso."
+  },
+  "reportProtectionApplied": {
+    "message": "Exclusões de proteção aplicadas"
+  },
+  "reportSiteProtection": {
+    "message": "Proteção configurada: cookies, cache e armazenamento local. Consulte o resultado de cada tipo."
+  },
+  "reportCookieProtection": {
+    "message": "Proteção configurada: apenas cookies. Consulte o resultado de cada tipo."
+  },
+  "reportPrivacy": {
+    "message": "Relatórios detalhados: até 20 limpezas por 7 dias neste dispositivo. Não são registados URLs visitados, títulos de páginas nem valores de cookies."
+  },
+  "resultCompleted": {
+    "message": "O Chrome informou a conclusão"
+  },
+  "resultFailed": {
+    "message": "O Chrome não informou uma conclusão bem-sucedida"
+  },
+  "resultBlocked": {
+    "message": "Ignorado: configuração de proteção inválida"
+  },
+  "loginCheckTitle": {
+    "message": "Confira seu acesso"
+  },
+  "openService": {
+    "message": "Abrir $SERVICE$",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "Continuei ligado"
+  },
+  "loginSignedOut": {
+    "message": "Fui desligado"
+  },
+  "loginNotChecked": {
+    "message": "O estado do acesso não foi verificado"
+  },
+  "loginUserKept": {
+    "message": "Confirmado pelo utilizador: acesso mantido"
+  },
+  "loginUserSignedOut": {
+    "message": "Informado pelo utilizador: desligado"
+  },
+  "loginTroubleshoot": {
+    "message": "Confira sites de acesso relacionados, SSO, outros ferramentas de limpeza, configurações de saída do Chrome e expiração de sessão. Adicione os endereços ausentes à proteção de acesso."
+  },
+  "reportChangedSettings": {
+    "message": "As configurações mudaram após esta limpeza. Execute a limpeza com as novas configurações antes de registar uma verificação de acesso."
+  },
+  "sectionNotifications": {
+    "message": "Notificações"
+  },
+  "notificationModeLabel": {
+    "message": "Após a limpeza automática"
+  },
+  "notificationModeAuto": {
+    "message": "Só nas 3 primeiras vezes"
+  },
+  "notificationModeAlways": {
+    "message": "Sempre"
+  },
+  "notificationModeOff": {
+    "message": "Desativadas"
+  },
+  "notificationModeNote": {
+    "message": "As notificações fecham-se sozinhas. Pode ver os resultados a qualquer momento no separador \"Resultados\"."
+  },
+  "notificationModeSaved": {
+    "message": "Definição de notificações guardada"
+  },
+  "desktopNotifAutoLast": {
+    "message": "Esta é a última notificação de limpeza automática. Pode reativá-las nas definições."
+  }
+}

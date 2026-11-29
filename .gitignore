@@ -1,0 +1,12 @@
+node_modules/
+dist/
+store/
+docs/
+*.zip
+.DS_Store
+
+# Local-only files that are not part of the extension package
+pro.js
+log-viewer.html
+log-viewer.js
+store-listing-*.md

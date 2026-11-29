@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Xóa lịch sử và dữ liệu đã chọn khi đóng Chrome; tự động thử lại ở lần khởi động tiếp theo nếu chưa hoàn tất."
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "Đã bật"
+  },
+  "pauseBtn": {
+    "message": "Tạm dừng"
+  },
+  "pause30": {
+    "message": "30 phút"
+  },
+  "pause60": {
+    "message": "1 giờ"
+  },
+  "pauseToday": {
+    "message": "Hết hôm nay"
+  },
+  "pauseManual": {
+    "message": "Đến khi tiếp tục"
+  },
+  "pausedUntil": {
+    "message": "Tạm dừng (đến $TIME$)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "Tạm dừng (tiếp tục thủ công)"
+  },
+  "resumeBtn": {
+    "message": "Tiếp tục"
+  },
+  "tabBasic": {
+    "message": "Cài đặt"
+  },
+  "tabExclude": {
+    "message": "Giữ đăng nhập"
+  },
+  "tabFaq": {
+    "message": "Hỏi đáp"
+  },
+  "sectionPreset": {
+    "message": "Chế độ dọn dẹp"
+  },
+  "presetSafeTitle": {
+    "message": "An toàn: chỉ lịch sử"
+  },
+  "presetSafeDesc": {
+    "message": "Chế độ mặc định ít có nguy cơ làm bạn đăng xuất"
+  },
+  "presetStandardTitle": {
+    "message": "Tiêu chuẩn: lịch sử + bộ nhớ đệm"
+  },
+  "presetStandardDesc": {
+    "message": "Dọn dẹp nhẹ cho việc duyệt web hằng ngày"
+  },
+  "presetStrongTitle": {
+    "message": "Toàn diện: cả cookie và lưu trữ"
+  },
+  "presetStrongDesc": {
+    "message": "Đăng xuất khỏi các trang, gồm Google; có thể tạm dừng đồng bộ"
+  },
+  "sectionDataToClear": {
+    "message": "Dữ liệu xóa khi đóng"
+  },
+  "browsingHistory": {
+    "message": "Lịch sử duyệt web"
+  },
+  "cache": {
+    "message": "Bộ nhớ đệm"
+  },
+  "cookies": {
+    "message": "Cookie"
+  },
+  "cookieSyncWarning": {
+    "message": "Đăng xuất khỏi các trang, gồm Google, và có thể tạm dừng Chrome Sync. Không xóa tài khoản khỏi hồ sơ Chrome."
+  },
+  "downloadHistory": {
+    "message": "Lịch sử tải xuống"
+  },
+  "formData": {
+    "message": "Dữ liệu biểu mẫu"
+  },
+  "localStorage": {
+    "message": "Bộ nhớ cục bộ"
+  },
+  "sectionExclude": {
+    "message": "Trang cần giữ đăng nhập (giữ cookie)"
+  },
+  "keepLoginNote": {
+    "message": "Cookie của các tên miền này được loại trừ khi xóa cookie."
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "ví dụ: google.com"
+  },
+  "addBtn": {
+    "message": "Thêm"
+  },
+  "emptyExclude": {
+    "message": "Chưa có trang cần giữ đăng nhập"
+  },
+  "clearNow": {
+    "message": "Xóa ngay"
+  },
+  "clearing": {
+    "message": "Đang xóa…"
+  },
+  "cleared": {
+    "message": "Đã xóa!"
+  },
+  "presetApplied": {
+    "message": "Đã cập nhật chế độ"
+  },
+  "keepAdded": {
+    "message": "Đã thêm vào danh sách giữ đăng nhập"
+  },
+  "keepAlreadyAdded": {
+    "message": "Đã thêm rồi"
+  },
+  "invalidDomain": {
+    "message": "Nhập tên miền hợp lệ"
+  },
+  "clearFailed": {
+    "message": "Xóa không thành công"
+  },
+  "footerMsg": {
+    "message": "Dọn dẹp khi đóng cửa sổ cuối; nếu bị gián đoạn, thử lại ở lần khởi động tiếp theo."
+  },
+  "settingsReviewLink": {
+    "message": "Viết đánh giá (không bắt buộc)"
+  },
+  "settingsReviewNote": {
+    "message": "Chia sẻ trải nghiệm trên Cửa hàng Chrome trực tuyến. Mọi góp ý đều được hoan nghênh."
+  },
+  "confirmCookiesEnable": {
+    "message": "Xóa cookie sẽ đăng xuất khỏi các trang ngoài danh sách giữ đăng nhập. Nếu gồm cookie Google, Chrome Sync có thể tạm dừng. Bật tính năng này?"
+  },
+  "confirmCookiesClear": {
+    "message": "Cookie ngoài danh sách giữ đăng nhập sẽ bị xóa. Bạn sẽ đăng xuất khỏi các trang, gồm Google, và Chrome Sync có thể tạm dừng. Tiếp tục?"
+  },
+  "confirmStrongPreset": {
+    "message": "Chế độ toàn diện xóa lịch sử, bộ nhớ đệm, cookie, lịch sử tải xuống, biểu mẫu và bộ nhớ cục bộ. Các trang, gồm Google, sẽ đăng xuất và Chrome Sync có thể tạm dừng. Tiếp tục?"
+  },
+  "notifExit": {
+    "message": "Đã xóa khi đóng"
+  },
+  "notifStartup": {
+    "message": "Đã hoàn tất lần dọn trước khi khởi động"
+  },
+  "notifManual": {
+    "message": "Đã xóa thủ công"
+  },
+  "notifAuto": {
+    "message": "Đã xóa tự động"
+  },
+  "notifDeleted": {
+    "message": "Đã xóa: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "Chưa có bản ghi dọn dẹp"
+  },
+  "lastClearEmptyDetail": {
+    "message": "Dọn dẹp khi đóng cửa sổ cuối và thử lại ở lần khởi động tiếp theo nếu bị gián đoạn."
+  },
+  "lastClearTitle": {
+    "message": "Lần dọn gần nhất: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / Đã xóa: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "Lần dọn gần nhất thất bại: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "Dữ liệu còn chờ sẽ được xử lý lại ở lần khởi động tiếp theo. Kiểm tra cài đặt hoặc dùng Xóa ngay."
+  },
+  "onboardingTitle": {
+    "message": "Bắt đầu với cài đặt an toàn"
+  },
+  "onboardingSafe": {
+    "message": "Mặc định chỉ xóa lịch sử duyệt web."
+  },
+  "onboardingCookies": {
+    "message": "Bật Cookie để đăng xuất khỏi các trang (mặc định tắt)."
+  },
+  "onboardingGoogle": {
+    "message": "Xóa cookie Google có thể tạm dừng Chrome Sync."
+  },
+  "onboardingDone": {
+    "message": "Dùng cài đặt này"
+  },
+  "onboardingKeepLogins": {
+    "message": "Đặt danh sách giữ đăng nhập"
+  },
+  "privacyPromise": {
+    "message": "Quyền riêng tư: URL đã truy cập không được lưu hay gửi đi. Cài đặt chỉ lưu trong trình duyệt này."
+  },
+  "sectionFaq": {
+    "message": "Hỏi đáp"
+  },
+  "faqMacQ": {
+    "message": "Đóng cửa sổ trên macOS có bắt đầu dọn dẹp không?"
+  },
+  "faqMacA": {
+    "message": "Thông thường, việc dọn dẹp bắt đầu khi đóng cửa sổ cuối. Nếu Chrome thoát trước khi hoàn tất, hệ thống sẽ thử lại ở lần khởi động tiếp theo."
+  },
+  "faqGoogleQ": {
+    "message": "Xóa cookie có đăng xuất khỏi Google không?"
+  },
+  "faqGoogleA": {
+    "message": "Có, trừ khi Google nằm trong danh sách giữ đăng nhập. Phiên web Google bị xóa và Chrome Sync có thể tạm dừng, nhưng tài khoản vẫn ở trong hồ sơ Chrome."
+  },
+  "faqAccountHistoryQ": {
+    "message": "Có xóa lịch sử tìm kiếm của Tài khoản Google không?"
+  },
+  "faqAccountHistoryA": {
+    "message": "Không. Chỉ xóa lịch sử Chrome cục bộ. Lịch sử do Google lưu được quản lý riêng trong Hoạt động trên web và ứng dụng."
+  },
+  "faqCookieQ": {
+    "message": "Điều gì xảy ra khi xóa cookie?"
+  },
+  "faqCookieA": {
+    "message": "Tùy chọn này mặc định tắt. Khi bật, nhiều trang sẽ đăng xuất. Hãy thêm các trang cần giữ vào danh sách giữ đăng nhập trước."
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "Chia sẻ trải nghiệm"
+  },
+  "reviewPromptTitle": {
+    "message": "Bạn có muốn chia sẻ trải nghiệm với Auto Clear History không?"
+  },
+  "reviewPromptBody": {
+    "message": "Chọn đánh giá công khai trên Cửa hàng Chrome trực tuyến hoặc góp ý riêng qua email. Trải nghiệm tích cực và đề xuất cải thiện đều được hoan nghênh."
+  },
+  "reviewPromptReview": {
+    "message": "Viết đánh giá"
+  },
+  "reviewPromptFeedback": {
+    "message": "Góp ý qua email"
+  },
+  "reviewPromptLater": {
+    "message": "Để sau"
+  },
+  "reviewPromptDismiss": {
+    "message": "Không hiện lại"
+  },
+  "feedbackEmailBody": {
+    "message": "Chào Kuuloa,\n\nTôi có góp ý về Auto Clear History on Exit:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "Khảo sát này không tự động gửi gì. Lựa chọn chỉ được lưu trong trình duyệt này."
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History – Hoàn tất"
+  },
+  "desktopNotifExitTitle": {
+    "message": "Đã xóa dữ liệu duyệt web"
+  },
+  "desktopNotifExit": {
+    "message": "Khi đóng Chrome"
+  },
+  "desktopNotifStartup": {
+    "message": "Đã hoàn tất lần dọn trước khi khởi động"
+  },
+  "desktopNotifManual": {
+    "message": "Thủ công"
+  },
+  "desktopNotifSettings": {
+    "message": "Mở cài đặt"
+  },
+  "desktopNotifExitBody": {
+    "message": "Đã dọn xong khi đóng Chrome ($TIME$). Nhấp để mở cài đặt.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "Đã xóa: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "Dọn dẹp: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "Đã dọn dữ liệu phiên trước"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "Dữ liệu đã được xóa khi đóng Chrome lần trước ($TIME$). Chỉ thông báo này được hiển thị trễ.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "Chưa xác nhận hoàn tất ở lần thoát trước. Đã hoàn tất dọn dẹp khi khởi động lần này ($TIME$).",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "Kết quả"
+  },
+  "serviceTemplates": {
+    "message": "Chọn dịch vụ cần bảo vệ"
+  },
+  "serviceTemplatesNote": {
+    "message": "Đây là mẫu cài đặt, không phải trạng thái đăng nhập đã xác minh. Hãy kiểm tra đăng nhập sau khi dọn dẹp. SSO của tổ chức có thể cần thêm trang web."
+  },
+  "serviceGoogleNote": {
+    "message": "Cookie được bảo vệ trên toàn bộ google.com. Dữ liệu lưu trữ của trang chỉ được bảo vệ tại các địa chỉ bên dưới."
+  },
+  "serviceGitHubNote": {
+    "message": "Bao gồm GitHub và Gist. Hãy thêm riêng tên miền doanh nghiệp và nhà cung cấp đăng nhập bên ngoài."
+  },
+  "protectionScope": {
+    "message": "Xem phạm vi bảo vệ"
+  },
+  "protectSiteData": {
+    "message": "Bảo vệ cả bộ nhớ đệm và bộ nhớ cục bộ"
+  },
+  "protectSiteDataNote": {
+    "message": "Áp dụng cho các loại dữ liệu đã chọn xóa. Lịch sử của trang được bảo vệ vẫn bị xóa. Cài đặt cũ chỉ bảo vệ cookie không thay đổi cho đến khi bạn lưu."
+  },
+  "customOrigins": {
+    "message": "Trang đăng nhập bổ sung"
+  },
+  "customOriginNote": {
+    "message": "Chỉ lưu giao thức, máy chủ và cổng. Thêm riêng từng tên miền phụ; không lưu đường dẫn hay tham số truy vấn."
+  },
+  "legacyCookieSites": {
+    "message": "Danh sách tên miền và cài đặt cũ"
+  },
+  "removeProtection": {
+    "message": "Gỡ $SITE$",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "Gỡ cài đặt dịch vụ không được hỗ trợ"
+  },
+  "reviewChanges": {
+    "message": "Xem lại thay đổi"
+  },
+  "discardChanges": {
+    "message": "Hủy thay đổi"
+  },
+  "changesDiscarded": {
+    "message": "Đã tải cài đặt đã lưu"
+  },
+  "unsavedChanges": {
+    "message": "Thay đổi chưa được lưu. Dọn dẹp tự động vẫn dùng cài đặt đã lưu."
+  },
+  "settingsSaved": {
+    "message": "Đã lưu cài đặt. Không có dữ liệu nào bị xóa."
+  },
+  "settingsChanged": {
+    "message": "Cài đặt đã lưu đã thay đổi. Hãy hủy bản nháp này và xem lại cài đặt mới nhất trước khi tiếp tục."
+  },
+  "previewSaveTitle": {
+    "message": "Xem lại trước khi lưu"
+  },
+  "previewClearTitle": {
+    "message": "Xem lại lần dọn dẹp này"
+  },
+  "previewDelete": {
+    "message": "Xóa"
+  },
+  "previewKeep": {
+    "message": "Giữ"
+  },
+  "previewAllTime": {
+    "message": "Khoảng thời gian: từ trước đến nay"
+  },
+  "previewAllSites": {
+    "message": "tất cả trang web"
+  },
+  "previewExceptProtected": {
+    "message": "trừ các trang được bảo vệ"
+  },
+  "previewNoTargets": {
+    "message": "Chưa chọn loại dữ liệu"
+  },
+  "previewProtectedTypes": {
+    "message": "Trang được bảo vệ: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "Lưu cài đặt không chạy dọn dẹp. Cài đặt sẽ áp dụng vào lần dọn dẹp tiếp theo."
+  },
+  "confirmSave": {
+    "message": "Lưu cài đặt"
+  },
+  "confirmClear": {
+    "message": "Xóa theo cài đặt này"
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "Một số cài đặt bảo vệ không hợp lệ. Cookie, bộ nhớ đệm và bộ nhớ cục bộ sẽ không bị xóa cho đến khi sửa. Hãy kiểm tra dịch vụ, tên miền và địa chỉ."
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "Cookie được bảo vệ nhưng bộ nhớ đệm hoặc bộ nhớ cục bộ đã chọn vẫn bị xóa. Điều này có thể ảnh hưởng đến đăng nhập. Hãy mở rộng bảo vệ hoặc đổi loại dữ liệu."
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "Bảo vệ lưu trữ chỉ áp dụng cho địa chỉ chính xác, không bao gồm mọi tên miền phụ. Cookie có thể được bảo vệ trên toàn bộ tên miền có thể đăng ký."
+  },
+  "fixProtection": {
+    "message": "Mở rộng bảo vệ và xem lại"
+  },
+  "reportCompleted": {
+    "message": "Đã hoàn tất dọn dẹp"
+  },
+  "reportPartial": {
+    "message": "Một số tác vụ dọn dẹp chưa hoàn tất"
+  },
+  "reportFailed": {
+    "message": "Dọn dẹp thất bại"
+  },
+  "reportBlocked": {
+    "message": "Bỏ qua dọn dẹp do cài đặt bảo vệ"
+  },
+  "reportUnknown": {
+    "message": "Không thể xác nhận đã hoàn tất"
+  },
+  "reportRunning": {
+    "message": "Đang dọn dẹp"
+  },
+  "reportRetry": {
+    "message": "Đã thử lại khi khởi động"
+  },
+  "reportNotChecked": {
+    "message": "Kết quả thể hiện phản hồi của Chrome. Dữ liệu còn sót lại chưa được kiểm tra độc lập. Bạn tự xác nhận việc kiểm tra đăng nhập."
+  },
+  "reportProtectionApplied": {
+    "message": "Đã áp dụng ngoại lệ bảo vệ"
+  },
+  "reportSiteProtection": {
+    "message": "Cài đặt bảo vệ: cookie, bộ nhớ đệm và bộ nhớ cục bộ. Xem kết quả của từng loại."
+  },
+  "reportCookieProtection": {
+    "message": "Cài đặt bảo vệ: chỉ cookie. Xem kết quả của từng loại."
+  },
+  "reportPrivacy": {
+    "message": "Báo cáo chi tiết: tối đa 20 lần trong 7 ngày trên thiết bị này. Không ghi lại URL đã truy cập, tiêu đề trang hay giá trị cookie."
+  },
+  "resultCompleted": {
+    "message": "Chrome đã báo hoàn tất"
+  },
+  "resultFailed": {
+    "message": "Chrome không báo hoàn tất thành công"
+  },
+  "resultBlocked": {
+    "message": "Không thực hiện: cài đặt bảo vệ không hợp lệ"
+  },
+  "loginCheckTitle": {
+    "message": "Kiểm tra đăng nhập"
+  },
+  "openService": {
+    "message": "Mở $SERVICE$",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "Tôi vẫn đăng nhập"
+  },
+  "loginSignedOut": {
+    "message": "Tôi đã bị đăng xuất"
+  },
+  "loginNotChecked": {
+    "message": "Chưa kiểm tra trạng thái đăng nhập"
+  },
+  "loginUserKept": {
+    "message": "Bạn đã xác nhận: vẫn đăng nhập"
+  },
+  "loginUserSignedOut": {
+    "message": "Bạn đã báo: bị đăng xuất"
+  },
+  "loginTroubleshoot": {
+    "message": "Kiểm tra trang đăng nhập liên quan, SSO của tổ chức, công cụ dọn dẹp khác, cài đặt thoát Chrome và thời hạn phiên. Thêm địa chỉ còn thiếu vào bảo vệ đăng nhập."
+  },
+  "reportChangedSettings": {
+    "message": "Cài đặt đã thay đổi sau lần dọn dẹp này. Hãy chạy dọn dẹp với cài đặt mới trước khi ghi nhận kiểm tra đăng nhập."
+  },
+  "sectionNotifications": {
+    "message": "Thông báo"
+  },
+  "notificationModeLabel": {
+    "message": "Sau khi tự động xóa"
+  },
+  "notificationModeAuto": {
+    "message": "Chỉ 3 lần đầu"
+  },
+  "notificationModeAlways": {
+    "message": "Mọi lần"
+  },
+  "notificationModeOff": {
+    "message": "Tắt"
+  },
+  "notificationModeNote": {
+    "message": "Thông báo sẽ tự đóng. Bạn luôn có thể xem kết quả trong thẻ \"Kết quả\"."
+  },
+  "notificationModeSaved": {
+    "message": "Đã lưu cài đặt thông báo"
+  },
+  "desktopNotifAutoLast": {
+    "message": "Đây là thông báo tự động xóa cuối cùng. Bạn có thể bật lại trong cài đặt."
+  }
+}

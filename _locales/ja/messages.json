@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "終了時に閲覧履歴を自動削除 - Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Chrome終了時に閲覧履歴や選択したデータを自動削除。未完了の処理は次回起動時に再試行します。"
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "有効"
+  },
+  "pauseBtn": {
+    "message": "一時停止"
+  },
+  "pause30": {
+    "message": "30分"
+  },
+  "pause60": {
+    "message": "1時間"
+  },
+  "pauseToday": {
+    "message": "本日中"
+  },
+  "pauseManual": {
+    "message": "手動再開"
+  },
+  "pausedUntil": {
+    "message": "一時停止中（$TIME$まで）",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "一時停止中（手動再開）"
+  },
+  "resumeBtn": {
+    "message": "再開"
+  },
+  "tabBasic": {
+    "message": "基本"
+  },
+  "tabExclude": {
+    "message": "ログイン保持"
+  },
+  "tabFaq": {
+    "message": "FAQ"
+  },
+  "sectionPreset": {
+    "message": "削除モード"
+  },
+  "presetSafeTitle": {
+    "message": "安全: 履歴のみ"
+  },
+  "presetSafeDesc": {
+    "message": "ログイン状態を壊しにくい初期設定"
+  },
+  "presetStandardTitle": {
+    "message": "標準: 履歴 + キャッシュ"
+  },
+  "presetStandardDesc": {
+    "message": "普段使いに向いた軽いクリーンアップ"
+  },
+  "presetStrongTitle": {
+    "message": "強力: Cookie/Storageも削除"
+  },
+  "presetStrongDesc": {
+    "message": "Google等からログアウト。Sync一時停止に注意"
+  },
+  "sectionDataToClear": {
+    "message": "終了時に削除するデータ"
+  },
+  "browsingHistory": {
+    "message": "閲覧履歴"
+  },
+  "cache": {
+    "message": "キャッシュ"
+  },
+  "cookies": {
+    "message": "Cookie"
+  },
+  "cookieSyncWarning": {
+    "message": "Googleを含むWebサイトからログアウトし、Chrome Syncが一時停止する場合があります。Chromeプロフィールのアカウントは削除しません。"
+  },
+  "downloadHistory": {
+    "message": "ダウンロード履歴"
+  },
+  "formData": {
+    "message": "フォームデータ"
+  },
+  "localStorage": {
+    "message": "ローカルストレージ"
+  },
+  "sectionExclude": {
+    "message": "ログインを残すサイト（Cookie保持）"
+  },
+  "keepLoginNote": {
+    "message": "Cookie削除を使う場合でも、ここに入れたドメインのCookieは削除対象から除外します。"
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "例: google.com"
+  },
+  "addBtn": {
+    "message": "追加"
+  },
+  "emptyExclude": {
+    "message": "ログイン保持サイトはありません"
+  },
+  "clearNow": {
+    "message": "今すぐ削除"
+  },
+  "clearing": {
+    "message": "削除中…"
+  },
+  "cleared": {
+    "message": "削除しました"
+  },
+  "presetApplied": {
+    "message": "削除モードを変更しました"
+  },
+  "keepAdded": {
+    "message": "ログイン保持に追加しました"
+  },
+  "keepAlreadyAdded": {
+    "message": "すでに追加済みです"
+  },
+  "invalidDomain": {
+    "message": "有効なドメインを入力してください"
+  },
+  "clearFailed": {
+    "message": "削除に失敗しました"
+  },
+  "footerMsg": {
+    "message": "最後のウィンドウで削除。完了できない場合は次回起動直後に再実行します"
+  },
+  "settingsReviewLink": {
+    "message": "レビューを書く（任意）"
+  },
+  "settingsReviewNote": {
+    "message": "Chrome ウェブストアで使い心地を共有できます。良い点も改善点も歓迎します。"
+  },
+  "confirmCookiesEnable": {
+    "message": "Cookie削除を有効にすると、保持リスト外のWebサイトからログアウトします。Google Cookieも対象の場合はChrome Syncが一時停止することがあります。有効にしますか？"
+  },
+  "confirmCookiesClear": {
+    "message": "保持リスト外のCookieを削除します。Google等からログアウトし、Chrome Syncが一時停止する場合があります。続行しますか？"
+  },
+  "confirmStrongPreset": {
+    "message": "強力モードは、閲覧履歴、キャッシュ、Cookie、ダウンロード履歴、フォームデータ、ローカルストレージを削除します。Google等からログアウトし、Chrome Syncが一時停止する場合があります。続行しますか？"
+  },
+  "notifExit": {
+    "message": "終了時に自動削除"
+  },
+  "notifStartup": {
+    "message": "前回分の削除を起動時に完了"
+  },
+  "notifManual": {
+    "message": "手動削除"
+  },
+  "notifAuto": {
+    "message": "自動削除"
+  },
+  "notifDeleted": {
+    "message": "削除: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "削除記録はまだありません"
+  },
+  "lastClearEmptyDetail": {
+    "message": "最後のウィンドウで自動削除し、未完了時は次回起動時に完了します。"
+  },
+  "lastClearTitle": {
+    "message": "前回の削除: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / 削除対象: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "前回の削除に失敗: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "未完了のデータは次回起動時に再試行します。設定を確認し、「今すぐ削除」もお試しください。"
+  },
+  "onboardingTitle": {
+    "message": "まずは安全な設定で始めましょう"
+  },
+  "onboardingSafe": {
+    "message": "最初は閲覧履歴のみ削除します。"
+  },
+  "onboardingCookies": {
+    "message": "ログアウトしたい場合はCookie削除を有効にします（初期設定はオフ）。"
+  },
+  "onboardingGoogle": {
+    "message": "Google Cookieを削除するとChrome Syncが一時停止する場合があります。"
+  },
+  "onboardingDone": {
+    "message": "この設定で始める"
+  },
+  "onboardingKeepLogins": {
+    "message": "ログイン保持を設定"
+  },
+  "privacyPromise": {
+    "message": "プライバシー: 閲覧URLは保存・送信しません。設定はこのブラウザ内にのみ保存されます。"
+  },
+  "sectionFaq": {
+    "message": "よくある質問"
+  },
+  "faqMacQ": {
+    "message": "macOSでウィンドウを閉じたら削除されますか？"
+  },
+  "faqMacA": {
+    "message": "最後のウィンドウを閉じた通常の場合はその場で削除します。Chrome終了や強制終了で処理が間に合わない場合は、次回起動直後に完了します。"
+  },
+  "faqGoogleQ": {
+    "message": "Cookie削除でGoogleからログアウトしますか？"
+  },
+  "faqGoogleA": {
+    "message": "Googleを保持リストに入れなければ、GoogleのWebセッションも削除し、Chrome Syncが一時停止する場合があります。Chromeプロフィールのアカウント自体は削除しません。"
+  },
+  "faqAccountHistoryQ": {
+    "message": "Googleアカウントの検索履歴も削除しますか？"
+  },
+  "faqAccountHistoryA": {
+    "message": "この拡張が削除するのはChrome内のローカル履歴です。Googleに保存された履歴は「ウェブとアプリのアクティビティ」で管理してください。"
+  },
+  "faqCookieQ": {
+    "message": "Cookieを削除するとどうなりますか？"
+  },
+  "faqCookieA": {
+    "message": "Cookie削除は初期設定ではオフです。有効にすると多くのWebサイトからログアウトします。残したいサイトはログイン保持タブに追加してください。"
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "ご意見をお聞かせください"
+  },
+  "reviewPromptTitle": {
+    "message": "Auto Clear History の使い心地を共有しませんか？"
+  },
+  "reviewPromptBody": {
+    "message": "Chrome ウェブストアの公開レビュー、またはメールでのフィードバックを選べます。良い点も改善点も同じように歓迎します。"
+  },
+  "reviewPromptReview": {
+    "message": "レビューを書く"
+  },
+  "reviewPromptFeedback": {
+    "message": "メールで送る"
+  },
+  "reviewPromptLater": {
+    "message": "あとで"
+  },
+  "reviewPromptDismiss": {
+    "message": "表示しない"
+  },
+  "feedbackEmailBody": {
+    "message": "Kuuloa 宛\n\nAuto Clear History on Exit についてフィードバックがあります。\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "このアンケートは自動送信されません。選択内容はこのブラウザ内にのみ保存されます。"
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History - 削除完了"
+  },
+  "desktopNotifExitTitle": {
+    "message": "閲覧データの削除が完了しました"
+  },
+  "desktopNotifExit": {
+    "message": "Chrome終了時"
+  },
+  "desktopNotifStartup": {
+    "message": "前回分の削除を起動時に完了"
+  },
+  "desktopNotifManual": {
+    "message": "手動"
+  },
+  "desktopNotifSettings": {
+    "message": "設定を開く"
+  },
+  "desktopNotifExitBody": {
+    "message": "Chrome終了時に自動削除しました（$TIME$）。クリックで設定を開けます。",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "削除対象: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "$TRIGGER$に以下を削除しました（$TIME$）:\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "前回終了時に削除済みです"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "前回Chromeを閉じた時に削除済みです（$TIME$）。通知のみ遅れてお届けしています。",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "前回終了時の完了を確認できなかったため、今回の起動時に削除を実行しました（$TIME$）。",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "削除結果"
+  },
+  "serviceTemplates": {
+    "message": "保護したいサービスを選ぶ"
+  },
+  "serviceTemplatesNote": {
+    "message": "サービスごとの設定テンプレートです。ログイン状態を自動確認する機能ではありません。削除後に確認してください。組織のSSOには追加の保存先が必要な場合があります。"
+  },
+  "serviceGoogleNote": {
+    "message": "Cookieはgoogle.com全体が保護対象になります。サイトデータは下記の保存先だけが保護対象です。"
+  },
+  "serviceGitHubNote": {
+    "message": "GitHubとGistを含みます。企業独自のドメインや外部サインイン先は別途追加してください。"
+  },
+  "protectionScope": {
+    "message": "保護する範囲を見る"
+  },
+  "protectSiteData": {
+    "message": "キャッシュとローカルストレージも保護する"
+  },
+  "protectSiteDataNote": {
+    "message": "削除対象に選んだ種類に適用します。保護したサイトの閲覧履歴も削除されます。既存のCookieのみの保護設定は、保存するまで変わりません。"
+  },
+  "customOrigins": {
+    "message": "追加で保護するサインイン先"
+  },
+  "customOriginNote": {
+    "message": "保存するのは通信方式・ホスト名・ポートだけです。サブドメインごとに追加してください。パスや検索文字列は保存しません。"
+  },
+  "legacyCookieSites": {
+    "message": "ドメイン一覧・既存の設定"
+  },
+  "removeProtection": {
+    "message": "$SITE$を削除",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "未対応のサービス設定を削除"
+  },
+  "reviewChanges": {
+    "message": "変更内容を確認"
+  },
+  "discardChanges": {
+    "message": "変更を取り消す"
+  },
+  "changesDiscarded": {
+    "message": "保存済みの設定に戻しました"
+  },
+  "unsavedChanges": {
+    "message": "変更は未保存です。自動削除には保存済みの設定が使われます。"
+  },
+  "settingsSaved": {
+    "message": "設定を保存しました。データは削除していません。"
+  },
+  "settingsChanged": {
+    "message": "保存済みの設定が変更されました。変更を取り消して最新の設定を確認してから続けてください。"
+  },
+  "previewSaveTitle": {
+    "message": "保存する設定を確認"
+  },
+  "previewClearTitle": {
+    "message": "今回の削除内容を確認"
+  },
+  "previewDelete": {
+    "message": "消すもの"
+  },
+  "previewKeep": {
+    "message": "残すもの"
+  },
+  "previewAllTime": {
+    "message": "削除する期間：すべての期間"
+  },
+  "previewAllSites": {
+    "message": "全サイト"
+  },
+  "previewExceptProtected": {
+    "message": "保護対象を除く"
+  },
+  "previewNoTargets": {
+    "message": "削除する種類が選ばれていません"
+  },
+  "previewProtectedTypes": {
+    "message": "保護対象のサイト：$TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "保存だけでは削除を実行しません。次回の削除から適用します。"
+  },
+  "confirmSave": {
+    "message": "設定を保存"
+  },
+  "confirmClear": {
+    "message": "この内容で削除"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "保護設定に不正な値があります。修正するまでCookie・キャッシュ・ローカルストレージの削除を見送ります。サービス・ドメイン・保存先の一覧を確認してください。"
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "Cookieは保護されていますが、選択中のキャッシュやローカルストレージは削除されます。ログインに影響する場合があります。保護範囲を広げるか削除対象を変更してください。"
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "サイトデータは指定した保存先だけを保護します。すべてのサブドメインを自動で保護するわけではありません。Cookieは登録可能ドメイン全体が保護される場合があります。"
+  },
+  "fixProtection": {
+    "message": "保護範囲を広げて確認"
+  },
+  "reportCompleted": {
+    "message": "削除処理が完了しました"
+  },
+  "reportPartial": {
+    "message": "一部の削除処理が完了しませんでした"
+  },
+  "reportFailed": {
+    "message": "削除処理に失敗しました"
+  },
+  "reportBlocked": {
+    "message": "保護設定の問題により削除を見送りました"
+  },
+  "reportUnknown": {
+    "message": "完了を確認できませんでした"
+  },
+  "reportRunning": {
+    "message": "削除処理中"
+  },
+  "reportRetry": {
+    "message": "起動時に再実行"
+  },
+  "reportNotChecked": {
+    "message": "Chromeからの処理結果を表示しています。データの残存は独立に確認していません。ログイン維持は利用者が確認します。"
+  },
+  "reportProtectionApplied": {
+    "message": "保護対象を除外して実行しました"
+  },
+  "reportSiteProtection": {
+    "message": "保護設定：Cookie・キャッシュ・ローカルストレージ。適用結果は種類ごとの表示で確認してください。"
+  },
+  "reportCookieProtection": {
+    "message": "保護設定：Cookieのみ。適用結果は種類ごとの表示で確認してください。"
+  },
+  "reportPrivacy": {
+    "message": "詳細レポートはこの端末に最大20回・7日間保存します。閲覧URL・ページタイトル・Cookieの値は記録しません。"
+  },
+  "resultCompleted": {
+    "message": "Chromeから処理完了の通知"
+  },
+  "resultFailed": {
+    "message": "Chromeの処理が正常終了しませんでした"
+  },
+  "resultBlocked": {
+    "message": "保護設定の問題により未実行"
+  },
+  "loginCheckTitle": {
+    "message": "ログインを確かめる"
+  },
+  "openService": {
+    "message": "$SERVICE$を開く",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "ログインは維持されていた"
+  },
+  "loginSignedOut": {
+    "message": "ログアウトしていた"
+  },
+  "loginNotChecked": {
+    "message": "ログイン状態は未確認です"
+  },
+  "loginUserKept": {
+    "message": "利用者が確認：ログイン維持"
+  },
+  "loginUserSignedOut": {
+    "message": "利用者の報告：ログアウト"
+  },
+  "loginTroubleshoot": {
+    "message": "関連するサインイン先、組織のSSO、他の削除拡張やChrome終了時の設定、セッション期限を確認してください。不足する保存先はログイン保護に追加できます。"
+  },
+  "reportChangedSettings": {
+    "message": "この削除の後に設定が変わりました。新しい設定で削除を実行してからログイン確認を記録してください。"
+  },
+  "sectionNotifications": {
+    "message": "通知"
+  },
+  "notificationModeLabel": {
+    "message": "自動削除のあと"
+  },
+  "notificationModeAuto": {
+    "message": "最初の3回だけ表示"
+  },
+  "notificationModeAlways": {
+    "message": "毎回表示"
+  },
+  "notificationModeOff": {
+    "message": "表示しない"
+  },
+  "notificationModeNote": {
+    "message": "通知はしばらくすると自動で消えます。結果はいつでも「削除結果」タブで確認できます。"
+  },
+  "notificationModeSaved": {
+    "message": "通知の設定を保存しました"
+  },
+  "desktopNotifAutoLast": {
+    "message": "自動削除の通知はこれで最後です。設定からいつでも再び表示できます。"
+  }
+}

@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Chrome kapanırken geçmişi ve seçilen verileri temizler; tamamlanmazsa sonraki açılışta otomatik olarak yeniden dener."
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "Etkin"
+  },
+  "pauseBtn": {
+    "message": "Duraklat"
+  },
+  "pause30": {
+    "message": "30 dk"
+  },
+  "pause60": {
+    "message": "1 saat"
+  },
+  "pauseToday": {
+    "message": "Bugünün kalanı"
+  },
+  "pauseManual": {
+    "message": "Sürdürülene kadar"
+  },
+  "pausedUntil": {
+    "message": "Duraklatıldı ($TIME$ tarihine kadar)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "Duraklatıldı (elle sürdür)"
+  },
+  "resumeBtn": {
+    "message": "Sürdür"
+  },
+  "tabBasic": {
+    "message": "Ayarlar"
+  },
+  "tabExclude": {
+    "message": "Oturumu koru"
+  },
+  "tabFaq": {
+    "message": "SSS"
+  },
+  "sectionPreset": {
+    "message": "Temizleme modu"
+  },
+  "presetSafeTitle": {
+    "message": "Güvenli: yalnızca geçmiş"
+  },
+  "presetSafeDesc": {
+    "message": "Oturumları kapatma riski daha düşük varsayılan mod"
+  },
+  "presetStandardTitle": {
+    "message": "Standart: geçmiş + önbellek"
+  },
+  "presetStandardDesc": {
+    "message": "Günlük kullanım için hafif temizlik"
+  },
+  "presetStrongTitle": {
+    "message": "Kapsamlı: çerezler ve depolama da"
+  },
+  "presetStrongDesc": {
+    "message": "Google dahil sitelerden çıkış yapar; senkronizasyonu duraklatabilir"
+  },
+  "sectionDataToClear": {
+    "message": "Kapanışta silinecek veriler"
+  },
+  "browsingHistory": {
+    "message": "Tarama geçmişi"
+  },
+  "cache": {
+    "message": "Önbellek"
+  },
+  "cookies": {
+    "message": "Çerezler"
+  },
+  "cookieSyncWarning": {
+    "message": "Google dahil sitelerden çıkış yapar ve Chrome senkronizasyonunu duraklatabilir. Hesabı Chrome profilinden kaldırmaz."
+  },
+  "downloadHistory": {
+    "message": "İndirme geçmişi"
+  },
+  "formData": {
+    "message": "Form verileri"
+  },
+  "localStorage": {
+    "message": "Yerel depolama"
+  },
+  "sectionExclude": {
+    "message": "Oturumu açık kalacak siteler (çerezleri koru)"
+  },
+  "keepLoginNote": {
+    "message": "Bu alan adlarının çerezleri, çerez temizliğinden hariç tutulur."
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "ör. google.com"
+  },
+  "addBtn": {
+    "message": "Ekle"
+  },
+  "emptyExclude": {
+    "message": "Henüz korunacak site yok"
+  },
+  "clearNow": {
+    "message": "Şimdi temizle"
+  },
+  "clearing": {
+    "message": "Temizleniyor…"
+  },
+  "cleared": {
+    "message": "Temizlendi!"
+  },
+  "presetApplied": {
+    "message": "Temizleme modu güncellendi"
+  },
+  "keepAdded": {
+    "message": "Oturum koruma listesine eklendi"
+  },
+  "keepAlreadyAdded": {
+    "message": "Zaten eklenmiş"
+  },
+  "invalidDomain": {
+    "message": "Geçerli bir alan adı girin"
+  },
+  "clearFailed": {
+    "message": "Temizleme başarısız"
+  },
+  "footerMsg": {
+    "message": "Son pencere kapanınca temizler; kesintiye uğrarsa sonraki açılışta yeniden dener."
+  },
+  "settingsReviewLink": {
+    "message": "Yorum yaz (isteğe bağlı)"
+  },
+  "settingsReviewNote": {
+    "message": "Deneyiminizi Chrome Web Mağazası’nda paylaşın. Tüm görüşleriniz değerlidir."
+  },
+  "confirmCookiesEnable": {
+    "message": "Çerez temizliği, koruma listesi dışındaki sitelerden çıkış yapar. Google çerezleri dahilse Chrome senkronizasyonu duraklayabilir. Etkinleştirilsin mi?"
+  },
+  "confirmCookiesClear": {
+    "message": "Koruma listesi dışındaki çerezler silinecek. Google dahil sitelerden çıkış yapılır ve Chrome senkronizasyonu duraklayabilir. Devam edilsin mi?"
+  },
+  "confirmStrongPreset": {
+    "message": "Kapsamlı mod geçmişi, önbelleği, çerezleri, indirme geçmişini, form verilerini ve yerel depolamayı siler. Google dahil sitelerden çıkış yapar ve senkronizasyonu duraklatabilir. Devam edilsin mi?"
+  },
+  "notifExit": {
+    "message": "Kapanışta temizlendi"
+  },
+  "notifStartup": {
+    "message": "Önceki temizlik açılışta tamamlandı"
+  },
+  "notifManual": {
+    "message": "Elle temizlendi"
+  },
+  "notifAuto": {
+    "message": "Otomatik temizlendi"
+  },
+  "notifDeleted": {
+    "message": "Silinen: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "Henüz temizlik kaydı yok"
+  },
+  "lastClearEmptyDetail": {
+    "message": "Son pencere kapanınca temizler, kesintiye uğrarsa sonraki açılışta yeniden dener."
+  },
+  "lastClearTitle": {
+    "message": "Son temizlik: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / Silinen: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "Son temizlik başarısız: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "Bekleyen veriler sonraki açılışta yeniden işlenecek. Ayarları kontrol edin veya Şimdi temizle’yi kullanın."
+  },
+  "onboardingTitle": {
+    "message": "Güvenli ayarlarla başlayın"
+  },
+  "onboardingSafe": {
+    "message": "Varsayılan olarak yalnızca tarama geçmişi temizlenir."
+  },
+  "onboardingCookies": {
+    "message": "Sitelerden çıkış yapmak için Çerezler’i açın (varsayılan olarak kapalı)."
+  },
+  "onboardingGoogle": {
+    "message": "Google çerezlerini silmek Chrome senkronizasyonunu duraklatabilir."
+  },
+  "onboardingDone": {
+    "message": "Bu ayarlarla başla"
+  },
+  "onboardingKeepLogins": {
+    "message": "Oturum koruma listesini ayarla"
+  },
+  "privacyPromise": {
+    "message": "Gizlilik: Ziyaret edilen URL’ler saklanmaz veya gönderilmez. Ayarlar yalnızca bu tarayıcıda kalır."
+  },
+  "sectionFaq": {
+    "message": "SSS"
+  },
+  "faqMacQ": {
+    "message": "macOS’te pencereyi kapatmak temizliği başlatır mı?"
+  },
+  "faqMacA": {
+    "message": "Normalde son pencere kapandığında temizlik başlar. Chrome işlem bitmeden kapanırsa sonraki açılışta yeniden denenir."
+  },
+  "faqGoogleQ": {
+    "message": "Çerez temizliği Google oturumumu kapatır mı?"
+  },
+  "faqGoogleA": {
+    "message": "Google koruma listesinde değilse evet. Google web oturumu silinir ve Chrome senkronizasyonu duraklayabilir; hesap Chrome profilinden kaldırılmaz."
+  },
+  "faqAccountHistoryQ": {
+    "message": "Google Hesabı arama geçmişini siler mi?"
+  },
+  "faqAccountHistoryA": {
+    "message": "Hayır. Yalnızca yerel Chrome geçmişini temizler. Google’daki geçmiş, Web ve Uygulama Etkinliği’nde ayrıca yönetilir."
+  },
+  "faqCookieQ": {
+    "message": "Çerezler silinirse ne olur?"
+  },
+  "faqCookieA": {
+    "message": "Bu seçenek varsayılan olarak kapalıdır. Açılırsa birçok siteden çıkış yapılır. Önce korumak istediğiniz siteleri listeye ekleyin."
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "Deneyiminizi paylaşın"
+  },
+  "reviewPromptTitle": {
+    "message": "Auto Clear History deneyiminizi paylaşır mısınız?"
+  },
+  "reviewPromptBody": {
+    "message": "Chrome Web Mağazası’nda herkese açık yorum veya e-postayla özel geri bildirim seçin. Olumlu deneyimler ve geliştirme önerileri eşit derecede değerlidir."
+  },
+  "reviewPromptReview": {
+    "message": "Yorum yaz"
+  },
+  "reviewPromptFeedback": {
+    "message": "E-postayla geri bildirim"
+  },
+  "reviewPromptLater": {
+    "message": "Daha sonra"
+  },
+  "reviewPromptDismiss": {
+    "message": "Bir daha gösterme"
+  },
+  "feedbackEmailBody": {
+    "message": "Merhaba Kuuloa,\n\nAuto Clear History on Exit hakkında geri bildirimim var:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "Bu anket otomatik olarak hiçbir şey göndermez. Seçiminiz yalnızca bu tarayıcıda saklanır."
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History – Tamamlandı"
+  },
+  "desktopNotifExitTitle": {
+    "message": "Tarama verileri temizlendi"
+  },
+  "desktopNotifExit": {
+    "message": "Chrome kapanışında"
+  },
+  "desktopNotifStartup": {
+    "message": "Önceki temizlik açılışta tamamlandı"
+  },
+  "desktopNotifManual": {
+    "message": "Elle"
+  },
+  "desktopNotifSettings": {
+    "message": "Ayarları aç"
+  },
+  "desktopNotifExitBody": {
+    "message": "Chrome kapanırken temizlik tamamlandı ($TIME$). Ayarları açmak için tıklayın.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "Silinen: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "Temizlik: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "Önceki oturum temizlendi"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "Veriler Chrome son kapandığında zaten silindi ($TIME$). Bu bildirim gecikmeli gösteriliyor.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "Önceki çıkışta tamamlandığı doğrulanamadı. Temizlik bu başlangıçta tamamlandı ($TIME$).",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "Sonuçlar"
+  },
+  "serviceTemplates": {
+    "message": "Korunacak hizmetleri seçin"
+  },
+  "serviceTemplatesNote": {
+    "message": "Bunlar ayar şablonlarıdır, doğrulanmış oturum bilgisi değildir. Temizlikten sonra oturumunuzu kontrol edin. Kurumsal SSO için ek siteler gerekebilir."
+  },
+  "serviceGoogleNote": {
+    "message": "Çerezler google.com genelinde korunur. Site depolaması yalnızca aşağıdaki adreslerde korunur."
+  },
+  "serviceGitHubNote": {
+    "message": "GitHub ve Gist dahildir. Kurumsal alan adlarını ve harici oturum açma sağlayıcılarını ayrıca ekleyin."
+  },
+  "protectionScope": {
+    "message": "Koruma kapsamını göster"
+  },
+  "protectSiteData": {
+    "message": "Önbelleği ve yerel depolamayı da koru"
+  },
+  "protectSiteDataNote": {
+    "message": "Silmek için seçilen veri türlerine uygulanır. Korunan sitelerin geçmişi yine silinir. Yalnızca çerezleri koruyan mevcut ayarlar kaydedilene kadar değişmez."
+  },
+  "customOrigins": {
+    "message": "Ek oturum açma sitesi"
+  },
+  "customOriginNote": {
+    "message": "Yalnızca protokol, ana makine ve bağlantı noktası kaydedilir. Alt alan adlarını ayrı ekleyin; yollar ve sorgu parametreleri kaydedilmez."
+  },
+  "legacyCookieSites": {
+    "message": "Alan adları ve mevcut ayarlar"
+  },
+  "removeProtection": {
+    "message": "$SITE$ kaydını kaldır",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "Desteklenmeyen hizmet ayarını kaldır"
+  },
+  "reviewChanges": {
+    "message": "Değişiklikleri incele"
+  },
+  "discardChanges": {
+    "message": "Değişiklikleri iptal et"
+  },
+  "changesDiscarded": {
+    "message": "Kayıtlı ayarlar yüklendi"
+  },
+  "unsavedChanges": {
+    "message": "Değişiklikler kaydedilmedi. Otomatik temizlik hâlâ kayıtlı ayarları kullanır."
+  },
+  "settingsSaved": {
+    "message": "Ayarlar kaydedildi. Veri silinmedi."
+  },
+  "settingsChanged": {
+    "message": "Kayıtlı ayarlar değişti. Devam etmeden önce bu taslağı iptal edip güncel ayarları inceleyin."
+  },
+  "previewSaveTitle": {
+    "message": "Kaydetmeden önce incele"
+  },
+  "previewClearTitle": {
+    "message": "Bu temizliği incele"
+  },
+  "previewDelete": {
+    "message": "Sil"
+  },
+  "previewKeep": {
+    "message": "Koru"
+  },
+  "previewAllTime": {
+    "message": "Zaman aralığı: tüm zamanlar"
+  },
+  "previewAllSites": {
+    "message": "tüm siteler"
+  },
+  "previewExceptProtected": {
+    "message": "korunan siteler hariç"
+  },
+  "previewNoTargets": {
+    "message": "Veri türü seçilmedi"
+  },
+  "previewProtectedTypes": {
+    "message": "Korunan siteler: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "Kaydetmek temizliği başlatmaz. Ayarlar bir sonraki temizlikte uygulanır."
+  },
+  "confirmSave": {
+    "message": "Ayarları kaydet"
+  },
+  "confirmClear": {
+    "message": "Bu ayarlarla sil"
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "Bazı koruma ayarları geçersiz. Düzeltilene kadar çerezler, önbellek ve yerel depolama silinmez. Hizmetleri, alan adlarını ve adresleri inceleyin."
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "Çerezler korunuyor ancak seçilen önbellek veya yerel depolama silinecek. Bu, oturumu etkileyebilir. Korumayı genişletin veya veri türlerini değiştirin."
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "Depolama koruması tüm alt alan adlarını değil, yalnızca tam adresleri kapsar. Çerezler kaydedilebilir alan adının tamamında korunabilir."
+  },
+  "fixProtection": {
+    "message": "Korumayı genişlet ve incele"
+  },
+  "reportCompleted": {
+    "message": "Temizlik tamamlandı"
+  },
+  "reportPartial": {
+    "message": "Bazı temizlik işlemleri tamamlanmadı"
+  },
+  "reportFailed": {
+    "message": "Temizlik başarısız"
+  },
+  "reportBlocked": {
+    "message": "Koruma ayarları nedeniyle temizlik atlandı"
+  },
+  "reportUnknown": {
+    "message": "Tamamlandığı doğrulanamadı"
+  },
+  "reportRunning": {
+    "message": "Temizlik sürüyor"
+  },
+  "reportRetry": {
+    "message": "Başlangıçta yeniden denendi"
+  },
+  "reportNotChecked": {
+    "message": "Sonuçlar Chrome’un yanıtını gösterir. Kalan veriler bağımsız olarak denetlenmedi. Oturum kontrolünü siz onaylarsınız."
+  },
+  "reportProtectionApplied": {
+    "message": "Koruma istisnaları uygulandı"
+  },
+  "reportSiteProtection": {
+    "message": "Koruma ayarı: çerezler, önbellek ve yerel depolama. Her türün sonucunu inceleyin."
+  },
+  "reportCookieProtection": {
+    "message": "Koruma ayarı: yalnızca çerezler. Her türün sonucunu inceleyin."
+  },
+  "reportPrivacy": {
+    "message": "Ayrıntılı raporlar bu cihazda en fazla 20 işlem ve 7 gün tutulur. Ziyaret edilen URL’ler, sayfa başlıkları ve çerez değerleri kaydedilmez."
+  },
+  "resultCompleted": {
+    "message": "Chrome tamamlandığını bildirdi"
+  },
+  "resultFailed": {
+    "message": "Chrome başarıyla tamamlandığını bildirmedi"
+  },
+  "resultBlocked": {
+    "message": "Atlandı: geçersiz koruma ayarları"
+  },
+  "loginCheckTitle": {
+    "message": "Oturumunuzu kontrol edin"
+  },
+  "openService": {
+    "message": "$SERVICE$ hizmetini aç",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "Oturumum açık kaldı"
+  },
+  "loginSignedOut": {
+    "message": "Oturumum kapanmıştı"
+  },
+  "loginNotChecked": {
+    "message": "Oturum durumu kontrol edilmedi"
+  },
+  "loginUserKept": {
+    "message": "Sizin onayınız: oturum açık kaldı"
+  },
+  "loginUserSignedOut": {
+    "message": "Sizin bildiriminiz: oturum kapandı"
+  },
+  "loginTroubleshoot": {
+    "message": "İlgili oturum açma sitelerini, kurumsal SSO’yu, diğer temizleyicileri, Chrome çıkış ayarlarını ve oturum süresini kontrol edin. Eksik adresleri oturum korumasına ekleyin."
+  },
+  "reportChangedSettings": {
+    "message": "Bu işlemden sonra ayarlar değişti. Oturum kontrolünü kaydetmeden önce yeni ayarlarla temizlik yapın."
+  },
+  "sectionNotifications": {
+    "message": "Bildirimler"
+  },
+  "notificationModeLabel": {
+    "message": "Otomatik temizlikten sonra"
+  },
+  "notificationModeAuto": {
+    "message": "Yalnızca ilk 3 kez"
+  },
+  "notificationModeAlways": {
+    "message": "Her seferinde"
+  },
+  "notificationModeOff": {
+    "message": "Kapalı"
+  },
+  "notificationModeNote": {
+    "message": "Bildirimler kendiliğinden kapanır. Sonuçları her zaman \"Sonuçlar\" sekmesinde görebilirsiniz."
+  },
+  "notificationModeSaved": {
+    "message": "Bildirim ayarı kaydedildi"
+  },
+  "desktopNotifAutoLast": {
+    "message": "Bu, son otomatik temizlik bildirimidir. Bildirimleri ayarlardan yeniden açabilirsiniz."
+  }
+}

@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "امسح سجل Chrome والبيانات المحددة عند الإغلاق، مع إعادة المحاولة تلقائيًا عند التشغيل التالي إذا لم يكتمل المسح."
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "مفعّل"
+  },
+  "pauseBtn": {
+    "message": "إيقاف مؤقت"
+  },
+  "pause30": {
+    "message": "30 دقيقة"
+  },
+  "pause60": {
+    "message": "ساعة واحدة"
+  },
+  "pauseToday": {
+    "message": "لبقية اليوم"
+  },
+  "pauseManual": {
+    "message": "حتى الاستئناف"
+  },
+  "pausedUntil": {
+    "message": "متوقف مؤقتًا (حتى $TIME$)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "متوقف مؤقتًا (استئناف يدوي)"
+  },
+  "resumeBtn": {
+    "message": "استئناف"
+  },
+  "tabBasic": {
+    "message": "الإعدادات"
+  },
+  "tabExclude": {
+    "message": "إبقاء تسجيل الدخول"
+  },
+  "tabFaq": {
+    "message": "أسئلة شائعة"
+  },
+  "sectionPreset": {
+    "message": "وضع التنظيف"
+  },
+  "presetSafeTitle": {
+    "message": "آمن: السجل فقط"
+  },
+  "presetSafeDesc": {
+    "message": "الوضع الافتراضي الأقل احتمالًا لتسجيل خروجك"
+  },
+  "presetStandardTitle": {
+    "message": "قياسي: السجل وذاكرة التخزين المؤقت"
+  },
+  "presetStandardDesc": {
+    "message": "تنظيف خفيف للتصفح اليومي"
+  },
+  "presetStrongTitle": {
+    "message": "شامل: ملفات الارتباط والتخزين أيضًا"
+  },
+  "presetStrongDesc": {
+    "message": "يسجل الخروج من المواقع، ومنها Google؛ وقد يوقف المزامنة مؤقتًا"
+  },
+  "sectionDataToClear": {
+    "message": "البيانات المراد مسحها عند الإغلاق"
+  },
+  "browsingHistory": {
+    "message": "سجل التصفح"
+  },
+  "cache": {
+    "message": "ذاكرة التخزين المؤقت"
+  },
+  "cookies": {
+    "message": "ملفات تعريف الارتباط"
+  },
+  "cookieSyncWarning": {
+    "message": "يسجل الخروج من المواقع، ومنها Google، وقد يوقف مزامنة Chrome مؤقتًا. لا يزيل الحساب من ملف Chrome الشخصي."
+  },
+  "downloadHistory": {
+    "message": "سجل التنزيلات"
+  },
+  "formData": {
+    "message": "بيانات النماذج"
+  },
+  "localStorage": {
+    "message": "التخزين المحلي"
+  },
+  "sectionExclude": {
+    "message": "مواقع لإبقاء تسجيل الدخول (حفظ ملفات الارتباط)"
+  },
+  "keepLoginNote": {
+    "message": "تُستثنى ملفات الارتباط لهذه النطاقات من حذف ملفات الارتباط."
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "مثال: google.com"
+  },
+  "addBtn": {
+    "message": "إضافة"
+  },
+  "emptyExclude": {
+    "message": "لا توجد مواقع محفوظة بعد"
+  },
+  "clearNow": {
+    "message": "مسح الآن"
+  },
+  "clearing": {
+    "message": "جارٍ المسح…"
+  },
+  "cleared": {
+    "message": "تم المسح!"
+  },
+  "presetApplied": {
+    "message": "تم تحديث وضع التنظيف"
+  },
+  "keepAdded": {
+    "message": "تمت الإضافة إلى قائمة إبقاء تسجيل الدخول"
+  },
+  "keepAlreadyAdded": {
+    "message": "مضاف بالفعل"
+  },
+  "invalidDomain": {
+    "message": "أدخل نطاقًا صالحًا"
+  },
+  "clearFailed": {
+    "message": "تعذر المسح"
+  },
+  "footerMsg": {
+    "message": "ينظف عند إغلاق آخر نافذة؛ وإذا انقطع، يعيد المحاولة عند التشغيل التالي."
+  },
+  "settingsReviewLink": {
+    "message": "كتابة مراجعة (اختياري)"
+  },
+  "settingsReviewNote": {
+    "message": "شارك تجربتك في سوق Chrome الإلكتروني. نرحب بجميع الملاحظات."
+  },
+  "confirmCookiesEnable": {
+    "message": "يؤدي مسح ملفات الارتباط إلى تسجيل الخروج من المواقع خارج قائمة الحفظ. إذا شمل ملفات Google فقد تتوقف مزامنة Chrome مؤقتًا. هل تريد تفعيله؟"
+  },
+  "confirmCookiesClear": {
+    "message": "ستُحذف ملفات الارتباط خارج قائمة الحفظ. سيؤدي ذلك إلى تسجيل الخروج من المواقع، ومنها Google، وقد يوقف مزامنة Chrome مؤقتًا. هل تريد المتابعة؟"
+  },
+  "confirmStrongPreset": {
+    "message": "يمسح الوضع الشامل السجل وذاكرة التخزين المؤقت وملفات الارتباط وسجل التنزيلات والنماذج والتخزين المحلي. يسجل الخروج من المواقع، ومنها Google، وقد يوقف المزامنة مؤقتًا. هل تريد المتابعة؟"
+  },
+  "notifExit": {
+    "message": "تم المسح عند الإغلاق"
+  },
+  "notifStartup": {
+    "message": "اكتمل التنظيف السابق عند التشغيل"
+  },
+  "notifManual": {
+    "message": "تم المسح يدويًا"
+  },
+  "notifAuto": {
+    "message": "تم المسح تلقائيًا"
+  },
+  "notifDeleted": {
+    "message": "المحذوف: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "لا يوجد سجل تنظيف بعد"
+  },
+  "lastClearEmptyDetail": {
+    "message": "ينظف عند إغلاق آخر نافذة ويعيد المحاولة عند التشغيل التالي إذا انقطع."
+  },
+  "lastClearTitle": {
+    "message": "آخر تنظيف: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / المحذوف: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "فشل آخر تنظيف: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "ستُعاد محاولة معالجة البيانات المعلقة عند التشغيل التالي. تحقق من الإعدادات أو استخدم مسح الآن."
+  },
+  "onboardingTitle": {
+    "message": "ابدأ بإعدادات آمنة"
+  },
+  "onboardingSafe": {
+    "message": "يُمسح سجل التصفح فقط افتراضيًا."
+  },
+  "onboardingCookies": {
+    "message": "فعّل ملفات الارتباط لتسجيل الخروج من المواقع (معطّل افتراضيًا)."
+  },
+  "onboardingGoogle": {
+    "message": "قد يؤدي حذف ملفات Google إلى إيقاف مزامنة Chrome مؤقتًا."
+  },
+  "onboardingDone": {
+    "message": "استخدام هذه الإعدادات"
+  },
+  "onboardingKeepLogins": {
+    "message": "إعداد قائمة إبقاء تسجيل الدخول"
+  },
+  "privacyPromise": {
+    "message": "الخصوصية: لا تُحفظ عناوين الصفحات التي تزورها ولا تُرسل. تبقى الإعدادات في هذا المتصفح فقط."
+  },
+  "sectionFaq": {
+    "message": "أسئلة شائعة"
+  },
+  "faqMacQ": {
+    "message": "هل يبدأ التنظيف عند إغلاق نافذة في macOS؟"
+  },
+  "faqMacA": {
+    "message": "يبدأ عادةً عند إغلاق آخر نافذة. إذا أُغلق Chrome قبل اكتماله، تُعاد المحاولة عند التشغيل التالي."
+  },
+  "faqGoogleQ": {
+    "message": "هل يؤدي مسح ملفات الارتباط إلى تسجيل الخروج من Google؟"
+  },
+  "faqGoogleA": {
+    "message": "نعم، إلا إذا كان Google في قائمة الحفظ. تُحذف جلسة Google على الويب وقد تتوقف مزامنة Chrome مؤقتًا، لكن الحساب يبقى في ملف Chrome الشخصي."
+  },
+  "faqAccountHistoryQ": {
+    "message": "هل يحذف سجل البحث في حساب Google؟"
+  },
+  "faqAccountHistoryA": {
+    "message": "لا. يمسح سجل Chrome المحلي فقط. يُدار السجل المحفوظ لدى Google بشكل منفصل في نشاط الويب والتطبيقات."
+  },
+  "faqCookieQ": {
+    "message": "ماذا يحدث عند مسح ملفات الارتباط؟"
+  },
+  "faqCookieA": {
+    "message": "هذا الخيار معطّل افتراضيًا. تفعيله يسجل خروجك من مواقع كثيرة. أضف المواقع التي تريد حفظها إلى قائمة إبقاء تسجيل الدخول أولًا."
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "شارك تجربتك"
+  },
+  "reviewPromptTitle": {
+    "message": "هل تود مشاركة تجربتك مع Auto Clear History؟"
+  },
+  "reviewPromptBody": {
+    "message": "اختر مراجعة عامة في سوق Chrome الإلكتروني أو ملاحظات خاصة بالبريد. نرحب بالتجارب الإيجابية واقتراحات التحسين على حد سواء."
+  },
+  "reviewPromptReview": {
+    "message": "كتابة مراجعة"
+  },
+  "reviewPromptFeedback": {
+    "message": "إرسال ملاحظات بالبريد"
+  },
+  "reviewPromptLater": {
+    "message": "لاحقًا"
+  },
+  "reviewPromptDismiss": {
+    "message": "عدم العرض مجددًا"
+  },
+  "feedbackEmailBody": {
+    "message": "مرحبًا Kuuloa،\n\nلدي ملاحظات حول Auto Clear History on Exit:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "لا يرسل هذا الاستبيان أي شيء تلقائيًا. يُحفظ اختيارك في هذا المتصفح فقط."
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History - تم"
+  },
+  "desktopNotifExitTitle": {
+    "message": "تم مسح بيانات التصفح"
+  },
+  "desktopNotifExit": {
+    "message": "عند إغلاق Chrome"
+  },
+  "desktopNotifStartup": {
+    "message": "اكتمل التنظيف السابق عند التشغيل"
+  },
+  "desktopNotifManual": {
+    "message": "يدوي"
+  },
+  "desktopNotifSettings": {
+    "message": "فتح الإعدادات"
+  },
+  "desktopNotifExitBody": {
+    "message": "اكتمل التنظيف عند إغلاق Chrome ($TIME$). انقر لفتح الإعدادات.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "المحذوف: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "التنظيف: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "تم تنظيف الجلسة السابقة"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "مُسحت البيانات بالفعل عند إغلاق Chrome آخر مرة ($TIME$). هذا الإشعار فقط ظهر متأخرًا.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "لم يتأكد الاكتمال عند الخروج السابق. اكتمل التنظيف عند بدء التشغيل الحالي ($TIME$).",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "النتائج"
+  },
+  "serviceTemplates": {
+    "message": "اختر الخدمات التي تريد حمايتها"
+  },
+  "serviceTemplatesNote": {
+    "message": "هذه قوالب إعدادات وليست تحققًا من تسجيل الدخول. تحقق من دخولك بعد التنظيف. قد يتطلب تسجيل الدخول الموحد لمؤسستك إضافة مواقع أخرى."
+  },
+  "serviceGoogleNote": {
+    "message": "تتم حماية ملفات تعريف الارتباط في نطاق google.com بالكامل. تُحمى بيانات تخزين المواقع في العناوين أدناه فقط."
+  },
+  "serviceGitHubNote": {
+    "message": "يشمل GitHub وGist. أضف نطاقات المؤسسة وموفري تسجيل الدخول الخارجيين بشكل منفصل."
+  },
+  "protectionScope": {
+    "message": "عرض نطاق الحماية"
+  },
+  "protectSiteData": {
+    "message": "حماية ذاكرة التخزين المؤقت والتخزين المحلي أيضًا"
+  },
+  "protectSiteDataNote": {
+    "message": "ينطبق على أنواع البيانات المحددة للحذف. يظل سجل تصفح المواقع المحمية ضمن الحذف. لا تتغير إعدادات حماية ملفات تعريف الارتباط القديمة حتى تحفظها."
+  },
+  "customOrigins": {
+    "message": "موقع إضافي لتسجيل الدخول"
+  },
+  "customOriginNote": {
+    "message": "يُحفظ البروتوكول والمضيف والمنفذ فقط. أضف كل نطاق فرعي على حدة؛ لا تُحفظ المسارات أو معاملات الاستعلام."
+  },
+  "legacyCookieSites": {
+    "message": "قائمة النطاقات والإعدادات السابقة"
+  },
+  "removeProtection": {
+    "message": "إزالة $SITE$",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "إزالة إعداد خدمة غير مدعومة"
+  },
+  "reviewChanges": {
+    "message": "مراجعة التغييرات"
+  },
+  "discardChanges": {
+    "message": "تجاهل التغييرات"
+  },
+  "changesDiscarded": {
+    "message": "تم تحميل الإعدادات المحفوظة"
+  },
+  "unsavedChanges": {
+    "message": "لم تُحفظ التغييرات. لا يزال التنظيف التلقائي يستخدم الإعدادات المحفوظة."
+  },
+  "settingsSaved": {
+    "message": "تم حفظ الإعدادات. لم تُحذف أي بيانات."
+  },
+  "settingsChanged": {
+    "message": "تغيرت الإعدادات المحفوظة. تجاهل هذه المسودة وراجع أحدث الإعدادات قبل المتابعة."
+  },
+  "previewSaveTitle": {
+    "message": "مراجعة الإعدادات قبل الحفظ"
+  },
+  "previewClearTitle": {
+    "message": "مراجعة عملية التنظيف هذه"
+  },
+  "previewDelete": {
+    "message": "حذف"
+  },
+  "previewKeep": {
+    "message": "احتفاظ"
+  },
+  "previewAllTime": {
+    "message": "الفترة الزمنية: كل الوقت"
+  },
+  "previewAllSites": {
+    "message": "جميع المواقع"
+  },
+  "previewExceptProtected": {
+    "message": "باستثناء المواقع المحمية"
+  },
+  "previewNoTargets": {
+    "message": "لم تُحدد أنواع بيانات"
+  },
+  "previewProtectedTypes": {
+    "message": "المواقع المحمية: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "الحفظ لا يُشغّل التنظيف. تسري هذه الإعدادات على عملية التنظيف التالية."
+  },
+  "confirmSave": {
+    "message": "حفظ الإعدادات"
+  },
+  "confirmClear": {
+    "message": "الحذف بهذه الإعدادات"
+  },
+  "cancel": {
+    "message": "إلغاء"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "بعض إعدادات الحماية غير صالحة. لن تُحذف ملفات تعريف الارتباط أو ذاكرة التخزين المؤقت أو التخزين المحلي حتى تصحيحها. راجع الخدمات والنطاقات والعناوين."
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "ملفات تعريف الارتباط محمية، لكن ذاكرة التخزين المؤقت أو التخزين المحلي المحدد سيُحذف. قد يؤثر ذلك على تسجيل الدخول. وسّع الحماية أو غيّر أنواع البيانات."
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "تشمل حماية التخزين العناوين المحددة بدقة فقط، وليس جميع النطاقات الفرعية. قد تُحمى ملفات تعريف الارتباط على مستوى النطاق القابل للتسجيل بالكامل."
+  },
+  "fixProtection": {
+    "message": "توسيع الحماية ومراجعتها"
+  },
+  "reportCompleted": {
+    "message": "اكتمل التنظيف"
+  },
+  "reportPartial": {
+    "message": "لم تكتمل بعض مهام التنظيف"
+  },
+  "reportFailed": {
+    "message": "فشل التنظيف"
+  },
+  "reportBlocked": {
+    "message": "تم تجاوز التنظيف بسبب إعدادات الحماية"
+  },
+  "reportUnknown": {
+    "message": "تعذر تأكيد الاكتمال"
+  },
+  "reportRunning": {
+    "message": "جارٍ التنظيف"
+  },
+  "reportRetry": {
+    "message": "أُعيدت المحاولة عند بدء التشغيل"
+  },
+  "reportNotChecked": {
+    "message": "تعرض النتائج استجابة Chrome. لم يُتحقق بشكل مستقل من البيانات المتبقية. أنت من يؤكد التحقق من تسجيل الدخول."
+  },
+  "reportProtectionApplied": {
+    "message": "تم تطبيق استثناءات الحماية"
+  },
+  "reportSiteProtection": {
+    "message": "إعداد الحماية: ملفات تعريف الارتباط وذاكرة التخزين المؤقت والتخزين المحلي. راجع نتيجة كل نوع."
+  },
+  "reportCookieProtection": {
+    "message": "إعداد الحماية: ملفات تعريف الارتباط فقط. راجع نتيجة كل نوع."
+  },
+  "reportPrivacy": {
+    "message": "تقارير مفصلة: حتى 20 عملية لمدة 7 أيام على هذا الجهاز. لا تُسجّل عناوين الصفحات التي زرتها أو عناوينها النصية أو قيم ملفات تعريف الارتباط."
+  },
+  "resultCompleted": {
+    "message": "أبلغ Chrome عن اكتمال المعالجة"
+  },
+  "resultFailed": {
+    "message": "لم يُبلغ Chrome عن اكتمال ناجح"
+  },
+  "resultBlocked": {
+    "message": "لم يُنفذ: إعدادات حماية غير صالحة"
+  },
+  "loginCheckTitle": {
+    "message": "تحقق من تسجيل الدخول"
+  },
+  "openService": {
+    "message": "فتح $SERVICE$",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "بقيت مسجّل الدخول"
+  },
+  "loginSignedOut": {
+    "message": "تم تسجيل خروجي"
+  },
+  "loginNotChecked": {
+    "message": "لم يتم التحقق من حالة تسجيل الدخول"
+  },
+  "loginUserKept": {
+    "message": "أكدتَ: تم الاحتفاظ بتسجيل الدخول"
+  },
+  "loginUserSignedOut": {
+    "message": "أبلغتَ: تم تسجيل الخروج"
+  },
+  "loginTroubleshoot": {
+    "message": "راجع مواقع الدخول المرتبطة وتسجيل الدخول الموحد وأدوات التنظيف الأخرى وإعدادات الخروج من Chrome وانتهاء الجلسة. أضف العناوين الناقصة إلى حماية تسجيل الدخول."
+  },
+  "reportChangedSettings": {
+    "message": "تغيرت الإعدادات بعد هذه العملية. شغّل التنظيف بالإعدادات الجديدة قبل تسجيل نتيجة التحقق من الدخول."
+  },
+  "sectionNotifications": {
+    "message": "الإشعارات"
+  },
+  "notificationModeLabel": {
+    "message": "بعد المسح التلقائي"
+  },
+  "notificationModeAuto": {
+    "message": "أول 3 مرات فقط"
+  },
+  "notificationModeAlways": {
+    "message": "في كل مرة"
+  },
+  "notificationModeOff": {
+    "message": "إيقاف"
+  },
+  "notificationModeNote": {
+    "message": "تُغلق الإشعارات تلقائيًا. يمكنك دائمًا مراجعة النتائج في علامة التبويب \"النتائج\"."
+  },
+  "notificationModeSaved": {
+    "message": "تم حفظ إعداد الإشعارات"
+  },
+  "desktopNotifAutoLast": {
+    "message": "هذا آخر إشعار للمسح التلقائي. يمكنك إعادة تفعيل الإشعارات من الإعدادات."
+  }
+}

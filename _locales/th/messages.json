@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "ล้างประวัติ Chrome เมื่อปิด ปกป้องข้อมูลการเข้าสู่ระบบที่เลือก และดูผลการล้างข้อมูล"
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "เปิดใช้งาน"
+  },
+  "pauseBtn": {
+    "message": "หยุดชั่วคราว"
+  },
+  "pause30": {
+    "message": "30 นาที"
+  },
+  "pause60": {
+    "message": "1 ชั่วโมง"
+  },
+  "pauseToday": {
+    "message": "ช่วงที่เหลือของวันนี้"
+  },
+  "pauseManual": {
+    "message": "จนกว่าจะเปิดต่อ"
+  },
+  "pausedUntil": {
+    "message": "หยุดชั่วคราว (ถึง $TIME$)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "หยุดชั่วคราว (เปิดต่อเอง)"
+  },
+  "resumeBtn": {
+    "message": "เปิดต่อ"
+  },
+  "tabBasic": {
+    "message": "การตั้งค่า"
+  },
+  "tabExclude": {
+    "message": "คงการเข้าสู่ระบบ"
+  },
+  "tabFaq": {
+    "message": "คำถาม"
+  },
+  "sectionPreset": {
+    "message": "โหมดการล้าง"
+  },
+  "presetSafeTitle": {
+    "message": "ปลอดภัย: เฉพาะประวัติ"
+  },
+  "presetSafeDesc": {
+    "message": "โหมดเริ่มต้นที่มีโอกาสทำให้ออกจากระบบน้อยกว่า"
+  },
+  "presetStandardTitle": {
+    "message": "มาตรฐาน: ประวัติและแคช"
+  },
+  "presetStandardDesc": {
+    "message": "ล้างข้อมูลเบา ๆ สำหรับการใช้งานทั่วไป"
+  },
+  "presetStrongTitle": {
+    "message": "เต็มรูปแบบ: รวมคุกกี้และที่เก็บข้อมูล"
+  },
+  "presetStrongDesc": {
+    "message": "ออกจากระบบเว็บไซต์รวมถึง Google และอาจหยุดการซิงค์"
+  },
+  "sectionDataToClear": {
+    "message": "ข้อมูลที่จะล้างเมื่อปิด"
+  },
+  "browsingHistory": {
+    "message": "ประวัติการเข้าชม"
+  },
+  "cache": {
+    "message": "แคช"
+  },
+  "cookies": {
+    "message": "คุกกี้"
+  },
+  "cookieSyncWarning": {
+    "message": "ทำให้ออกจากระบบเว็บไซต์รวมถึง Google และอาจหยุดการซิงค์ Chrome ชั่วคราว แต่ไม่ลบบัญชีออกจากโปรไฟล์ Chrome"
+  },
+  "downloadHistory": {
+    "message": "ประวัติการดาวน์โหลด"
+  },
+  "formData": {
+    "message": "ข้อมูลแบบฟอร์ม"
+  },
+  "localStorage": {
+    "message": "ที่เก็บข้อมูลในเครื่อง"
+  },
+  "sectionExclude": {
+    "message": "เว็บไซต์ที่ต้องการคงการเข้าสู่ระบบ (เก็บคุกกี้)"
+  },
+  "keepLoginNote": {
+    "message": "เมื่อล้างคุกกี้ จะยกเว้นคุกกี้ของโดเมนเหล่านี้จากการลบ"
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "เช่น google.com"
+  },
+  "addBtn": {
+    "message": "เพิ่ม"
+  },
+  "emptyExclude": {
+    "message": "ยังไม่ได้เพิ่มเว็บไซต์"
+  },
+  "clearNow": {
+    "message": "ล้างตอนนี้"
+  },
+  "clearing": {
+    "message": "กำลังล้าง…"
+  },
+  "cleared": {
+    "message": "ล้างแล้ว!"
+  },
+  "presetApplied": {
+    "message": "เปลี่ยนโหมดการล้างแล้ว"
+  },
+  "keepAdded": {
+    "message": "เพิ่มในรายการปกป้องการเข้าสู่ระบบแล้ว"
+  },
+  "keepAlreadyAdded": {
+    "message": "เพิ่มไว้แล้ว"
+  },
+  "invalidDomain": {
+    "message": "ป้อนโดเมนที่ถูกต้อง"
+  },
+  "clearFailed": {
+    "message": "ล้างไม่สำเร็จ"
+  },
+  "footerMsg": {
+    "message": "ล้างเมื่อปิดหน้าต่างสุดท้าย หากถูกขัดจังหวะ จะลองอีกครั้งทันทีที่เปิดครั้งถัดไป"
+  },
+  "settingsReviewLink": {
+    "message": "เขียนรีวิว (ไม่บังคับ)"
+  },
+  "settingsReviewNote": {
+    "message": "แบ่งปันประสบการณ์ใน Chrome Web Store ยินดีรับทุกความคิดเห็น"
+  },
+  "confirmCookiesEnable": {
+    "message": "การล้างคุกกี้จะทำให้ออกจากระบบเว็บไซต์นอกรายการปกป้อง หากล้างคุกกี้ Google อาจหยุดการซิงค์ Chrome ชั่วคราว ต้องการเปิดการล้างคุกกี้หรือไม่?"
+  },
+  "confirmCookiesClear": {
+    "message": "คุกกี้นอกรายการปกป้องจะถูกลบ ทำให้ออกจากระบบเว็บไซต์รวมถึง Google และอาจหยุดการซิงค์ Chrome ชั่วคราว ต้องการดำเนินการต่อหรือไม่?"
+  },
+  "confirmStrongPreset": {
+    "message": "โหมดเต็มรูปแบบล้างประวัติ แคช คุกกี้ ประวัติการดาวน์โหลด ข้อมูลแบบฟอร์ม และที่เก็บข้อมูลในเครื่อง ทำให้ออกจากระบบเว็บไซต์รวมถึง Google และอาจหยุดการซิงค์ Chrome ต้องการดำเนินการต่อหรือไม่?"
+  },
+  "notifExit": {
+    "message": "ล้างเมื่อปิดแล้ว"
+  },
+  "notifStartup": {
+    "message": "ล้างเซสชันก่อนหน้าเมื่อเริ่มแล้ว"
+  },
+  "notifManual": {
+    "message": "ล้างด้วยตนเองแล้ว"
+  },
+  "notifAuto": {
+    "message": "ล้างอัตโนมัติแล้ว"
+  },
+  "notifDeleted": {
+    "message": "ลบแล้ว: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "ยังไม่มีบันทึกการล้าง"
+  },
+  "lastClearEmptyDetail": {
+    "message": "ล้างเมื่อปิดหน้าต่างสุดท้าย หากถูกขัดจังหวะ จะลองอีกครั้งเมื่อเปิดครั้งถัดไป"
+  },
+  "lastClearTitle": {
+    "message": "ล้างล่าสุด: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / ลบแล้ว: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "การล้างล่าสุดไม่สำเร็จ: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "จะลองงานที่ค้างไว้อีกครั้งเมื่อเปิดครั้งถัดไป ตรวจสอบการตั้งค่าหรือลองล้างตอนนี้"
+  },
+  "onboardingTitle": {
+    "message": "เริ่มด้วยการตั้งค่าที่ปลอดภัย"
+  },
+  "onboardingSafe": {
+    "message": "ค่าเริ่มต้นจะล้างเฉพาะประวัติการเข้าชม"
+  },
+  "onboardingCookies": {
+    "message": "เปิดคุกกี้หากต้องการออกจากระบบเว็บไซต์ (ค่าเริ่มต้นปิดอยู่)"
+  },
+  "onboardingGoogle": {
+    "message": "การลบคุกกี้ Google อาจหยุดการซิงค์ Chrome ชั่วคราว"
+  },
+  "onboardingDone": {
+    "message": "เริ่มด้วยการตั้งค่านี้"
+  },
+  "onboardingKeepLogins": {
+    "message": "ตั้งค่ารายการปกป้องการเข้าสู่ระบบ"
+  },
+  "privacyPromise": {
+    "message": "ความเป็นส่วนตัว: ไม่บันทึกหรือส่ง URL ที่เข้าชม การตั้งค่าอยู่ในเบราว์เซอร์นี้เท่านั้น"
+  },
+  "sectionFaq": {
+    "message": "คำถามที่พบบ่อย"
+  },
+  "faqMacQ": {
+    "message": "การปิดหน้าต่างบน macOS เริ่มการล้างหรือไม่?"
+  },
+  "faqMacA": {
+    "message": "โดยปกติจะเริ่มล้างเมื่อปิดหน้าต่างสุดท้าย หาก Chrome ปิดหรือถูกบังคับปิดก่อนเสร็จ จะลองล้างอีกครั้งทันทีที่เปิดครั้งถัดไป"
+  },
+  "faqGoogleQ": {
+    "message": "การล้างคุกกี้ทำให้ออกจากระบบ Google หรือไม่?"
+  },
+  "faqGoogleA": {
+    "message": "ใช่ เว้นแต่ Google อยู่ในรายการปกป้อง ระบบจะลบเซสชันเว็บของ Google และอาจหยุดการซิงค์ Chrome ชั่วคราว แต่ไม่ลบบัญชีออกจากโปรไฟล์ Chrome"
+  },
+  "faqAccountHistoryQ": {
+    "message": "ลบประวัติการค้นหาในบัญชี Google หรือไม่?"
+  },
+  "faqAccountHistoryA": {
+    "message": "ไม่ ล้างเฉพาะประวัติ Chrome ในเครื่อง ประวัติที่ Google เก็บไว้ต้องจัดการแยกในกิจกรรมบนเว็บและแอป"
+  },
+  "faqCookieQ": {
+    "message": "จะเกิดอะไรขึ้นเมื่อล้างคุกกี้?"
+  },
+  "faqCookieA": {
+    "message": "การล้างคุกกี้ปิดไว้เป็นค่าเริ่มต้น เมื่อเปิดจะทำให้ออกจากระบบหลายเว็บไซต์ เพิ่มเว็บไซต์ที่ต้องการเก็บไว้ในรายการปกป้องก่อน"
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "แบ่งปันประสบการณ์"
+  },
+  "reviewPromptTitle": {
+    "message": "Auto Clear History ใช้งานเป็นอย่างไรบ้าง?"
+  },
+  "reviewPromptBody": {
+    "message": "เลือกรีวิวสาธารณะใน Chrome Web Store หรือส่งความคิดเห็นส่วนตัวทางอีเมล ยินดีรับทั้งประสบการณ์ที่ดีและข้อเสนอแนะเพื่อปรับปรุง"
+  },
+  "reviewPromptReview": {
+    "message": "เขียนรีวิว"
+  },
+  "reviewPromptFeedback": {
+    "message": "ส่งความคิดเห็นทางอีเมล"
+  },
+  "reviewPromptLater": {
+    "message": "ภายหลัง"
+  },
+  "reviewPromptDismiss": {
+    "message": "ไม่ต้องแสดงอีก"
+  },
+  "feedbackEmailBody": {
+    "message": "สวัสดี Kuuloa\n\nฉันมีความคิดเห็นเกี่ยวกับ Auto Clear History on Exit:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "แบบฟอร์มนี้ไม่ส่งข้อมูลใด ๆ อัตโนมัติ ตัวเลือกของคุณเก็บไว้ในเบราว์เซอร์นี้เท่านั้น"
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History — เสร็จแล้ว"
+  },
+  "desktopNotifExitTitle": {
+    "message": "ล้างข้อมูลการท่องเว็บแล้ว"
+  },
+  "desktopNotifExit": {
+    "message": "เมื่อปิด Chrome"
+  },
+  "desktopNotifStartup": {
+    "message": "ล้างเซสชันก่อนหน้าเมื่อเริ่มแล้ว"
+  },
+  "desktopNotifManual": {
+    "message": "ด้วยตนเอง"
+  },
+  "desktopNotifSettings": {
+    "message": "เปิดการตั้งค่า"
+  },
+  "desktopNotifExitBody": {
+    "message": "ล้างอัตโนมัติเสร็จเมื่อปิด Chrome ($TIME$) คลิกเพื่อเปิดการตั้งค่า",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "ลบแล้ว: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "ล้างแล้ว: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "ล้างเซสชันก่อนหน้าแล้ว"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "ล้างข้อมูลไปแล้วเมื่อปิด Chrome ครั้งล่าสุด ($TIME$) นี่คือการแจ้งเตือนที่ล่าช้า",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "ไม่ได้ยืนยันว่าเสร็จเมื่อปิดครั้งก่อน การล้างเสร็จแล้วเมื่อเปิดครั้งนี้ ($TIME$)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "ผลลัพธ์"
+  },
+  "serviceTemplates": {
+    "message": "เลือกบริการที่จะปกป้อง"
+  },
+  "serviceTemplatesNote": {
+    "message": "นี่คือแม่แบบการตั้งค่า ไม่ใช่การยืนยันสถานะเข้าสู่ระบบ ตรวจสอบหลังล้างข้อมูล SSO ขององค์กรอาจต้องเพิ่มเว็บไซต์อื่น"
+  },
+  "serviceGoogleNote": {
+    "message": "ปกป้องคุกกี้ Google ทั่วทั้ง google.com แต่ปกป้องที่เก็บข้อมูลเว็บไซต์เฉพาะที่อยู่ด้านล่าง"
+  },
+  "serviceGitHubNote": {
+    "message": "รวม GitHub และ Gist ต้องเพิ่มโดเมนองค์กรและผู้ให้บริการเข้าสู่ระบบภายนอกแยกต่างหาก"
+  },
+  "protectionScope": {
+    "message": "ดูขอบเขตการปกป้อง"
+  },
+  "protectSiteData": {
+    "message": "ปกป้องแคชและที่เก็บข้อมูลในเครื่องด้วย"
+  },
+  "protectSiteDataNote": {
+    "message": "ใช้กับประเภทข้อมูลที่เลือกให้ล้าง ประวัติของเว็บไซต์ที่ปกป้องยังถูกลบ การตั้งค่าเดิมที่ปกป้องเฉพาะคุกกี้จะไม่เปลี่ยนจนกว่าจะบันทึก"
+  },
+  "customOrigins": {
+    "message": "เว็บไซต์เข้าสู่ระบบเพิ่มเติม"
+  },
+  "customOriginNote": {
+    "message": "บันทึกเฉพาะโปรโตคอล โฮสต์ และพอร์ต เพิ่มแต่ละโดเมนย่อยแยกกัน ไม่บันทึกเส้นทางและพารามิเตอร์คำค้น"
+  },
+  "legacyCookieSites": {
+    "message": "รายการโดเมนและการตั้งค่าเดิม"
+  },
+  "removeProtection": {
+    "message": "ลบ $SITE$",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "ลบการตั้งค่าบริการที่ไม่รองรับ"
+  },
+  "reviewChanges": {
+    "message": "ตรวจสอบการเปลี่ยนแปลง"
+  },
+  "discardChanges": {
+    "message": "ยกเลิกการเปลี่ยนแปลง"
+  },
+  "changesDiscarded": {
+    "message": "โหลดการตั้งค่าที่บันทึกแล้ว"
+  },
+  "unsavedChanges": {
+    "message": "ยังไม่ได้บันทึกการเปลี่ยนแปลง การล้างอัตโนมัติยังใช้การตั้งค่าที่บันทึกไว้"
+  },
+  "settingsSaved": {
+    "message": "บันทึกการตั้งค่าแล้ว ไม่มีข้อมูลถูกลบ"
+  },
+  "settingsChanged": {
+    "message": "การตั้งค่าที่บันทึกไว้เปลี่ยนแล้ว ยกเลิกฉบับร่างนี้และตรวจสอบการตั้งค่าล่าสุดก่อนดำเนินการต่อ"
+  },
+  "previewSaveTitle": {
+    "message": "ตรวจสอบก่อนบันทึก"
+  },
+  "previewClearTitle": {
+    "message": "ตรวจสอบการล้างครั้งนี้"
+  },
+  "previewDelete": {
+    "message": "ลบ"
+  },
+  "previewKeep": {
+    "message": "เก็บไว้"
+  },
+  "previewAllTime": {
+    "message": "ช่วงเวลา: ตั้งแต่เริ่มต้น"
+  },
+  "previewAllSites": {
+    "message": "ทุกเว็บไซต์"
+  },
+  "previewExceptProtected": {
+    "message": "ยกเว้นเว็บไซต์ที่ปกป้อง"
+  },
+  "previewNoTargets": {
+    "message": "ยังไม่ได้เลือกประเภทข้อมูล"
+  },
+  "previewProtectedTypes": {
+    "message": "เว็บไซต์ที่ปกป้อง: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "การบันทึกไม่เริ่มล้างข้อมูล การตั้งค่านี้จะใช้ในการล้างครั้งถัดไป"
+  },
+  "confirmSave": {
+    "message": "บันทึกการตั้งค่า"
+  },
+  "confirmClear": {
+    "message": "ลบตามการตั้งค่านี้"
+  },
+  "cancel": {
+    "message": "ยกเลิก"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "การตั้งค่าปกป้องบางรายการไม่ถูกต้อง จะข้ามคุกกี้ แคช และที่เก็บข้อมูลในเครื่องจนกว่าจะแก้ไข ตรวจสอบรายการบริการ โดเมน และที่อยู่"
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "คุกกี้ได้รับการปกป้อง แต่แคชหรือที่เก็บข้อมูลในเครื่องที่เลือกยังถูกลบ ซึ่งอาจกระทบการเข้าสู่ระบบ ขยายการปกป้องหรือเปลี่ยนประเภทข้อมูลที่ล้าง"
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "การปกป้องที่เก็บข้อมูลเว็บไซต์ครอบคลุมเฉพาะที่อยู่ที่ระบุ ไม่ใช่ทุกโดเมนย่อย คุกกี้อาจได้รับการปกป้องทั้งโดเมนที่จดทะเบียนได้"
+  },
+  "fixProtection": {
+    "message": "ขยายการปกป้องและตรวจสอบ"
+  },
+  "reportCompleted": {
+    "message": "ล้างเสร็จแล้ว"
+  },
+  "reportPartial": {
+    "message": "งานล้างบางรายการไม่เสร็จ"
+  },
+  "reportFailed": {
+    "message": "ล้างไม่สำเร็จ"
+  },
+  "reportBlocked": {
+    "message": "ข้ามการล้างเพื่อปกป้องเว็บไซต์"
+  },
+  "reportUnknown": {
+    "message": "ไม่สามารถยืนยันว่าเสร็จแล้ว"
+  },
+  "reportRunning": {
+    "message": "กำลังล้างข้อมูล"
+  },
+  "reportRetry": {
+    "message": "ลองอีกครั้งเมื่อเริ่ม"
+  },
+  "reportNotChecked": {
+    "message": "ผลลัพธ์แสดงการตอบกลับจาก Chrome ไม่ได้ตรวจสอบข้อมูลคงเหลือแยกต่างหาก คุณเป็นผู้ยืนยันการเข้าสู่ระบบเอง"
+  },
+  "reportProtectionApplied": {
+    "message": "ใช้ข้อยกเว้นการปกป้องในการดำเนินการนี้"
+  },
+  "reportSiteProtection": {
+    "message": "การปกป้อง: คุกกี้ แคช และที่เก็บข้อมูลในเครื่อง ดูผลของแต่ละประเภท"
+  },
+  "reportCookieProtection": {
+    "message": "การปกป้อง: เฉพาะคุกกี้ ดูผลของแต่ละประเภท"
+  },
+  "reportPrivacy": {
+    "message": "รายงานละเอียด: สูงสุด 20 ครั้ง เป็นเวลา 7 วันบนอุปกรณ์นี้ ไม่บันทึก URL ที่เข้าชม ชื่อหน้า หรือค่าคุกกี้"
+  },
+  "resultCompleted": {
+    "message": "Chrome แจ้งว่าเสร็จแล้ว"
+  },
+  "resultFailed": {
+    "message": "Chrome ไม่ได้แจ้งว่าทำสำเร็จ"
+  },
+  "resultBlocked": {
+    "message": "ข้าม: การตั้งค่าปกป้องไม่ถูกต้อง"
+  },
+  "loginCheckTitle": {
+    "message": "ตรวจสอบการเข้าสู่ระบบ"
+  },
+  "openService": {
+    "message": "เปิด $SERVICE$",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "ฉันยังอยู่ในระบบ"
+  },
+  "loginSignedOut": {
+    "message": "ฉันถูกออกจากระบบ"
+  },
+  "loginNotChecked": {
+    "message": "ยังไม่ได้ตรวจสอบสถานะเข้าสู่ระบบ"
+  },
+  "loginUserKept": {
+    "message": "คุณยืนยัน: ยังอยู่ในระบบ"
+  },
+  "loginUserSignedOut": {
+    "message": "คุณรายงาน: ออกจากระบบแล้ว"
+  },
+  "loginTroubleshoot": {
+    "message": "ตรวจสอบเว็บไซต์เข้าสู่ระบบที่เกี่ยวข้อง SSO ขององค์กร เครื่องมือล้างอื่น การตั้งค่าปิด Chrome และวันหมดอายุของเซสชัน เพิ่มที่อยู่เข้าสู่ระบบที่ขาดในรายการปกป้อง"
+  },
+  "reportChangedSettings": {
+    "message": "การตั้งค่าเปลี่ยนหลังการล้างครั้งนี้ ล้างด้วยการตั้งค่าใหม่ก่อนบันทึกการตรวจสอบเข้าสู่ระบบ"
+  },
+  "sectionNotifications": {
+    "message": "การแจ้งเตือน"
+  },
+  "notificationModeLabel": {
+    "message": "หลังล้างข้อมูลอัตโนมัติ"
+  },
+  "notificationModeAuto": {
+    "message": "เฉพาะ 3 ครั้งแรก"
+  },
+  "notificationModeAlways": {
+    "message": "ทุกครั้ง"
+  },
+  "notificationModeOff": {
+    "message": "ปิด"
+  },
+  "notificationModeNote": {
+    "message": "การแจ้งเตือนจะปิดเอง คุณดูผลลัพธ์ได้ทุกเมื่อในแท็บ \"ผลลัพธ์\""
+  },
+  "notificationModeSaved": {
+    "message": "บันทึกการตั้งค่าการแจ้งเตือนแล้ว"
+  },
+  "desktopNotifAutoLast": {
+    "message": "นี่คือการแจ้งเตือนการล้างข้อมูลอัตโนมัติครั้งสุดท้าย คุณเปิดอีกครั้งได้ในการตั้งค่า"
+  }
+}

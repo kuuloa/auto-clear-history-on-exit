@@ -1,0 +1,12 @@
+{
+  "name": "auto-clear-history-extension",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser-smoke.mjs",
+    "check": "node --check cleanup-core.js && node --check background.js && node --check popup.js && node --check review.js",
+    "package": "./scripts/package-release.sh",
+    "release": "npm test && npm run check && npm run package"
+  },
+  "devDependencies": { "playwright": "1.62.1" }
+}

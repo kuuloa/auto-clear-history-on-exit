@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Clear Chrome history and selected browsing data on exit, with automatic retry on the next startup."
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "Enabled"
+  },
+  "pauseBtn": {
+    "message": "Pause"
+  },
+  "pause30": {
+    "message": "30 min"
+  },
+  "pause60": {
+    "message": "1 hour"
+  },
+  "pauseToday": {
+    "message": "Rest of today"
+  },
+  "pauseManual": {
+    "message": "Until resumed"
+  },
+  "pausedUntil": {
+    "message": "Paused (until $TIME$)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "Paused (manual resume)"
+  },
+  "resumeBtn": {
+    "message": "Resume"
+  },
+  "tabBasic": {
+    "message": "Settings"
+  },
+  "tabExclude": {
+    "message": "Keep login"
+  },
+  "tabFaq": {
+    "message": "FAQ"
+  },
+  "sectionPreset": {
+    "message": "Clear mode"
+  },
+  "presetSafeTitle": {
+    "message": "Safe: History only"
+  },
+  "presetSafeDesc": {
+    "message": "Default mode that is less likely to sign you out"
+  },
+  "presetStandardTitle": {
+    "message": "Standard: History + cache"
+  },
+  "presetStandardDesc": {
+    "message": "Light cleanup for everyday browsing"
+  },
+  "presetStrongTitle": {
+    "message": "Strong: Cookies/Storage too"
+  },
+  "presetStrongDesc": {
+    "message": "Signs out websites including Google; may pause Sync"
+  },
+  "sectionDataToClear": {
+    "message": "Data to clear on exit"
+  },
+  "browsingHistory": {
+    "message": "Browsing History"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookieSyncWarning": {
+    "message": "Signs out websites including Google and may pause Chrome Sync. It does not remove the account from your Chrome profile."
+  },
+  "downloadHistory": {
+    "message": "Download History"
+  },
+  "formData": {
+    "message": "Form Data"
+  },
+  "localStorage": {
+    "message": "Local Storage"
+  },
+  "sectionExclude": {
+    "message": "Sites to keep logged in (keep cookies)"
+  },
+  "keepLoginNote": {
+    "message": "When cookies are cleared, cookies for these domains are excluded from deletion."
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "e.g. google.com"
+  },
+  "addBtn": {
+    "message": "Add"
+  },
+  "emptyExclude": {
+    "message": "No login-keep sites yet"
+  },
+  "clearNow": {
+    "message": "Clear Now"
+  },
+  "clearing": {
+    "message": "Clearing…"
+  },
+  "cleared": {
+    "message": "Cleared!"
+  },
+  "presetApplied": {
+    "message": "Clear mode updated"
+  },
+  "keepAdded": {
+    "message": "Added to login keep list"
+  },
+  "keepAlreadyAdded": {
+    "message": "Already added"
+  },
+  "invalidDomain": {
+    "message": "Enter a valid domain"
+  },
+  "clearFailed": {
+    "message": "Clear failed"
+  },
+  "footerMsg": {
+    "message": "Clears at the last window; if interrupted, retries immediately on next startup."
+  },
+  "settingsReviewLink": {
+    "message": "Write a review (optional)"
+  },
+  "settingsReviewNote": {
+    "message": "Share your experience on the Chrome Web Store. All feedback is welcome."
+  },
+  "confirmCookiesEnable": {
+    "message": "Cookie cleanup signs you out of websites outside Keep login. If Google cookies are included, Chrome Sync may be paused. Enable cookie cleanup?"
+  },
+  "confirmCookiesClear": {
+    "message": "Cookies outside the Keep login list will be deleted. This signs out sites including Google and may pause Chrome Sync. Continue?"
+  },
+  "confirmStrongPreset": {
+    "message": "Strong mode clears history, cache, cookies, download history, form data, and local storage. It signs out sites including Google and may pause Chrome Sync. Continue?"
+  },
+  "notifExit": {
+    "message": "Cleared on exit"
+  },
+  "notifStartup": {
+    "message": "Previous session cleared at startup"
+  },
+  "notifManual": {
+    "message": "Manually cleared"
+  },
+  "notifAuto": {
+    "message": "Auto cleared"
+  },
+  "notifDeleted": {
+    "message": "Deleted: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "No clear record yet"
+  },
+  "lastClearEmptyDetail": {
+    "message": "Clears at the last window and retries on next startup if interrupted."
+  },
+  "lastClearTitle": {
+    "message": "Last clear: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / Deleted: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "Last cleanup failed: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "Pending data will be retried on the next startup. Check settings or try Clear Now."
+  },
+  "onboardingTitle": {
+    "message": "Start with a safe setup"
+  },
+  "onboardingSafe": {
+    "message": "By default, only browsing history is cleared."
+  },
+  "onboardingCookies": {
+    "message": "Turn on Cookies if you want websites to sign out (off by default)."
+  },
+  "onboardingGoogle": {
+    "message": "Removing Google cookies may pause Chrome Sync."
+  },
+  "onboardingDone": {
+    "message": "Start with this setup"
+  },
+  "onboardingKeepLogins": {
+    "message": "Set login keep list"
+  },
+  "privacyPromise": {
+    "message": "Privacy: Browsing URLs are not stored or sent. Settings stay in this browser only."
+  },
+  "sectionFaq": {
+    "message": "FAQ"
+  },
+  "faqMacQ": {
+    "message": "Does closing a window on macOS trigger cleanup?"
+  },
+  "faqMacA": {
+    "message": "Normally cleanup runs when the last window closes. If Chrome quits or is force-quit before it finishes, cleanup completes immediately on the next startup."
+  },
+  "faqGoogleQ": {
+    "message": "Does cookie cleanup sign me out of Google?"
+  },
+  "faqGoogleA": {
+    "message": "Yes, unless Google is in Keep login. It clears the Google web session and may pause Chrome Sync, but does not remove the account from your Chrome profile."
+  },
+  "faqAccountHistoryQ": {
+    "message": "Does it delete Google Account search history?"
+  },
+  "faqAccountHistoryA": {
+    "message": "No. It clears local Chrome history. History stored by Google is managed separately in Web & App Activity."
+  },
+  "faqCookieQ": {
+    "message": "What happens if cookies are cleared?"
+  },
+  "faqCookieA": {
+    "message": "Cookie cleanup is off by default. When enabled, it signs you out of many websites. Add sites you want to preserve to Keep login first."
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "Share your experience"
+  },
+  "reviewPromptTitle": {
+    "message": "Would you share how Auto Clear History is working for you?"
+  },
+  "reviewPromptBody": {
+    "message": "Choose a public Chrome Web Store review or private email feedback. Positive experiences and improvement ideas are equally welcome."
+  },
+  "reviewPromptReview": {
+    "message": "Write review"
+  },
+  "reviewPromptFeedback": {
+    "message": "Email feedback"
+  },
+  "reviewPromptLater": {
+    "message": "Later"
+  },
+  "reviewPromptDismiss": {
+    "message": "Don't show again"
+  },
+  "feedbackEmailBody": {
+    "message": "Hi Kuuloa,\n\nI have feedback about Auto Clear History on Exit:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "This survey does not send anything automatically. Your choice is stored only in this browser."
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History - Done"
+  },
+  "desktopNotifExitTitle": {
+    "message": "Browsing data cleared"
+  },
+  "desktopNotifExit": {
+    "message": "On Chrome exit"
+  },
+  "desktopNotifStartup": {
+    "message": "Previous session cleared at startup"
+  },
+  "desktopNotifManual": {
+    "message": "Manual"
+  },
+  "desktopNotifSettings": {
+    "message": "Open settings"
+  },
+  "desktopNotifExitBody": {
+    "message": "Auto-clear completed when Chrome closed ($TIME$). Click to open settings.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "Deleted: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "Cleared $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "Previous session cleared"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "Data was already cleared when Chrome last closed ($TIME$). This is a delayed notification.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "Completion at the previous exit was not confirmed. Cleanup completed at this startup ($TIME$).",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "Results"
+  },
+  "serviceTemplates": {
+    "message": "Choose services to protect"
+  },
+  "serviceTemplatesNote": {
+    "message": "These are settings templates, not verified login status. Check your login after cleanup. Organization SSO may need additional sites."
+  },
+  "serviceGoogleNote": {
+    "message": "Google cookies are protected across google.com. Site storage is protected only at the addresses below."
+  },
+  "serviceGitHubNote": {
+    "message": "Includes GitHub and Gist. Enterprise domains and external sign-in providers must be added separately."
+  },
+  "protectionScope": {
+    "message": "View protection scope"
+  },
+  "protectSiteData": {
+    "message": "Also protect cache and local storage"
+  },
+  "protectSiteDataNote": {
+    "message": "Applies to selected cleanup types. Browsing history is still deleted for protected sites. Existing cookie-only settings stay unchanged until you save."
+  },
+  "customOrigins": {
+    "message": "Additional sign-in site"
+  },
+  "customOriginNote": {
+    "message": "Only the scheme, host and port are saved. Add each subdomain separately; paths and query strings are not saved."
+  },
+  "legacyCookieSites": {
+    "message": "Domain list and existing settings"
+  },
+  "removeProtection": {
+    "message": "Remove $SITE$",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "Remove unsupported service setting"
+  },
+  "reviewChanges": {
+    "message": "Review changes"
+  },
+  "discardChanges": {
+    "message": "Discard changes"
+  },
+  "changesDiscarded": {
+    "message": "Loaded saved settings"
+  },
+  "unsavedChanges": {
+    "message": "Changes are not saved. Automatic cleanup still uses your saved settings."
+  },
+  "settingsSaved": {
+    "message": "Settings saved. No data was deleted."
+  },
+  "settingsChanged": {
+    "message": "Saved settings changed. Discard this draft and review the latest settings before continuing."
+  },
+  "previewSaveTitle": {
+    "message": "Review settings before saving"
+  },
+  "previewClearTitle": {
+    "message": "Review this cleanup"
+  },
+  "previewDelete": {
+    "message": "Delete"
+  },
+  "previewKeep": {
+    "message": "Keep"
+  },
+  "previewAllTime": {
+    "message": "Time range: all time"
+  },
+  "previewAllSites": {
+    "message": "all sites"
+  },
+  "previewExceptProtected": {
+    "message": "except protected sites"
+  },
+  "previewNoTargets": {
+    "message": "No data types selected"
+  },
+  "previewProtectedTypes": {
+    "message": "Protected sites: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "Saving does not run cleanup. These settings will apply to the next cleanup."
+  },
+  "confirmSave": {
+    "message": "Save settings"
+  },
+  "confirmClear": {
+    "message": "Delete with these settings"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "Some protection settings are invalid. Cookies, cache and local storage will be skipped until corrected. Review the service, domain and address lists."
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "Cookies are protected, but selected cache or local storage will still be deleted. This may affect sign-in. Extend protection or change the cleanup types."
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "Site storage protection covers exact addresses, not all subdomains. Cookies may be protected across the whole registrable domain."
+  },
+  "fixProtection": {
+    "message": "Extend protection and review"
+  },
+  "reportCompleted": {
+    "message": "Cleanup completed"
+  },
+  "reportPartial": {
+    "message": "Some cleanup tasks did not complete"
+  },
+  "reportFailed": {
+    "message": "Cleanup failed"
+  },
+  "reportBlocked": {
+    "message": "Cleanup skipped to protect your sites"
+  },
+  "reportUnknown": {
+    "message": "Completion could not be confirmed"
+  },
+  "reportRunning": {
+    "message": "Cleanup in progress"
+  },
+  "reportRetry": {
+    "message": "Retried at startup"
+  },
+  "reportNotChecked": {
+    "message": "Results describe Chrome’s response. Remaining data has not been independently checked. Login checks are confirmed by you."
+  },
+  "reportProtectionApplied": {
+    "message": "Protection exclusions applied to this operation"
+  },
+  "reportSiteProtection": {
+    "message": "Protection setting: cookies, cache and local storage. See the outcome for each type."
+  },
+  "reportCookieProtection": {
+    "message": "Protection setting: cookies only. See the outcome for each type."
+  },
+  "reportPrivacy": {
+    "message": "Detailed reports: up to 20 runs for 7 days on this device. No visited URLs, page titles or cookie values are recorded."
+  },
+  "resultCompleted": {
+    "message": "Chrome reported completion"
+  },
+  "resultFailed": {
+    "message": "Chrome did not report successful completion"
+  },
+  "resultBlocked": {
+    "message": "Skipped: invalid protection settings"
+  },
+  "loginCheckTitle": {
+    "message": "Check your sign-in"
+  },
+  "openService": {
+    "message": "Open $SERVICE$",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "I stayed signed in"
+  },
+  "loginSignedOut": {
+    "message": "I was signed out"
+  },
+  "loginNotChecked": {
+    "message": "Login status has not been checked"
+  },
+  "loginUserKept": {
+    "message": "Confirmed by you: stayed signed in"
+  },
+  "loginUserSignedOut": {
+    "message": "Reported by you: signed out"
+  },
+  "loginTroubleshoot": {
+    "message": "Check related sign-in sites, organization SSO, other cleaners or Chrome exit settings, and session expiry. Add missing sign-in addresses to Keep login."
+  },
+  "reportChangedSettings": {
+    "message": "Settings changed after this run. Run cleanup with the new settings before recording a login check."
+  },
+  "sectionNotifications": {
+    "message": "Notifications"
+  },
+  "notificationModeLabel": {
+    "message": "After automatic cleanup"
+  },
+  "notificationModeAuto": {
+    "message": "First 3 times only"
+  },
+  "notificationModeAlways": {
+    "message": "Every time"
+  },
+  "notificationModeOff": {
+    "message": "Off"
+  },
+  "notificationModeNote": {
+    "message": "Notifications close on their own. You can always check results in the “Results” tab."
+  },
+  "notificationModeSaved": {
+    "message": "Notification setting saved"
+  },
+  "desktopNotifAutoLast": {
+    "message": "This is the last automatic cleanup notification. You can turn them back on in settings."
+  }
+}

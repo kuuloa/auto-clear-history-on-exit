@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 100%;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 14px;
+      color: #263238;
+      background: #f6f8fb;
+    }
+    .shell {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 18px 20px;
+      color: #fff;
+      background: linear-gradient(135deg, #4285f4, #34a0f4);
+    }
+    .header img {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.2);
+    }
+    .header-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .content {
+      flex: 1;
+      padding: 22px 20px 18px;
+    }
+    .eyebrow {
+      margin-bottom: 8px;
+      color: #1a73e8;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin-bottom: 10px;
+      font-size: 22px;
+      line-height: 1.25;
+      font-weight: 750;
+      color: #17212b;
+    }
+    p {
+      color: #50606f;
+      line-height: 1.55;
+    }
+    .step[hidden] { display: none; }
+    .actions {
+      display: grid;
+      gap: 10px;
+      margin-top: 22px;
+    }
+    button, .link-button {
+      width: 100%;
+      min-height: 42px;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.2;
+      text-align: center;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .primary {
+      color: #fff;
+      background: #1a73e8;
+    }
+    .primary:hover { background: #155fc0; }
+    .secondary {
+      color: #273849;
+      background: #edf2f7;
+    }
+    .secondary:hover { background: #dfe8f1; }
+    .quiet {
+      min-height: 32px;
+      color: #6f7c86;
+      background: transparent;
+      font-weight: 650;
+    }
+    .quiet:hover { color: #263238; }
+    .email-box {
+      margin-top: 18px;
+      padding: 12px;
+      border: 1px solid #dceaff;
+      border-radius: 6px;
+      background: #f8fbff;
+    }
+    .email-label {
+      margin-bottom: 4px;
+      color: #60707f;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+    .email-value {
+      color: #1a73e8;
+      font-size: 15px;
+      font-weight: 750;
+      word-break: break-all;
+    }
+    .footer {
+      padding: 12px 20px 16px;
+      color: #89949e;
+      font-size: 11px;
+      line-height: 1.4;
+      border-top: 1px solid #edf1f5;
+    }
+    /* Long translations and right-to-left languages. */
+    body { overflow-wrap: anywhere; }
+    button, input { font-family: inherit; }
+    .toggle-row, .pause-row { gap: 8px; }
+    .toggle, .switch { flex-shrink: 0; }
+    [dir="rtl"] .notif-close { float: left; }
+    input[type="text"] { direction: ltr; text-align: start; }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="header">
+      <img src="icons/icon48.png" alt="">
+      <div class="header-title" data-i18n="reviewWindowHeader"></div>
+    </div>
+
+    <div class="content">
+      <div class="step" id="surveyStep">
+        <div class="eyebrow" data-i18n="reviewPromptEyebrow"></div>
+        <h1 data-i18n="reviewPromptTitle"></h1>
+        <p data-i18n="reviewPromptBody"></p>
+        <div class="actions">
+          <button class="primary" id="reviewPromptReview" data-i18n="reviewPromptReview"></button>
+          <button class="secondary" id="reviewPromptFeedback" data-i18n="reviewPromptFeedback"></button>
+          <button class="quiet" id="reviewPromptLater" data-i18n="reviewPromptLater"></button>
+          <button class="quiet" id="reviewPromptDismiss" data-i18n="reviewPromptDismiss"></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer" data-i18n="reviewPrivacyNote"></div>
+  </div>
+
+  <script src="review.js"></script>
+</body>
+</html>

@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Chrome-Verlauf und ausgewählte Browserdaten beim Schließen löschen; bei Bedarf beim nächsten Start erneut versuchen."
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "Aktiviert"
+  },
+  "pauseBtn": {
+    "message": "Pausieren"
+  },
+  "pause30": {
+    "message": "30 Min."
+  },
+  "pause60": {
+    "message": "1 Stunde"
+  },
+  "pauseToday": {
+    "message": "Für heute"
+  },
+  "pauseManual": {
+    "message": "Bis zur Fortsetzung"
+  },
+  "pausedUntil": {
+    "message": "Pausiert (bis $TIME$)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "Pausiert (manuell fortsetzen)"
+  },
+  "resumeBtn": {
+    "message": "Fortsetzen"
+  },
+  "tabBasic": {
+    "message": "Einstellungen"
+  },
+  "tabExclude": {
+    "message": "Angemeldet bleiben"
+  },
+  "tabFaq": {
+    "message": "FAQ"
+  },
+  "sectionPreset": {
+    "message": "Löschmodus"
+  },
+  "presetSafeTitle": {
+    "message": "Schonend: nur Verlauf"
+  },
+  "presetSafeDesc": {
+    "message": "Standardmodus mit geringerem Abmelderisiko"
+  },
+  "presetStandardTitle": {
+    "message": "Standard: Verlauf + Cache"
+  },
+  "presetStandardDesc": {
+    "message": "Leichte Bereinigung für den Alltag"
+  },
+  "presetStrongTitle": {
+    "message": "Gründlich: auch Cookies und Speicher"
+  },
+  "presetStrongDesc": {
+    "message": "Meldet Websites einschließlich Google ab; kann Sync pausieren"
+  },
+  "sectionDataToClear": {
+    "message": "Beim Schließen löschen"
+  },
+  "browsingHistory": {
+    "message": "Browserverlauf"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookieSyncWarning": {
+    "message": "Meldet Websites einschließlich Google ab und kann Chrome Sync pausieren. Das Konto bleibt im Chrome-Profil."
+  },
+  "downloadHistory": {
+    "message": "Downloadverlauf"
+  },
+  "formData": {
+    "message": "Formulardaten"
+  },
+  "localStorage": {
+    "message": "Lokaler Speicher"
+  },
+  "sectionExclude": {
+    "message": "Angemeldet bleiben auf (Cookies behalten)"
+  },
+  "keepLoginNote": {
+    "message": "Cookies dieser Domains werden beim Löschen der Cookies ausgenommen."
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "z. B. google.com"
+  },
+  "addBtn": {
+    "message": "Hinzufügen"
+  },
+  "emptyExclude": {
+    "message": "Noch keine Ausnahmen"
+  },
+  "clearNow": {
+    "message": "Jetzt löschen"
+  },
+  "clearing": {
+    "message": "Wird gelöscht…"
+  },
+  "cleared": {
+    "message": "Gelöscht!"
+  },
+  "presetApplied": {
+    "message": "Löschmodus aktualisiert"
+  },
+  "keepAdded": {
+    "message": "Zur Ausnahmeliste hinzugefügt"
+  },
+  "keepAlreadyAdded": {
+    "message": "Bereits hinzugefügt"
+  },
+  "invalidDomain": {
+    "message": "Gültige Domain eingeben"
+  },
+  "clearFailed": {
+    "message": "Löschen fehlgeschlagen"
+  },
+  "footerMsg": {
+    "message": "Löscht beim Schließen des letzten Fensters; bei Unterbrechung erneuter Versuch beim nächsten Start."
+  },
+  "settingsReviewLink": {
+    "message": "Bewertung schreiben (optional)"
+  },
+  "settingsReviewNote": {
+    "message": "Teilen Sie Ihre Erfahrung im Chrome Web Store. Jedes Feedback ist willkommen."
+  },
+  "confirmCookiesEnable": {
+    "message": "Das Löschen von Cookies meldet Sie von Websites außerhalb der Ausnahmeliste ab. Bei Google-Cookies kann Chrome Sync pausieren. Aktivieren?"
+  },
+  "confirmCookiesClear": {
+    "message": "Cookies außerhalb der Ausnahmeliste werden gelöscht. Websites einschließlich Google werden abgemeldet; Chrome Sync kann pausieren. Fortfahren?"
+  },
+  "confirmStrongPreset": {
+    "message": "Der gründliche Modus löscht Verlauf, Cache, Cookies, Downloadverlauf, Formulardaten und lokalen Speicher. Websites einschließlich Google werden abgemeldet; Chrome Sync kann pausieren. Fortfahren?"
+  },
+  "notifExit": {
+    "message": "Beim Schließen gelöscht"
+  },
+  "notifStartup": {
+    "message": "Vorherige Bereinigung beim Start abgeschlossen"
+  },
+  "notifManual": {
+    "message": "Manuell gelöscht"
+  },
+  "notifAuto": {
+    "message": "Automatisch gelöscht"
+  },
+  "notifDeleted": {
+    "message": "Gelöscht: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "Noch keine Bereinigung erfasst"
+  },
+  "lastClearEmptyDetail": {
+    "message": "Löscht beim Schließen des letzten Fensters und versucht es bei Unterbrechung beim nächsten Start erneut."
+  },
+  "lastClearTitle": {
+    "message": "Letzte Bereinigung: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / Gelöscht: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "Letzte Bereinigung fehlgeschlagen: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "Ausstehende Daten werden beim nächsten Start erneut bearbeitet. Einstellungen prüfen oder Jetzt löschen verwenden."
+  },
+  "onboardingTitle": {
+    "message": "Mit schonenden Einstellungen starten"
+  },
+  "onboardingSafe": {
+    "message": "Standardmäßig wird nur der Browserverlauf gelöscht."
+  },
+  "onboardingCookies": {
+    "message": "Cookies aktivieren, um Websites abzumelden (standardmäßig aus)."
+  },
+  "onboardingGoogle": {
+    "message": "Das Löschen von Google-Cookies kann Chrome Sync pausieren."
+  },
+  "onboardingDone": {
+    "message": "Diese Einstellungen verwenden"
+  },
+  "onboardingKeepLogins": {
+    "message": "Ausnahmeliste festlegen"
+  },
+  "privacyPromise": {
+    "message": "Datenschutz: Besuchte URLs werden weder gespeichert noch gesendet. Einstellungen bleiben in diesem Browser."
+  },
+  "sectionFaq": {
+    "message": "FAQ"
+  },
+  "faqMacQ": {
+    "message": "Startet das Schließen eines Fensters unter macOS die Bereinigung?"
+  },
+  "faqMacA": {
+    "message": "Normalerweise startet sie beim Schließen des letzten Fensters. Wird Chrome vorher beendet, erfolgt beim nächsten Start ein erneuter Versuch."
+  },
+  "faqGoogleQ": {
+    "message": "Meldet das Löschen von Cookies mich bei Google ab?"
+  },
+  "faqGoogleA": {
+    "message": "Ja, sofern Google nicht in der Ausnahmeliste steht. Die Google-Websitzung wird gelöscht und Chrome Sync kann pausieren. Das Konto bleibt im Chrome-Profil."
+  },
+  "faqAccountHistoryQ": {
+    "message": "Wird der Suchverlauf des Google-Kontos gelöscht?"
+  },
+  "faqAccountHistoryA": {
+    "message": "Nein. Nur der lokale Chrome-Verlauf wird gelöscht. Google verwaltet seinen Verlauf separat unter Web- & App-Aktivitäten."
+  },
+  "faqCookieQ": {
+    "message": "Was passiert beim Löschen von Cookies?"
+  },
+  "faqCookieA": {
+    "message": "Die Option ist standardmäßig aus. Sie meldet Sie von vielen Websites ab. Fügen Sie vorher Ausnahmen für gewünschte Websites hinzu."
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "Erfahrung teilen"
+  },
+  "reviewPromptTitle": {
+    "message": "Wie funktioniert Auto Clear History für Sie?"
+  },
+  "reviewPromptBody": {
+    "message": "Wählen Sie eine öffentliche Bewertung im Chrome Web Store oder privates Feedback per E-Mail. Lob und Verbesserungsvorschläge sind gleichermaßen willkommen."
+  },
+  "reviewPromptReview": {
+    "message": "Bewertung schreiben"
+  },
+  "reviewPromptFeedback": {
+    "message": "Feedback per E-Mail"
+  },
+  "reviewPromptLater": {
+    "message": "Später"
+  },
+  "reviewPromptDismiss": {
+    "message": "Nicht mehr anzeigen"
+  },
+  "feedbackEmailBody": {
+    "message": "Hallo Kuuloa,\n\nich habe Feedback zu Auto Clear History on Exit:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "Diese Umfrage sendet nichts automatisch. Ihre Auswahl wird nur in diesem Browser gespeichert."
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History – Fertig"
+  },
+  "desktopNotifExitTitle": {
+    "message": "Browserdaten gelöscht"
+  },
+  "desktopNotifExit": {
+    "message": "Beim Schließen von Chrome"
+  },
+  "desktopNotifStartup": {
+    "message": "Vorherige Bereinigung beim Start abgeschlossen"
+  },
+  "desktopNotifManual": {
+    "message": "Manuell"
+  },
+  "desktopNotifSettings": {
+    "message": "Einstellungen öffnen"
+  },
+  "desktopNotifExitBody": {
+    "message": "Beim Schließen von Chrome gelöscht ($TIME$). Klicken, um Einstellungen zu öffnen.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "Gelöscht: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "Bereinigung: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "Vorherige Sitzung bereinigt"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "Die Daten wurden bereits beim letzten Schließen von Chrome gelöscht ($TIME$). Diese Benachrichtigung ist verzögert.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "Der Abschluss beim letzten Beenden wurde nicht bestätigt. Die Bereinigung wurde bei diesem Start abgeschlossen ($TIME$).",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "Ergebnisse"
+  },
+  "serviceTemplates": {
+    "message": "Zu schützende Dienste auswählen"
+  },
+  "serviceTemplatesNote": {
+    "message": "Dies sind Einstellungsvorlagen, keine Prüfung des Anmeldestatus. Prüfen Sie Ihre Anmeldung nach der Bereinigung. Für Firmen-SSO können weitere Websites nötig sein."
+  },
+  "serviceGoogleNote": {
+    "message": "Cookies werden für ganz google.com geschützt. Website-Speicher wird nur für die unten genannten Adressen geschützt."
+  },
+  "serviceGitHubNote": {
+    "message": "Enthält GitHub und Gist. Unternehmensdomains und externe Anmeldedienste müssen separat ergänzt werden."
+  },
+  "protectionScope": {
+    "message": "Schutzumfang anzeigen"
+  },
+  "protectSiteData": {
+    "message": "Auch Cache und lokalen Speicher schützen"
+  },
+  "protectSiteDataNote": {
+    "message": "Gilt für die ausgewählten Datenarten. Der Verlauf geschützter Websites wird weiterhin gelöscht. Bestehender reiner Cookie-Schutz bleibt bis zum Speichern unverändert."
+  },
+  "customOrigins": {
+    "message": "Weitere Anmelde-Website"
+  },
+  "customOriginNote": {
+    "message": "Gespeichert werden nur Protokoll, Host und Port. Jede Subdomain einzeln hinzufügen; Pfade und Suchparameter werden nicht gespeichert."
+  },
+  "legacyCookieSites": {
+    "message": "Domainliste und bisherige Einstellungen"
+  },
+  "removeProtection": {
+    "message": "$SITE$ entfernen",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "Nicht unterstützte Diensteinstellung entfernen"
+  },
+  "reviewChanges": {
+    "message": "Änderungen prüfen"
+  },
+  "discardChanges": {
+    "message": "Änderungen verwerfen"
+  },
+  "changesDiscarded": {
+    "message": "Gespeicherte Einstellungen geladen"
+  },
+  "unsavedChanges": {
+    "message": "Änderungen sind nicht gespeichert. Die automatische Bereinigung verwendet weiterhin die gespeicherten Einstellungen."
+  },
+  "settingsSaved": {
+    "message": "Einstellungen gespeichert. Es wurden keine Daten gelöscht."
+  },
+  "settingsChanged": {
+    "message": "Gespeicherte Einstellungen wurden geändert. Verwerfen Sie diesen Entwurf und prüfen Sie die aktuellen Einstellungen, bevor Sie fortfahren."
+  },
+  "previewSaveTitle": {
+    "message": "Vor dem Speichern prüfen"
+  },
+  "previewClearTitle": {
+    "message": "Diese Bereinigung prüfen"
+  },
+  "previewDelete": {
+    "message": "Löschen"
+  },
+  "previewKeep": {
+    "message": "Behalten"
+  },
+  "previewAllTime": {
+    "message": "Zeitraum: gesamte Zeit"
+  },
+  "previewAllSites": {
+    "message": "alle Websites"
+  },
+  "previewExceptProtected": {
+    "message": "außer geschützten Websites"
+  },
+  "previewNoTargets": {
+    "message": "Keine Datenarten ausgewählt"
+  },
+  "previewProtectedTypes": {
+    "message": "Geschützte Websites: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "Speichern führt keine Bereinigung aus. Diese Einstellungen gelten ab der nächsten Bereinigung."
+  },
+  "confirmSave": {
+    "message": "Einstellungen speichern"
+  },
+  "confirmClear": {
+    "message": "Mit diesen Einstellungen löschen"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "Einige Schutzeinstellungen sind ungültig. Cookies, Cache und lokaler Speicher werden bis zur Korrektur nicht gelöscht. Prüfen Sie Dienste, Domains und Adressen."
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "Cookies sind geschützt, ausgewählter Cache oder lokaler Speicher wird aber gelöscht. Dies kann die Anmeldung beeinflussen. Erweitern Sie den Schutz oder ändern Sie die Datenarten."
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "Speicherschutz gilt nur für genaue Adressen, nicht für alle Subdomains. Cookies können für die gesamte registrierbare Domain geschützt werden."
+  },
+  "fixProtection": {
+    "message": "Schutz erweitern und prüfen"
+  },
+  "reportCompleted": {
+    "message": "Bereinigung abgeschlossen"
+  },
+  "reportPartial": {
+    "message": "Einige Bereinigungen wurden nicht abgeschlossen"
+  },
+  "reportFailed": {
+    "message": "Bereinigung fehlgeschlagen"
+  },
+  "reportBlocked": {
+    "message": "Bereinigung wegen Schutzeinstellungen übersprungen"
+  },
+  "reportUnknown": {
+    "message": "Abschluss konnte nicht bestätigt werden"
+  },
+  "reportRunning": {
+    "message": "Bereinigung läuft"
+  },
+  "reportRetry": {
+    "message": "Beim Start erneut versucht"
+  },
+  "reportNotChecked": {
+    "message": "Die Ergebnisse zeigen Chromes Rückmeldung. Verbliebene Daten wurden nicht unabhängig geprüft. Den Anmeldestatus bestätigen Sie selbst."
+  },
+  "reportProtectionApplied": {
+    "message": "Schutzausnahmen angewendet"
+  },
+  "reportSiteProtection": {
+    "message": "Schutzeinstellung: Cookies, Cache und lokaler Speicher. Siehe Ergebnis jeder Datenart."
+  },
+  "reportCookieProtection": {
+    "message": "Schutzeinstellung: nur Cookies. Siehe Ergebnis jeder Datenart."
+  },
+  "reportPrivacy": {
+    "message": "Detaillierte Berichte: bis zu 20 Vorgänge für 7 Tage auf diesem Gerät. Besuchte URLs, Seitentitel und Cookie-Werte werden nicht erfasst."
+  },
+  "resultCompleted": {
+    "message": "Chrome hat den Abschluss gemeldet"
+  },
+  "resultFailed": {
+    "message": "Chrome hat keinen erfolgreichen Abschluss gemeldet"
+  },
+  "resultBlocked": {
+    "message": "Übersprungen: ungültige Schutzeinstellungen"
+  },
+  "loginCheckTitle": {
+    "message": "Anmeldung prüfen"
+  },
+  "openService": {
+    "message": "$SERVICE$ öffnen",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "Ich war weiterhin angemeldet"
+  },
+  "loginSignedOut": {
+    "message": "Ich war abgemeldet"
+  },
+  "loginNotChecked": {
+    "message": "Anmeldestatus wurde nicht geprüft"
+  },
+  "loginUserKept": {
+    "message": "Von Ihnen bestätigt: weiterhin angemeldet"
+  },
+  "loginUserSignedOut": {
+    "message": "Von Ihnen gemeldet: abgemeldet"
+  },
+  "loginTroubleshoot": {
+    "message": "Prüfen Sie verbundene Anmeldeseiten, Firmen-SSO, andere Bereiniger, Chrome-Einstellungen beim Beenden und den Sitzungsablauf. Ergänzen Sie fehlende Adressen beim Anmeldeschutz."
+  },
+  "reportChangedSettings": {
+    "message": "Die Einstellungen wurden nach diesem Vorgang geändert. Führen Sie vor einer Anmeldebestätigung eine Bereinigung mit den neuen Einstellungen aus."
+  },
+  "sectionNotifications": {
+    "message": "Benachrichtigungen"
+  },
+  "notificationModeLabel": {
+    "message": "Nach automatischer Bereinigung"
+  },
+  "notificationModeAuto": {
+    "message": "Nur die ersten 3 Male"
+  },
+  "notificationModeAlways": {
+    "message": "Jedes Mal"
+  },
+  "notificationModeOff": {
+    "message": "Aus"
+  },
+  "notificationModeNote": {
+    "message": "Benachrichtigungen schließen sich von selbst. Ergebnisse finden Sie jederzeit im Tab „Ergebnisse“."
+  },
+  "notificationModeSaved": {
+    "message": "Benachrichtigungseinstellung gespeichert"
+  },
+  "desktopNotifAutoLast": {
+    "message": "Dies ist die letzte Benachrichtigung zur automatischen Bereinigung. In den Einstellungen können Sie sie wieder aktivieren."
+  }
+}

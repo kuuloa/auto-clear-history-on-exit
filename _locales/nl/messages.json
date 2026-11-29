@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Wis Chrome-geschiedenis bij afsluiten, bescherm gekozen inloggegevens en bekijk de resultaten van het opschonen."
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "Ingeschakeld"
+  },
+  "pauseBtn": {
+    "message": "Pauzeren"
+  },
+  "pause30": {
+    "message": "30 min"
+  },
+  "pause60": {
+    "message": "1 uur"
+  },
+  "pauseToday": {
+    "message": "Rest van vandaag"
+  },
+  "pauseManual": {
+    "message": "Tot hervatten"
+  },
+  "pausedUntil": {
+    "message": "Gepauzeerd (tot $TIME$)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "Gepauzeerd (handmatig hervatten)"
+  },
+  "resumeBtn": {
+    "message": "Hervatten"
+  },
+  "tabBasic": {
+    "message": "Instellingen"
+  },
+  "tabExclude": {
+    "message": "Ingelogd blijven"
+  },
+  "tabFaq": {
+    "message": "Vragen"
+  },
+  "sectionPreset": {
+    "message": "Opschoonmodus"
+  },
+  "presetSafeTitle": {
+    "message": "Veilig: alleen geschiedenis"
+  },
+  "presetSafeDesc": {
+    "message": "Standaardmodus met minder kans op uitloggen"
+  },
+  "presetStandardTitle": {
+    "message": "Standaard: geschiedenis en cache"
+  },
+  "presetStandardDesc": {
+    "message": "Licht opschonen voor dagelijks gebruik"
+  },
+  "presetStrongTitle": {
+    "message": "Grondig: ook cookies en opslag"
+  },
+  "presetStrongDesc": {
+    "message": "Logt uit bij websites, ook Google; kan synchronisatie pauzeren"
+  },
+  "sectionDataToClear": {
+    "message": "Gegevens wissen bij afsluiten"
+  },
+  "browsingHistory": {
+    "message": "Browsegeschiedenis"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookieSyncWarning": {
+    "message": "Logt u uit bij websites, ook Google, en kan Chrome-synchronisatie pauzeren. Het account blijft in uw Chrome-profiel."
+  },
+  "downloadHistory": {
+    "message": "Downloadgeschiedenis"
+  },
+  "formData": {
+    "message": "Formuliergegevens"
+  },
+  "localStorage": {
+    "message": "Lokale opslag"
+  },
+  "sectionExclude": {
+    "message": "Ingelogd blijven bij deze sites (cookies bewaren)"
+  },
+  "keepLoginNote": {
+    "message": "Bij het wissen van cookies worden cookies voor deze domeinen overgeslagen."
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "bijv. google.com"
+  },
+  "addBtn": {
+    "message": "Toevoegen"
+  },
+  "emptyExclude": {
+    "message": "Nog geen sites toegevoegd"
+  },
+  "clearNow": {
+    "message": "Nu wissen"
+  },
+  "clearing": {
+    "message": "Bezig met wissen…"
+  },
+  "cleared": {
+    "message": "Gewist!"
+  },
+  "presetApplied": {
+    "message": "Opschoonmodus bijgewerkt"
+  },
+  "keepAdded": {
+    "message": "Toegevoegd aan beschermde sites"
+  },
+  "keepAlreadyAdded": {
+    "message": "Al toegevoegd"
+  },
+  "invalidDomain": {
+    "message": "Voer een geldig domein in"
+  },
+  "clearFailed": {
+    "message": "Wissen mislukt"
+  },
+  "footerMsg": {
+    "message": "Schoont op bij het sluiten van het laatste venster; bij onderbreking volgt een nieuwe poging bij de volgende start."
+  },
+  "settingsReviewLink": {
+    "message": "Schrijf een review (optioneel)"
+  },
+  "settingsReviewNote": {
+    "message": "Deel uw ervaring in de Chrome Web Store. Alle feedback is welkom."
+  },
+  "confirmCookiesEnable": {
+    "message": "Cookies wissen logt u uit bij sites buiten de beschermde lijst. Als Google-cookies worden gewist, kan Chrome-synchronisatie pauzeren. Cookies wissen inschakelen?"
+  },
+  "confirmCookiesClear": {
+    "message": "Cookies buiten de beschermde lijst worden gewist. Dit logt u uit bij sites, ook Google, en kan Chrome-synchronisatie pauzeren. Doorgaan?"
+  },
+  "confirmStrongPreset": {
+    "message": "Grondig wissen verwijdert geschiedenis, cache, cookies, downloadgeschiedenis, formuliergegevens en lokale opslag. Dit logt u uit bij sites, ook Google, en kan Chrome-synchronisatie pauzeren. Doorgaan?"
+  },
+  "notifExit": {
+    "message": "Gewist bij afsluiten"
+  },
+  "notifStartup": {
+    "message": "Vorige sessie gewist bij starten"
+  },
+  "notifManual": {
+    "message": "Handmatig gewist"
+  },
+  "notifAuto": {
+    "message": "Automatisch gewist"
+  },
+  "notifDeleted": {
+    "message": "Gewist: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "Nog geen opschoonresultaat"
+  },
+  "lastClearEmptyDetail": {
+    "message": "Schoont op bij het laatste venster en probeert het bij onderbreking opnieuw bij de volgende start."
+  },
+  "lastClearTitle": {
+    "message": "Laatst gewist: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / Gewist: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "Laatste opschoonactie mislukt: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "Openstaande taken worden bij de volgende start opnieuw geprobeerd. Controleer de instellingen of kies Nu wissen."
+  },
+  "onboardingTitle": {
+    "message": "Begin met veilige instellingen"
+  },
+  "onboardingSafe": {
+    "message": "Standaard wordt alleen de browsegeschiedenis gewist."
+  },
+  "onboardingCookies": {
+    "message": "Schakel Cookies in om websites uit te loggen (standaard uit)."
+  },
+  "onboardingGoogle": {
+    "message": "Google-cookies verwijderen kan Chrome-synchronisatie pauzeren."
+  },
+  "onboardingDone": {
+    "message": "Begin met deze instellingen"
+  },
+  "onboardingKeepLogins": {
+    "message": "Beschermde sites instellen"
+  },
+  "privacyPromise": {
+    "message": "Privacy: bezochte URL's worden niet opgeslagen of verstuurd. Instellingen blijven in deze browser."
+  },
+  "sectionFaq": {
+    "message": "Veelgestelde vragen"
+  },
+  "faqMacQ": {
+    "message": "Start het sluiten van een venster op macOS het opschonen?"
+  },
+  "faqMacA": {
+    "message": "Normaal begint het opschonen als het laatste venster sluit. Als Chrome eerder stopt of geforceerd wordt afgesloten, wordt het opschonen bij de volgende start opnieuw geprobeerd."
+  },
+  "faqGoogleQ": {
+    "message": "Logt cookies wissen mij uit bij Google?"
+  },
+  "faqGoogleA": {
+    "message": "Ja, tenzij Google op de beschermde lijst staat. Het verwijdert de Google-websessie en kan Chrome-synchronisatie pauzeren, maar verwijdert het account niet uit uw Chrome-profiel."
+  },
+  "faqAccountHistoryQ": {
+    "message": "Wordt de zoekgeschiedenis van mijn Google-account gewist?"
+  },
+  "faqAccountHistoryA": {
+    "message": "Nee. Alleen lokale Chrome-geschiedenis wordt gewist. Geschiedenis bij Google beheert u apart via Web- en app-activiteit."
+  },
+  "faqCookieQ": {
+    "message": "Wat gebeurt er als cookies worden gewist?"
+  },
+  "faqCookieA": {
+    "message": "Cookies wissen staat standaard uit. Ingeschakeld logt het u uit bij veel websites. Voeg sites waar u ingelogd wilt blijven eerst toe aan de beschermde lijst."
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "Deel uw ervaring"
+  },
+  "reviewPromptTitle": {
+    "message": "Hoe bevalt Auto Clear History u?"
+  },
+  "reviewPromptBody": {
+    "message": "Kies een openbare review in de Chrome Web Store of privéfeedback per e-mail. Positieve ervaringen en verbeterpunten zijn even welkom."
+  },
+  "reviewPromptReview": {
+    "message": "Review schrijven"
+  },
+  "reviewPromptFeedback": {
+    "message": "Feedback e-mailen"
+  },
+  "reviewPromptLater": {
+    "message": "Later"
+  },
+  "reviewPromptDismiss": {
+    "message": "Niet meer tonen"
+  },
+  "feedbackEmailBody": {
+    "message": "Hallo Kuuloa,\n\nIk heb feedback over Auto Clear History on Exit:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "Dit formulier verstuurt niets automatisch. Uw keuze wordt alleen in deze browser opgeslagen."
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History — klaar"
+  },
+  "desktopNotifExitTitle": {
+    "message": "Browsegegevens gewist"
+  },
+  "desktopNotifExit": {
+    "message": "Bij afsluiten van Chrome"
+  },
+  "desktopNotifStartup": {
+    "message": "Vorige sessie gewist bij starten"
+  },
+  "desktopNotifManual": {
+    "message": "Handmatig"
+  },
+  "desktopNotifSettings": {
+    "message": "Instellingen openen"
+  },
+  "desktopNotifExitBody": {
+    "message": "Automatisch opschonen voltooid bij het afsluiten van Chrome ($TIME$). Klik om instellingen te openen.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "Gewist: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "Gewist: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "Vorige sessie gewist"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "Gegevens waren al gewist toen Chrome voor het laatst werd afgesloten ($TIME$). Dit is een vertraagde melding.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "Voltooiing bij de vorige afsluiting is niet bevestigd. Opschonen is bij deze start voltooid ($TIME$).",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "Resultaten"
+  },
+  "serviceTemplates": {
+    "message": "Kies services om te beschermen"
+  },
+  "serviceTemplatesNote": {
+    "message": "Dit zijn instelsjablonen, geen controle van uw inlogstatus. Controleer uw sessie na het opschonen. Organisatie-SSO kan extra sites vereisen."
+  },
+  "serviceGoogleNote": {
+    "message": "Google-cookies worden in heel google.com beschermd. Siteopslag wordt alleen op de onderstaande adressen beschermd."
+  },
+  "serviceGitHubNote": {
+    "message": "Omvat GitHub en Gist. Voeg bedrijfsdomeinen en externe inlogproviders apart toe."
+  },
+  "protectionScope": {
+    "message": "Beschermingsbereik bekijken"
+  },
+  "protectSiteData": {
+    "message": "Bescherm ook cache en lokale opslag"
+  },
+  "protectSiteDataNote": {
+    "message": "Geldt voor gekozen gegevenstypen. De geschiedenis van beschermde sites wordt wel gewist. Bestaande instellingen die alleen cookies beschermen blijven ongewijzigd totdat u opslaat."
+  },
+  "customOrigins": {
+    "message": "Extra inlogsite"
+  },
+  "customOriginNote": {
+    "message": "Alleen protocol, host en poort worden opgeslagen. Voeg elk subdomein apart toe; paden en queryparameters worden niet opgeslagen."
+  },
+  "legacyCookieSites": {
+    "message": "Domeinlijst en bestaande instellingen"
+  },
+  "removeProtection": {
+    "message": "$SITE$ verwijderen",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "Niet-ondersteunde service-instelling verwijderen"
+  },
+  "reviewChanges": {
+    "message": "Wijzigingen controleren"
+  },
+  "discardChanges": {
+    "message": "Wijzigingen verwerpen"
+  },
+  "changesDiscarded": {
+    "message": "Opgeslagen instellingen geladen"
+  },
+  "unsavedChanges": {
+    "message": "Wijzigingen zijn niet opgeslagen. Automatisch opschonen gebruikt nog uw opgeslagen instellingen."
+  },
+  "settingsSaved": {
+    "message": "Instellingen opgeslagen. Er zijn geen gegevens gewist."
+  },
+  "settingsChanged": {
+    "message": "De opgeslagen instellingen zijn gewijzigd. Verwerp dit concept en controleer de nieuwste instellingen voordat u doorgaat."
+  },
+  "previewSaveTitle": {
+    "message": "Controleren vóór opslaan"
+  },
+  "previewClearTitle": {
+    "message": "Deze opschoonactie controleren"
+  },
+  "previewDelete": {
+    "message": "Wissen"
+  },
+  "previewKeep": {
+    "message": "Bewaren"
+  },
+  "previewAllTime": {
+    "message": "Periode: alles"
+  },
+  "previewAllSites": {
+    "message": "alle sites"
+  },
+  "previewExceptProtected": {
+    "message": "behalve beschermde sites"
+  },
+  "previewNoTargets": {
+    "message": "Geen gegevenstypen geselecteerd"
+  },
+  "previewProtectedTypes": {
+    "message": "Beschermde sites: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "Opslaan start geen opschoonactie. Deze instellingen gelden bij de volgende opschoonactie."
+  },
+  "confirmSave": {
+    "message": "Instellingen opslaan"
+  },
+  "confirmClear": {
+    "message": "Wissen met deze instellingen"
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "Sommige beschermingsinstellingen zijn ongeldig. Cookies, cache en lokale opslag worden overgeslagen totdat dit is opgelost. Controleer de lijsten met services, domeinen en adressen."
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "Cookies zijn beschermd, maar geselecteerde cache of lokale opslag wordt nog wel gewist. Dat kan uw sessie beïnvloeden. Breid de bescherming uit of wijzig de gegevenstypen."
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "Siteopslag is beschermd op exacte adressen, niet op alle subdomeinen. Cookies kunnen op het hele registreerbare domein worden beschermd."
+  },
+  "fixProtection": {
+    "message": "Bescherming uitbreiden en controleren"
+  },
+  "reportCompleted": {
+    "message": "Opschonen voltooid"
+  },
+  "reportPartial": {
+    "message": "Enkele taken zijn niet voltooid"
+  },
+  "reportFailed": {
+    "message": "Opschonen mislukt"
+  },
+  "reportBlocked": {
+    "message": "Overgeslagen om uw sites te beschermen"
+  },
+  "reportUnknown": {
+    "message": "Voltooiing kon niet worden bevestigd"
+  },
+  "reportRunning": {
+    "message": "Opschonen bezig"
+  },
+  "reportRetry": {
+    "message": "Opnieuw geprobeerd bij starten"
+  },
+  "reportNotChecked": {
+    "message": "Resultaten beschrijven de reactie van Chrome. Resterende gegevens zijn niet onafhankelijk gecontroleerd. Inlogcontroles bevestigt u zelf."
+  },
+  "reportProtectionApplied": {
+    "message": "Beschermingsuitzonderingen toegepast op deze actie"
+  },
+  "reportSiteProtection": {
+    "message": "Bescherming: cookies, cache en lokale opslag. Bekijk het resultaat per type."
+  },
+  "reportCookieProtection": {
+    "message": "Bescherming: alleen cookies. Bekijk het resultaat per type."
+  },
+  "reportPrivacy": {
+    "message": "Gedetailleerde rapporten: maximaal 20 acties gedurende 7 dagen op dit apparaat. Geen bezochte URL's, paginatitels of cookiewaarden."
+  },
+  "resultCompleted": {
+    "message": "Chrome heeft voltooiing gemeld"
+  },
+  "resultFailed": {
+    "message": "Chrome heeft geen succesvolle voltooiing gemeld"
+  },
+  "resultBlocked": {
+    "message": "Overgeslagen: ongeldige beschermingsinstellingen"
+  },
+  "loginCheckTitle": {
+    "message": "Controleer uw sessie"
+  },
+  "openService": {
+    "message": "$SERVICE$ openen",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "Ik bleef ingelogd"
+  },
+  "loginSignedOut": {
+    "message": "Ik ben uitgelogd"
+  },
+  "loginNotChecked": {
+    "message": "Inlogstatus is niet gecontroleerd"
+  },
+  "loginUserKept": {
+    "message": "Door u bevestigd: ingelogd gebleven"
+  },
+  "loginUserSignedOut": {
+    "message": "Door u gemeld: uitgelogd"
+  },
+  "loginTroubleshoot": {
+    "message": "Controleer gerelateerde inlogsites, organisatie-SSO, andere opschoonapps, afsluitinstellingen van Chrome en verlopen sessies. Voeg ontbrekende inlogadressen toe aan de beschermde lijst."
+  },
+  "reportChangedSettings": {
+    "message": "Instellingen zijn na deze actie gewijzigd. Voer eerst een opschoonactie met de nieuwe instellingen uit voordat u een inlogcontrole vastlegt."
+  },
+  "sectionNotifications": {
+    "message": "Meldingen"
+  },
+  "notificationModeLabel": {
+    "message": "Na automatisch opschonen"
+  },
+  "notificationModeAuto": {
+    "message": "Alleen de eerste 3 keer"
+  },
+  "notificationModeAlways": {
+    "message": "Elke keer"
+  },
+  "notificationModeOff": {
+    "message": "Uit"
+  },
+  "notificationModeNote": {
+    "message": "Meldingen sluiten vanzelf. U vindt de resultaten altijd op het tabblad ‘Resultaten’."
+  },
+  "notificationModeSaved": {
+    "message": "Meldingsinstelling opgeslagen"
+  },
+  "desktopNotifAutoLast": {
+    "message": "Dit is de laatste melding over automatisch opschonen. U kunt meldingen weer inschakelen in de instellingen."
+  }
+}

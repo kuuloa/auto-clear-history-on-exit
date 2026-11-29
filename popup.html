@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: min(360px, 100vw);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 14px;
+      color: #333;
+      background: #fff;
+      max-height: 560px;
+      overflow-y: auto;
+    }
+    .header {
+      background: linear-gradient(135deg, #4285f4, #34a0f4);
+      color: #fff;
+      padding: 14px 16px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .notification {
+      display: none;
+      padding: 10px 16px;
+      background: #e8f5e9;
+      border-bottom: 1px solid #c8e6c9;
+      font-size: 12px;
+      color: #2e7d32;
+    }
+    .notification .notif-title { font-weight: 600; margin-bottom: 2px; }
+    .notification .notif-detail { color: #558b2f; font-size: 11px; }
+    .notification .notif-close {
+      float: right; background: none; border: none;
+      color: #999; cursor: pointer; font-size: 14px; padding: 0 2px;
+    }
+    .summary-card {
+      margin: 10px 12px 8px;
+      padding: 10px 12px;
+      border: 1px solid #c8e6c9;
+      border-radius: 6px;
+      background: #f1f8f4;
+    }
+    .summary-card.empty {
+      border-color: #e6e8eb;
+      background: #f8f9fa;
+    }
+    .summary-card.error {
+      border-color: #f3b8b3;
+      background: #fff4f3;
+    }
+    .summary-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+    .summary-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #34a853;
+      flex-shrink: 0;
+    }
+    .summary-card.empty .summary-dot { background: #9aa0a6; }
+    .summary-card.error .summary-dot { background: #ea4335; }
+    .summary-title {
+      font-weight: 700;
+      font-size: 13px;
+      color: #1f3b25;
+    }
+    .summary-card.empty .summary-title { color: #5f6368; }
+    .summary-card.error .summary-title { color: #a52714; }
+    .summary-detail {
+      color: #4e6f55;
+      font-size: 11px;
+      line-height: 1.45;
+    }
+    .summary-card.empty .summary-detail { color: #777; }
+    .summary-card.error .summary-detail { color: #8c3b32; }
+    .onboarding {
+      display: none;
+      margin: 8px 12px 10px;
+      padding: 12px;
+      border: 1px solid #d2e3fc;
+      border-radius: 6px;
+      background: #f6f9ff;
+    }
+    .onboarding.show { display: block; }
+    .onboarding-title {
+      font-weight: 700;
+      font-size: 13px;
+      color: #174ea6;
+      margin-bottom: 7px;
+    }
+    .onboarding-items {
+      display: grid;
+      gap: 5px;
+      margin-bottom: 10px;
+      color: #3c4043;
+      font-size: 12px;
+      line-height: 1.45;
+    }
+    .onboarding-actions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .privacy-note {
+      margin: 0 12px 10px;
+      padding: 8px 10px;
+      border: 1px solid #f8d7a0;
+      border-radius: 6px;
+      background: #fff8e7;
+      color: #6a4a00;
+      font-size: 11px;
+      line-height: 1.45;
+      font-weight: 600;
+    }
+    .toggle-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 10px 16px; border-bottom: 1px solid #e8e8e8; background: #f8f9fa;
+    }
+    .toggle-row label { font-weight: 600; font-size: 13px; }
+    .pause-row {
+      display: none;
+      padding: 8px 16px;
+      background: #fff3e0;
+      border-bottom: 1px solid #ffe0b2;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px; color: #e65100;
+    }
+    .pause-row.active { display: flex; }
+    .pause-row button {
+      background: #ff9800; color: #fff; border: none;
+      border-radius: 4px; padding: 4px 10px; font-size: 11px; cursor: pointer;
+    }
+    .tabs {
+      display: flex; border-bottom: 2px solid #e8e8e8; background: #fafafa;
+    }
+    .tab {
+      flex: 1; padding: 10px 4px; text-align: center;
+      font-size: 12px; font-weight: 600; color: #888;
+      cursor: pointer; border-bottom: 2px solid transparent;
+      margin-bottom: -2px; transition: all 0.2s;
+    }
+    .tab:hover { color: #555; }
+    .tab.active { color: #4285f4; border-bottom-color: #4285f4; }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+    .section { padding: 6px 0; }
+    .section-title {
+      padding: 6px 16px 2px; font-size: 11px; color: #888;
+      text-transform: uppercase; letter-spacing: 0.5px;
+    }
+    .preset-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+      padding: 6px 16px 8px;
+    }
+    .preset-btn {
+      text-align: start;
+      border: 1px solid #dde3ea;
+      background: #fff;
+      border-radius: 6px;
+      padding: 8px 10px;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .preset-btn:hover { border-color: #a8c7fa; background: #f8fbff; }
+    .preset-btn.active { border-color: #4285f4; background: #eef4ff; }
+    .preset-name {
+      display: block;
+      font-weight: 700;
+      color: #263238;
+      font-size: 12px;
+      margin-bottom: 2px;
+    }
+    .preset-desc {
+      display: block;
+      color: #6f7780;
+      font-size: 11px;
+      line-height: 1.35;
+    }
+    .option {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 16px; border-bottom: 1px solid #f0f0f0;
+    }
+    .option:last-child { border-bottom: none; }
+    .option span { flex: 1; font-size: 13px; }
+    .option .warn { color: #ea4335; font-size: 10px; margin-inline-start: 4px; }
+    .option-note {
+      margin: -1px 16px 0;
+      padding: 7px 0 9px;
+      border-bottom: 1px solid #f0f0f0;
+      color: #b06000;
+      font-size: 10px;
+      line-height: 1.45;
+    }
+    .option-label { flex: 1; font-size: 13px; }
+    .option-select {
+      max-width: 55%; margin-inline-start: 8px; padding: 4px 6px;
+      border: 1px solid #c9d1da; border-radius: 6px; background: #fff;
+      color: #263238; font-size: 12px;
+    }
+    .option-hint {
+      margin: 0 16px; padding: 2px 0 8px;
+      color: #6f7780; font-size: 10px; line-height: 1.45;
+    }
+    .switch { position: relative; width: 38px; height: 20px; flex-shrink: 0; }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute; inset: 0; background: #ccc;
+      border-radius: 20px; cursor: pointer; transition: background 0.2s;
+    }
+    .slider::before {
+      content: ""; position: absolute; width: 14px; height: 14px;
+      left: 3px; bottom: 3px; background: #fff; border-radius: 50%;
+      transition: transform 0.2s;
+    }
+    .switch input:checked + .slider { background: #4285f4; }
+    .switch input:checked + .slider::before { transform: translateX(18px); }
+    .exclude-input-row {
+      display: flex; padding: 6px 16px 8px; gap: 6px;
+    }
+    .keep-note {
+      padding: 4px 16px 6px;
+      color: #666;
+      font-size: 11px;
+      line-height: 1.4;
+    }
+    .quick-keep-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      padding: 6px 16px 8px;
+    }
+    .quick-keep-btn {
+      border: 1px solid #d9ead3;
+      border-radius: 6px;
+      background: #f8fff6;
+      color: #236b2e;
+      cursor: pointer;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 7px 8px;
+      min-width: 0;
+    }
+    .quick-keep-btn:hover { background: #edf8eb; }
+    .faq-list {
+      display: grid;
+      gap: 8px;
+      padding: 8px 16px 12px;
+    }
+    .faq-item {
+      border-bottom: 1px solid #edf1f5;
+      padding-bottom: 8px;
+    }
+    .faq-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .faq-q {
+      color: #263238;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 3px;
+    }
+    .faq-a {
+      color: #66717b;
+      font-size: 11px;
+      line-height: 1.45;
+    }
+    .exclude-input-row input {
+      flex: 1; padding: 6px 10px; border: 1px solid #ddd;
+      border-radius: 4px; font-size: 12px; outline: none;
+    }
+    .exclude-input-row input:focus { border-color: #4285f4; }
+    .btn-sm {
+      padding: 5px 10px; background: #4285f4; color: #fff;
+      border: none; border-radius: 4px; font-size: 11px;
+      font-weight: 600; cursor: pointer; white-space: nowrap;
+    }
+    .btn-sm:hover { background: #3367d6; }
+    .btn-sm.secondary { background: #f5f5f5; color: #666; }
+    .btn-sm.secondary:hover { background: #e8e8e8; }
+    .exclude-list { list-style: none; max-height: 120px; overflow-y: auto; }
+    .exclude-list li {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 4px 16px; font-size: 12px; border-bottom: 1px solid #f5f5f5;
+    }
+    .exclude-list li .domain { flex: 1; color: #555; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .btn-remove { background: none; border: none; color: #ea4335; cursor: pointer; font-size: 14px; padding: 0 4px; }
+    .empty-msg { padding: 8px 16px; font-size: 12px; color: #bbb; text-align: center; }
+    .footer-area { border-top: 1px solid #e8e8e8; padding: 8px 0; }
+    .btn-clear {
+      display: block; width: calc(100% - 32px); margin: 0 16px; padding: 10px;
+      background: #ea4335; color: #fff; border: none; border-radius: 6px;
+      font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .btn-clear:hover { background: #d33426; }
+    .btn-clear:disabled { background: #9aa0a6; cursor: wait; }
+    .status {
+      text-align: center; padding: 4px; font-size: 12px;
+      color: #34a853; display: none;
+    }
+    .footer {
+      padding: 8px 16px; text-align: center; font-size: 11px; color: #aaa;
+    }
+    .review-link-area {
+      margin: 0 16px;
+      padding: 8px 0 4px;
+      border-top: 1px solid #f0f0f0;
+      text-align: center;
+      font-size: 11px;
+      line-height: 1.5;
+    }
+    .review-link-area a { color: #1967d2; text-underline-offset: 2px; }
+    .review-link-area a:focus-visible { outline: 2px solid #1967d2; outline-offset: 3px; }
+    .review-link-area p { margin-top: 4px; color: #66717b; }
+    .pause-menu {
+      display: none; padding: 6px 16px 8px; gap: 6px; flex-wrap: wrap;
+    }
+    .pause-menu.show { display: flex; }
+    .pause-btn {
+      padding: 4px 10px; background: #fff3e0; color: #e65100;
+      border: 1px solid #ffe0b2; border-radius: 4px; font-size: 11px; cursor: pointer;
+    }
+    .pause-btn:hover { background: #ffe0b2; }
+    /* Long translations and right-to-left languages. */
+    body { overflow-wrap: anywhere; }
+    button, input { font-family: inherit; }
+    .toggle-row, .pause-row { gap: 8px; }
+    .toggle, .switch { flex-shrink: 0; }
+    [dir="rtl"] .notif-close { float: left; }
+    input[type="text"] { direction: ltr; text-align: start; }
+    [hidden] { display: none !important; }
+    button:focus-visible, input:focus-visible, summary:focus-visible {
+      outline: 2px solid #1967d2; outline-offset: 2px;
+    }
+    .tab { background: none; border-top: 0; border-inline: 0; font-family: inherit; }
+    .switch input:focus-visible + .slider { outline: 2px solid #1967d2; outline-offset: 3px; }
+    .save-bar { margin: 10px 12px; padding: 10px; background: #fff8e7; border: 1px solid #f8d7a0; border-radius: 6px; }
+    .save-bar p { margin-bottom: 8px; font-size: 12px; }
+    .inline-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .inline-actions button, .service-choice button { white-space: normal; }
+    .protection-section { padding: 12px 16px; }
+    .protection-section h2, .report-section h2 { font-size: 14px; margin-bottom: 8px; }
+    .protection-section p, .report-section p { font-size: 12px; line-height: 1.5; margin: 7px 0; }
+    .service-choices { display: grid; gap: 8px; margin: 10px 0; }
+    .service-choice { padding: 9px; border: 1px solid #d9e2ef; border-radius: 6px; }
+    .service-choice label, .protection-toggle { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; }
+    .service-choice input, .protection-toggle input { margin-top: 3px; flex-shrink: 0; }
+    .service-choice details { margin-top: 6px; font-size: 12px; }
+    details > summary { cursor: pointer; color: #1967d2; font-size: 12px; }
+    .origin-text { white-space: pre-line; direction: ltr; overflow-wrap: anywhere; font-size: 11px; }
+    .legacy-protection > summary { margin: 10px 16px; }
+    .origin-row { display: flex; gap: 6px; margin-top: 8px; }
+    .origin-row input, .exclude-input-row input { min-width: 0; }
+    .origin-row input { flex: 1; padding: 7px; border: 1px solid #c7cdd4; border-radius: 4px; }
+    .origin-list { list-style: none; margin: 8px 0; }
+    .origin-list li { display: flex; justify-content: space-between; gap: 6px; padding: 5px 0; font-size: 12px; }
+    .origin-list span { min-width: 0; overflow-wrap: anywhere; }
+    .diagnostics { padding: 0 16px; }
+    .diagnostic { padding: 8px; margin: 8px 0; font-size: 12px; line-height: 1.5; border-radius: 5px; }
+    .diagnostic.info { background: #eef4ff; color: #174ea6; }
+    .diagnostic.warning { background: #fff5df; color: #754800; }
+    .diagnostic.error { background: #fff0ee; color: #9b2117; }
+    .report-section { padding: 12px 16px; }
+    .report-items { list-style: none; }
+    .report-items li { padding: 10px 0; border-bottom: 1px solid #e4e7ec; display: grid; gap: 3px; font-size: 12px; }
+    .report-items small { font-size: 11px; color: #4c596a; }
+    .report-meta, .report-note { color: #526074; }
+    .report-section h3 { font-size: 13px; margin: 14px 0 8px; }
+    .login-check { padding: 10px 0; border-top: 1px solid #e4e7ec; }
+    .view-results { margin-top: 7px; }
+    dialog { margin: auto; width: calc(100% - 24px); max-width: 430px; max-height: 90vh; overflow-y: auto;
+      padding: 16px; border: 1px solid #c6d2e1; border-radius: 10px; color: #263238; background: #fff; }
+    dialog::backdrop { background: rgba(20, 30, 45, .35); }
+    dialog h2 { font-size: 16px; margin-bottom: 12px; }
+    dialog h3 { font-size: 13px; margin: 12px 0 6px; }
+    dialog ul { padding-inline-start: 18px; font-size: 12px; line-height: 1.6; }
+    dialog p { margin: 10px 0; font-size: 12px; line-height: 1.5; }
+    dialog .dialog-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    dialog .dialog-actions button { flex: 1; min-height: 36px; white-space: normal; }
+    dialog button:disabled { background: #e2e5e9; color: #626970; cursor: default; }
+  </style>
+</head>
+<body>
+  <div class="header" data-i18n="headerTitle"></div>
+
+  <div class="notification" id="notification">
+    <button class="notif-close" id="notifClose">&times;</button>
+    <div class="notif-title" id="notifTitle"></div>
+    <div class="notif-detail" id="notifDetail"></div>
+  </div>
+
+  <div class="summary-card empty" id="lastClearSummary">
+    <div class="summary-top">
+      <span class="summary-dot"></span>
+      <div class="summary-title" id="lastClearTitle"></div>
+    </div>
+    <div class="summary-detail" id="lastClearDetail"></div>
+    <button class="btn-sm secondary view-results" id="viewResults" data-i18n="tabResults"></button>
+  </div>
+
+  <div class="onboarding" id="onboarding">
+    <div class="onboarding-title" data-i18n="onboardingTitle"></div>
+    <div class="onboarding-items">
+      <div data-i18n="onboardingSafe"></div>
+      <div data-i18n="onboardingCookies"></div>
+      <div data-i18n="onboardingGoogle"></div>
+    </div>
+    <div class="onboarding-actions">
+      <button class="btn-sm" id="onboardingDone" data-i18n="onboardingDone"></button>
+      <button class="btn-sm secondary" id="onboardingKeepLogins" data-i18n="onboardingKeepLogins"></button>
+    </div>
+  </div>
+
+  <div class="privacy-note" data-i18n="privacyPromise"></div>
+
+  <div class="toggle-row">
+    <label for="enabled" data-i18n="enabled"></label>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <button class="btn-sm secondary" id="pauseToggle" style="font-size:11px;" data-i18n="pauseBtn"></button>
+      <label class="switch">
+        <input type="checkbox" id="enabled" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+  </div>
+  <div class="pause-row" id="pauseRow">
+    <span id="pauseStatus"></span>
+    <button id="resumeBtn" data-i18n="resumeBtn"></button>
+  </div>
+  <div class="pause-menu" id="pauseMenu">
+    <button class="pause-btn" data-duration="30" data-i18n="pause30"></button>
+    <button class="pause-btn" data-duration="60" data-i18n="pause60"></button>
+    <button class="pause-btn" data-duration="today" data-i18n="pauseToday"></button>
+    <button class="pause-btn" data-duration="0" data-i18n="pauseManual"></button>
+  </div>
+
+  <div class="save-bar" id="saveBar" hidden>
+    <p data-i18n="unsavedChanges"></p>
+    <div class="inline-actions">
+      <button class="btn-sm" id="reviewChanges" data-i18n="reviewChanges"></button>
+      <button class="btn-sm secondary" id="discardChanges" data-i18n="discardChanges"></button>
+    </div>
+  </div>
+  <div class="diagnostics" id="settingsDiagnostics" aria-live="polite"></div>
+  <div class="tabs" role="tablist" aria-label="Settings">
+    <button class="tab active" id="nav-basic" role="tab" aria-selected="true" aria-controls="tab-basic" data-tab="basic" data-i18n="tabBasic"></button>
+    <button class="tab" id="nav-exclude" role="tab" aria-selected="false" aria-controls="tab-exclude" data-tab="exclude" data-i18n="tabExclude"></button>
+    <button class="tab" id="nav-results" role="tab" aria-selected="false" aria-controls="tab-results" data-tab="results" data-i18n="tabResults"></button>
+    <button class="tab" id="nav-faq" role="tab" aria-selected="false" aria-controls="tab-faq" data-tab="faq" data-i18n="tabFaq"></button>
+  </div>
+
+  <div class="tab-content active" id="tab-basic" role="tabpanel" aria-labelledby="nav-basic">
+    <div class="section">
+      <div class="section-title" data-i18n="sectionPreset"></div>
+      <div class="preset-list">
+        <button class="preset-btn" data-preset="safe">
+          <span class="preset-name" data-i18n="presetSafeTitle"></span>
+          <span class="preset-desc" data-i18n="presetSafeDesc"></span>
+        </button>
+        <button class="preset-btn" data-preset="standard">
+          <span class="preset-name" data-i18n="presetStandardTitle"></span>
+          <span class="preset-desc" data-i18n="presetStandardDesc"></span>
+        </button>
+        <button class="preset-btn" data-preset="strong">
+          <span class="preset-name" data-i18n="presetStrongTitle"></span>
+          <span class="preset-desc" data-i18n="presetStrongDesc"></span>
+        </button>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title" data-i18n="sectionDataToClear"></div>
+      <div class="option">
+        <span data-i18n="browsingHistory"></span>
+        <label class="switch"><input type="checkbox" id="clearHistory" checked><span class="slider"></span></label>
+      </div>
+      <div class="option">
+        <span data-i18n="cache"></span>
+        <label class="switch"><input type="checkbox" id="clearCache"><span class="slider"></span></label>
+      </div>
+      <div class="option">
+        <span data-i18n="cookies"></span>
+        <label class="switch"><input type="checkbox" id="clearCookies"><span class="slider"></span></label>
+      </div>
+      <div class="option-note" data-i18n="cookieSyncWarning"></div>
+      <div class="option">
+        <span data-i18n="downloadHistory"></span>
+        <label class="switch"><input type="checkbox" id="clearDownloads"><span class="slider"></span></label>
+      </div>
+      <div class="option">
+        <span data-i18n="formData"></span>
+        <label class="switch"><input type="checkbox" id="clearFormData"><span class="slider"></span></label>
+      </div>
+      <div class="option">
+        <span data-i18n="localStorage"></span>
+        <label class="switch"><input type="checkbox" id="clearLocalStorage"><span class="slider"></span></label>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title" data-i18n="sectionNotifications"></div>
+      <div class="option">
+        <label class="option-label" for="completionNotifications" data-i18n="notificationModeLabel"></label>
+        <select id="completionNotifications" class="option-select">
+          <option value="auto" data-i18n="notificationModeAuto"></option>
+          <option value="always" data-i18n="notificationModeAlways"></option>
+          <option value="off" data-i18n="notificationModeOff"></option>
+        </select>
+      </div>
+      <div class="option-hint" data-i18n="notificationModeNote"></div>
+    </div>
+  </div>
+
+  <div class="tab-content" id="tab-exclude" role="tabpanel" aria-labelledby="nav-exclude">
+    <div class="protection-section">
+      <h2 data-i18n="serviceTemplates"></h2>
+      <p data-i18n="serviceTemplatesNote"></p>
+      <div class="service-choices" id="serviceChoices"></div>
+      <label class="protection-toggle"><input type="checkbox" id="protectSiteData"><span data-i18n="protectSiteData"></span></label>
+      <p data-i18n="protectSiteDataNote"></p>
+      <label for="originInput" data-i18n="customOrigins"></label>
+      <p data-i18n="customOriginNote"></p>
+      <div class="origin-row">
+        <input type="text" id="originInput" placeholder="https://app.example.com" autocomplete="off" spellcheck="false">
+        <button class="btn-sm" id="addOrigin" data-i18n="addBtn"></button>
+      </div>
+      <ul class="origin-list" id="originList"></ul>
+    </div>
+    <details class="legacy-protection">
+      <summary data-i18n="legacyCookieSites"></summary>
+      <div class="section">
+      <div class="section-title" data-i18n="sectionExclude"></div>
+      <div class="keep-note" data-i18n="keepLoginNote"></div>
+      <div class="quick-keep-list">
+        <button class="quick-keep-btn" data-domains="google.com" data-i18n="quickGoogle"></button>
+        <button class="quick-keep-btn" data-domains="microsoft.com,live.com" data-i18n="quickMicrosoft"></button>
+        <button class="quick-keep-btn" data-domains="github.com" data-i18n="quickGitHub"></button>
+        <button class="quick-keep-btn" data-domains="notion.so" data-i18n="quickNotion"></button>
+        <button class="quick-keep-btn" data-domains="slack.com" data-i18n="quickSlack"></button>
+        <button class="quick-keep-btn" data-domains="openai.com,chatgpt.com" data-i18n="quickChatGPT"></button>
+      </div>
+      <div class="exclude-input-row">
+        <input type="text" id="excludeInput" data-i18n-placeholder="excludePlaceholder" aria-label="Domain" autocomplete="off" spellcheck="false">
+        <button class="btn-sm" id="addExclude" data-i18n="addBtn"></button>
+      </div>
+      <ul class="exclude-list" id="excludeList"></ul>
+      <div class="empty-msg" id="emptyMsg" data-i18n="emptyExclude"></div>
+      </div>
+    </details>
+  </div>
+
+  <div class="tab-content" id="tab-results" role="tabpanel" aria-labelledby="nav-results">
+    <div class="report-section">
+      <h2 id="reportTitle"></h2>
+      <p class="report-meta" id="reportMeta"></p>
+      <ul class="report-items" id="reportItems" aria-live="polite"></ul>
+      <p id="reportProtection"></p>
+      <p class="report-note" id="reportEvidence" data-i18n="reportNotChecked" hidden></p>
+      <div id="loginChecks"></div>
+      <p class="report-note" data-i18n="reportPrivacy"></p>
+    </div>
+  </div>
+
+  <div class="tab-content" id="tab-faq" role="tabpanel" aria-labelledby="nav-faq">
+    <div class="section">
+      <div class="section-title" data-i18n="sectionFaq"></div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q" data-i18n="faqMacQ"></div>
+          <div class="faq-a" data-i18n="faqMacA"></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" data-i18n="faqGoogleQ"></div>
+          <div class="faq-a" data-i18n="faqGoogleA"></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" data-i18n="faqAccountHistoryQ"></div>
+          <div class="faq-a" data-i18n="faqAccountHistoryA"></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" data-i18n="faqCookieQ"></div>
+          <div class="faq-a" data-i18n="faqCookieA"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-area">
+    <button class="btn-clear" id="clearNow" data-i18n="clearNow"></button>
+    <div class="status" id="status" data-i18n="cleared" role="status" aria-live="polite"></div>
+    <div class="footer" data-i18n="footerMsg"></div>
+    <div class="review-link-area">
+      <a href="https://chromewebstore.google.com/detail/auto-clear-history-on-exit/hfdaikgklefacppkadgkncadaoehnlla/reviews" target="_blank" rel="noopener noreferrer" data-i18n="settingsReviewLink"></a>
+      <p data-i18n="settingsReviewNote"></p>
+    </div>
+  </div>
+
+  <dialog id="confirmationDialog" aria-labelledby="confirmTitle">
+    <h2 id="confirmTitle"></h2>
+    <p data-i18n="previewAllTime"></p>
+    <h3 data-i18n="previewDelete"></h3>
+    <ul id="previewDeletes"></ul>
+    <h3 data-i18n="previewKeep"></h3>
+    <ul id="previewKeeps"></ul>
+    <details id="previewScope">
+      <summary data-i18n="protectionScope"></summary>
+      <div id="previewOrigins"></div>
+    </details>
+    <div id="previewDiagnostics"></div>
+    <p id="saveOnlyNote" data-i18n="previewSaveOnly"></p>
+    <div class="dialog-actions">
+      <button class="btn-sm secondary" id="confirmCancel" data-i18n="cancel"></button>
+      <button class="btn-sm" id="confirmAction"></button>
+    </div>
+  </dialog>
+  <script src="cleanup-core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

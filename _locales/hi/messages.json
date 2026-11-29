@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Chrome बंद करते समय इतिहास मिटाएँ। चुना हुआ लॉगिन डेटा सुरक्षित रखें और सफ़ाई के नतीजे देखें।"
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "चालू"
+  },
+  "pauseBtn": {
+    "message": "रोकें"
+  },
+  "pause30": {
+    "message": "30 मिनट"
+  },
+  "pause60": {
+    "message": "1 घंटा"
+  },
+  "pauseToday": {
+    "message": "आज के बाकी समय तक"
+  },
+  "pauseManual": {
+    "message": "फिर शुरू करने तक"
+  },
+  "pausedUntil": {
+    "message": "रुका हुआ ($TIME$ तक)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "रुका हुआ (खुद फिर शुरू करें)"
+  },
+  "resumeBtn": {
+    "message": "फिर शुरू करें"
+  },
+  "tabBasic": {
+    "message": "सेटिंग"
+  },
+  "tabExclude": {
+    "message": "लॉगिन बनाए रखें"
+  },
+  "tabFaq": {
+    "message": "सवाल"
+  },
+  "sectionPreset": {
+    "message": "सफ़ाई का मोड"
+  },
+  "presetSafeTitle": {
+    "message": "सुरक्षित: सिर्फ़ इतिहास"
+  },
+  "presetSafeDesc": {
+    "message": "डिफ़ॉल्ट मोड, जिसमें लॉगआउट होने की संभावना कम है"
+  },
+  "presetStandardTitle": {
+    "message": "सामान्य: इतिहास और कैश"
+  },
+  "presetStandardDesc": {
+    "message": "रोज़मर्रा की ब्राउज़िंग के लिए हल्की सफ़ाई"
+  },
+  "presetStrongTitle": {
+    "message": "पूरी सफ़ाई: कुकी और स्टोरेज भी"
+  },
+  "presetStrongDesc": {
+    "message": "Google सहित वेबसाइटों से लॉगआउट; सिंक रुक सकता है"
+  },
+  "sectionDataToClear": {
+    "message": "बंद करते समय मिटाने वाला डेटा"
+  },
+  "browsingHistory": {
+    "message": "ब्राउज़िंग इतिहास"
+  },
+  "cache": {
+    "message": "कैश"
+  },
+  "cookies": {
+    "message": "कुकी"
+  },
+  "cookieSyncWarning": {
+    "message": "Google सहित वेबसाइटों से लॉगआउट करता है और Chrome सिंक को रोक सकता है। आपके Chrome प्रोफ़ाइल से खाता नहीं हटता।"
+  },
+  "downloadHistory": {
+    "message": "डाउनलोड इतिहास"
+  },
+  "formData": {
+    "message": "फ़ॉर्म डेटा"
+  },
+  "localStorage": {
+    "message": "लोकल स्टोरेज"
+  },
+  "sectionExclude": {
+    "message": "इन साइटों पर लॉगिन बनाए रखें (कुकी रखें)"
+  },
+  "keepLoginNote": {
+    "message": "कुकी मिटाते समय इन डोमेन की कुकी नहीं मिटाई जातीं।"
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "जैसे google.com"
+  },
+  "addBtn": {
+    "message": "जोड़ें"
+  },
+  "emptyExclude": {
+    "message": "अभी कोई साइट नहीं जोड़ी गई"
+  },
+  "clearNow": {
+    "message": "अभी मिटाएँ"
+  },
+  "clearing": {
+    "message": "मिटाया जा रहा है…"
+  },
+  "cleared": {
+    "message": "मिटा दिया गया!"
+  },
+  "presetApplied": {
+    "message": "सफ़ाई का मोड बदला गया"
+  },
+  "keepAdded": {
+    "message": "लॉगिन सुरक्षा सूची में जोड़ा गया"
+  },
+  "keepAlreadyAdded": {
+    "message": "पहले से जोड़ा हुआ है"
+  },
+  "invalidDomain": {
+    "message": "मान्य डोमेन डालें"
+  },
+  "clearFailed": {
+    "message": "मिटाया नहीं जा सका"
+  },
+  "footerMsg": {
+    "message": "आखिरी विंडो बंद होने पर सफ़ाई; बीच में रुकने पर अगली बार शुरू होते ही दोबारा कोशिश।"
+  },
+  "settingsReviewLink": {
+    "message": "समीक्षा लिखें (वैकल्पिक)"
+  },
+  "settingsReviewNote": {
+    "message": "Chrome Web Store पर अपना अनुभव साझा करें। हर तरह की प्रतिक्रिया का स्वागत है।"
+  },
+  "confirmCookiesEnable": {
+    "message": "कुकी मिटाने से सुरक्षा सूची से बाहर की वेबसाइटों पर लॉगआउट होगा। Google की कुकी मिटने पर Chrome सिंक रुक सकता है। कुकी मिटाना चालू करें?"
+  },
+  "confirmCookiesClear": {
+    "message": "सुरक्षा सूची से बाहर की कुकी मिटेंगी। इससे Google सहित साइटों पर लॉगआउट होगा और Chrome सिंक रुक सकता है। जारी रखें?"
+  },
+  "confirmStrongPreset": {
+    "message": "पूरी सफ़ाई में इतिहास, कैश, कुकी, डाउनलोड इतिहास, फ़ॉर्म डेटा और लोकल स्टोरेज मिटते हैं। इससे Google सहित साइटों पर लॉगआउट होगा और Chrome सिंक रुक सकता है। जारी रखें?"
+  },
+  "notifExit": {
+    "message": "बंद करते समय मिटाया गया"
+  },
+  "notifStartup": {
+    "message": "शुरू होते समय पिछला सत्र साफ़ किया गया"
+  },
+  "notifManual": {
+    "message": "खुद चुनी गई सफ़ाई पूरी"
+  },
+  "notifAuto": {
+    "message": "अपने आप सफ़ाई पूरी"
+  },
+  "notifDeleted": {
+    "message": "मिटाया गया: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "अभी सफ़ाई का कोई रिकॉर्ड नहीं"
+  },
+  "lastClearEmptyDetail": {
+    "message": "आखिरी विंडो बंद होने पर सफ़ाई होती है। रुकने पर अगली बार शुरू होते ही फिर कोशिश होती है।"
+  },
+  "lastClearTitle": {
+    "message": "पिछली सफ़ाई: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / मिटाया गया: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "पिछली सफ़ाई असफल: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "बाकी काम के लिए अगली बार शुरू होने पर फिर कोशिश होगी। सेटिंग जाँचें या अभी मिटाएँ चुनें।"
+  },
+  "onboardingTitle": {
+    "message": "सुरक्षित सेटिंग से शुरू करें"
+  },
+  "onboardingSafe": {
+    "message": "डिफ़ॉल्ट रूप से सिर्फ़ ब्राउज़िंग इतिहास मिटता है।"
+  },
+  "onboardingCookies": {
+    "message": "वेबसाइटों से लॉगआउट करना हो तो कुकी चालू करें (डिफ़ॉल्ट में बंद)।"
+  },
+  "onboardingGoogle": {
+    "message": "Google की कुकी मिटाने से Chrome सिंक रुक सकता है।"
+  },
+  "onboardingDone": {
+    "message": "इन सेटिंग से शुरू करें"
+  },
+  "onboardingKeepLogins": {
+    "message": "लॉगिन सुरक्षा सूची बनाएँ"
+  },
+  "privacyPromise": {
+    "message": "निजता: देखे गए पेजों के URL सहेजे या भेजे नहीं जाते। सेटिंग सिर्फ़ इस ब्राउज़र में रहती हैं।"
+  },
+  "sectionFaq": {
+    "message": "अक्सर पूछे जाने वाले सवाल"
+  },
+  "faqMacQ": {
+    "message": "क्या macOS पर विंडो बंद करने से सफ़ाई शुरू होती है?"
+  },
+  "faqMacA": {
+    "message": "आम तौर पर आखिरी विंडो बंद होने पर सफ़ाई शुरू होती है। पूरी होने से पहले Chrome बंद हो जाए या जबरन बंद किया जाए, तो अगली बार शुरू होते ही फिर कोशिश होती है।"
+  },
+  "faqGoogleQ": {
+    "message": "क्या कुकी मिटाने से Google से लॉगआउट हो जाता है?"
+  },
+  "faqGoogleA": {
+    "message": "हाँ, अगर Google सुरक्षा सूची में नहीं है। Google का वेब सत्र मिटता है और Chrome सिंक रुक सकता है, लेकिन खाता Chrome प्रोफ़ाइल से नहीं हटता।"
+  },
+  "faqAccountHistoryQ": {
+    "message": "क्या Google खाते का खोज इतिहास मिटता है?"
+  },
+  "faqAccountHistoryA": {
+    "message": "नहीं। यह Chrome का स्थानीय इतिहास मिटाता है। Google में सहेजा इतिहास वेब और ऐप्लिकेशन गतिविधि में अलग से संभालें।"
+  },
+  "faqCookieQ": {
+    "message": "कुकी मिटाने पर क्या होता है?"
+  },
+  "faqCookieA": {
+    "message": "कुकी मिटाना डिफ़ॉल्ट में बंद है। चालू करने पर कई वेबसाइटों से लॉगआउट हो जाता है। जिन साइटों पर लॉगिन रखना है, उन्हें पहले सुरक्षा सूची में जोड़ें।"
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "अपना अनुभव साझा करें"
+  },
+  "reviewPromptTitle": {
+    "message": "Auto Clear History का आपका अनुभव कैसा है?"
+  },
+  "reviewPromptBody": {
+    "message": "Chrome Web Store पर सार्वजनिक समीक्षा या ईमेल से निजी प्रतिक्रिया चुनें। अच्छे अनुभव और सुधार के सुझाव, दोनों का स्वागत है।"
+  },
+  "reviewPromptReview": {
+    "message": "समीक्षा लिखें"
+  },
+  "reviewPromptFeedback": {
+    "message": "ईमेल से प्रतिक्रिया"
+  },
+  "reviewPromptLater": {
+    "message": "बाद में"
+  },
+  "reviewPromptDismiss": {
+    "message": "फिर न दिखाएँ"
+  },
+  "feedbackEmailBody": {
+    "message": "नमस्ते Kuuloa,\n\nAuto Clear History on Exit के बारे में मेरी प्रतिक्रिया है:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "यह फ़ॉर्म अपने आप कुछ नहीं भेजता। आपका चुनाव सिर्फ़ इस ब्राउज़र में सहेजा जाता है।"
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History — पूरा हुआ"
+  },
+  "desktopNotifExitTitle": {
+    "message": "ब्राउज़िंग डेटा मिटाया गया"
+  },
+  "desktopNotifExit": {
+    "message": "Chrome बंद करते समय"
+  },
+  "desktopNotifStartup": {
+    "message": "शुरू होते समय पिछला सत्र साफ़ किया गया"
+  },
+  "desktopNotifManual": {
+    "message": "मैन्युअल"
+  },
+  "desktopNotifSettings": {
+    "message": "सेटिंग खोलें"
+  },
+  "desktopNotifExitBody": {
+    "message": "Chrome बंद करते समय अपने आप सफ़ाई पूरी हुई ($TIME$)। सेटिंग खोलने के लिए क्लिक करें।",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "मिटाया गया: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "सफ़ाई: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "पिछला सत्र साफ़ किया गया"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "Chrome पिछली बार बंद होने पर डेटा मिट चुका था ($TIME$)। यह देर से आया नोटिफ़िकेशन है।",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "पिछली बार बंद होते समय सफ़ाई पूरी होने की पुष्टि नहीं हुई। इस बार शुरू होने पर सफ़ाई पूरी हुई ($TIME$)।",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "नतीजे"
+  },
+  "serviceTemplates": {
+    "message": "सुरक्षित रखने वाली सेवाएँ चुनें"
+  },
+  "serviceTemplatesNote": {
+    "message": "ये सेटिंग के टेम्प्लेट हैं, लॉगिन की पुष्टि नहीं। सफ़ाई के बाद लॉगिन जाँचें। संगठन के SSO के लिए और साइटें जोड़नी पड़ सकती हैं।"
+  },
+  "serviceGoogleNote": {
+    "message": "Google की कुकी पूरे google.com पर सुरक्षित हैं। साइट स्टोरेज सिर्फ़ नीचे दिए पतों पर सुरक्षित है।"
+  },
+  "serviceGitHubNote": {
+    "message": "GitHub और Gist शामिल हैं। कंपनी के डोमेन और बाहरी लॉगिन सेवाएँ अलग से जोड़ें।"
+  },
+  "protectionScope": {
+    "message": "सुरक्षा का दायरा देखें"
+  },
+  "protectSiteData": {
+    "message": "कैश और लोकल स्टोरेज भी बचाएँ"
+  },
+  "protectSiteDataNote": {
+    "message": "सफ़ाई के लिए चुने डेटा प्रकारों पर लागू। सुरक्षित साइटों का इतिहास फिर भी मिटता है। सिर्फ़ कुकी बचाने वाली पुरानी सेटिंग, सहेजने तक नहीं बदलतीं।"
+  },
+  "customOrigins": {
+    "message": "अतिरिक्त लॉगिन साइट"
+  },
+  "customOriginNote": {
+    "message": "सिर्फ़ प्रोटोकॉल, होस्ट और पोर्ट सहेजे जाते हैं। हर सबडोमेन अलग जोड़ें; पाथ और क्वेरी पैरामीटर नहीं सहेजे जाते।"
+  },
+  "legacyCookieSites": {
+    "message": "डोमेन सूची और मौजूदा सेटिंग"
+  },
+  "removeProtection": {
+    "message": "$SITE$ हटाएँ",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "असमर्थित सेवा सेटिंग हटाएँ"
+  },
+  "reviewChanges": {
+    "message": "बदलाव जाँचें"
+  },
+  "discardChanges": {
+    "message": "बदलाव छोड़ें"
+  },
+  "changesDiscarded": {
+    "message": "सहेजी गई सेटिंग लोड हुईं"
+  },
+  "unsavedChanges": {
+    "message": "बदलाव सहेजे नहीं गए हैं। अपने आप होने वाली सफ़ाई में अभी भी सहेजी गई सेटिंग इस्तेमाल होंगी।"
+  },
+  "settingsSaved": {
+    "message": "सेटिंग सहेजी गईं। कोई डेटा नहीं मिटाया गया।"
+  },
+  "settingsChanged": {
+    "message": "सहेजी गई सेटिंग बदल गई हैं। यह ड्राफ़्ट छोड़ें और आगे बढ़ने से पहले नई सेटिंग जाँचें।"
+  },
+  "previewSaveTitle": {
+    "message": "सहेजने से पहले जाँचें"
+  },
+  "previewClearTitle": {
+    "message": "इस सफ़ाई की जाँच करें"
+  },
+  "previewDelete": {
+    "message": "मिटाएँ"
+  },
+  "previewKeep": {
+    "message": "रखें"
+  },
+  "previewAllTime": {
+    "message": "समय सीमा: शुरू से अब तक"
+  },
+  "previewAllSites": {
+    "message": "सभी साइटें"
+  },
+  "previewExceptProtected": {
+    "message": "सुरक्षित साइटों को छोड़कर"
+  },
+  "previewNoTargets": {
+    "message": "कोई डेटा प्रकार नहीं चुना"
+  },
+  "previewProtectedTypes": {
+    "message": "सुरक्षित साइटें: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "सहेजने से सफ़ाई नहीं होती। ये सेटिंग अगली सफ़ाई में लागू होंगी।"
+  },
+  "confirmSave": {
+    "message": "सेटिंग सहेजें"
+  },
+  "confirmClear": {
+    "message": "इन सेटिंग से मिटाएँ"
+  },
+  "cancel": {
+    "message": "रद्द करें"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "कुछ सुरक्षा सेटिंग गलत हैं। ठीक होने तक कुकी, कैश और लोकल स्टोरेज नहीं मिटाए जाएँगे। सेवा, डोमेन और पतों की सूची जाँचें।"
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "कुकी सुरक्षित हैं, लेकिन चुना हुआ कैश या लोकल स्टोरेज मिटेगा। इससे लॉगिन प्रभावित हो सकता है। सुरक्षा बढ़ाएँ या मिटाने वाले डेटा प्रकार बदलें।"
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "साइट स्टोरेज की सुरक्षा सिर्फ़ दिए गए पूरे पतों पर है, सभी सबडोमेन पर नहीं। कुकी पूरे रजिस्टर किए जा सकने वाले डोमेन पर सुरक्षित हो सकती हैं।"
+  },
+  "fixProtection": {
+    "message": "सुरक्षा बढ़ाएँ और जाँचें"
+  },
+  "reportCompleted": {
+    "message": "सफ़ाई पूरी हुई"
+  },
+  "reportPartial": {
+    "message": "सफ़ाई के कुछ काम पूरे नहीं हुए"
+  },
+  "reportFailed": {
+    "message": "सफ़ाई असफल"
+  },
+  "reportBlocked": {
+    "message": "साइटों की सुरक्षा के लिए सफ़ाई रोकी गई"
+  },
+  "reportUnknown": {
+    "message": "पूरा होने की पुष्टि नहीं हुई"
+  },
+  "reportRunning": {
+    "message": "सफ़ाई जारी है"
+  },
+  "reportRetry": {
+    "message": "शुरू होने पर फिर कोशिश हुई"
+  },
+  "reportNotChecked": {
+    "message": "नतीजे Chrome की प्रतिक्रिया बताते हैं। बचे हुए डेटा की अलग से जाँच नहीं हुई है। लॉगिन की पुष्टि आप खुद करते हैं।"
+  },
+  "reportProtectionApplied": {
+    "message": "इस काम में सुरक्षित साइटों को हटाने से बचाया गया"
+  },
+  "reportSiteProtection": {
+    "message": "सुरक्षा सेटिंग: कुकी, कैश और लोकल स्टोरेज। हर प्रकार का नतीजा देखें।"
+  },
+  "reportCookieProtection": {
+    "message": "सुरक्षा सेटिंग: सिर्फ़ कुकी। हर प्रकार का नतीजा देखें।"
+  },
+  "reportPrivacy": {
+    "message": "विस्तृत रिपोर्ट: इस डिवाइस पर 7 दिनों तक, अधिकतम 20 सफ़ाई। देखे गए URL, पेज के शीर्षक या कुकी की वैल्यू दर्ज नहीं होतीं।"
+  },
+  "resultCompleted": {
+    "message": "Chrome ने पूरा होने की सूचना दी"
+  },
+  "resultFailed": {
+    "message": "Chrome ने सफलतापूर्वक पूरा होने की सूचना नहीं दी"
+  },
+  "resultBlocked": {
+    "message": "छोड़ा गया: गलत सुरक्षा सेटिंग"
+  },
+  "loginCheckTitle": {
+    "message": "अपना लॉगिन जाँचें"
+  },
+  "openService": {
+    "message": "$SERVICE$ खोलें",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "मेरा लॉगिन बना रहा"
+  },
+  "loginSignedOut": {
+    "message": "मैं लॉगआउट हो गया/गई"
+  },
+  "loginNotChecked": {
+    "message": "लॉगिन की स्थिति नहीं जाँची गई"
+  },
+  "loginUserKept": {
+    "message": "आपकी पुष्टि: लॉगिन बना रहा"
+  },
+  "loginUserSignedOut": {
+    "message": "आपकी सूचना: लॉगआउट हुआ"
+  },
+  "loginTroubleshoot": {
+    "message": "जुड़ी लॉगिन साइटें, संगठन का SSO, अन्य सफ़ाई ऐप, Chrome बंद करने की सेटिंग और सत्र की अवधि जाँचें। छूटे लॉगिन पते सुरक्षा सूची में जोड़ें।"
+  },
+  "reportChangedSettings": {
+    "message": "इस सफ़ाई के बाद सेटिंग बदली गई हैं। लॉगिन जाँच दर्ज करने से पहले नई सेटिंग से सफ़ाई करें।"
+  },
+  "sectionNotifications": {
+    "message": "सूचनाएँ"
+  },
+  "notificationModeLabel": {
+    "message": "अपने-आप सफ़ाई के बाद"
+  },
+  "notificationModeAuto": {
+    "message": "सिर्फ़ पहली 3 बार"
+  },
+  "notificationModeAlways": {
+    "message": "हर बार"
+  },
+  "notificationModeOff": {
+    "message": "बंद"
+  },
+  "notificationModeNote": {
+    "message": "सूचनाएँ अपने-आप बंद हो जाती हैं। नतीजे आप कभी भी \"नतीजे\" टैब में देख सकते हैं।"
+  },
+  "notificationModeSaved": {
+    "message": "सूचना सेटिंग सहेजी गई"
+  },
+  "desktopNotifAutoLast": {
+    "message": "यह अपने-आप सफ़ाई की आख़िरी सूचना है। आप सेटिंग में इन्हें फिर से चालू कर सकते हैं।"
+  }
+}

@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "Hapus Riwayat Otomatis saat Keluar - Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Hapus riwayat dan data pilihan saat Chrome ditutup, dengan percobaan ulang otomatis saat dibuka berikutnya."
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "Aktif"
+  },
+  "pauseBtn": {
+    "message": "Jeda"
+  },
+  "pause30": {
+    "message": "30 menit"
+  },
+  "pause60": {
+    "message": "1 jam"
+  },
+  "pauseToday": {
+    "message": "Sisa hari ini"
+  },
+  "pauseManual": {
+    "message": "Hingga dilanjutkan"
+  },
+  "pausedUntil": {
+    "message": "Dijeda (hingga $TIME$)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "Dijeda (lanjutkan manual)"
+  },
+  "resumeBtn": {
+    "message": "Lanjutkan"
+  },
+  "tabBasic": {
+    "message": "Setelan"
+  },
+  "tabExclude": {
+    "message": "Tetap login"
+  },
+  "tabFaq": {
+    "message": "Tanya jawab"
+  },
+  "sectionPreset": {
+    "message": "Mode pembersihan"
+  },
+  "presetSafeTitle": {
+    "message": "Aman: hanya riwayat"
+  },
+  "presetSafeDesc": {
+    "message": "Mode bawaan dengan risiko logout lebih rendah"
+  },
+  "presetStandardTitle": {
+    "message": "Standar: riwayat + cache"
+  },
+  "presetStandardDesc": {
+    "message": "Pembersihan ringan untuk sehari-hari"
+  },
+  "presetStrongTitle": {
+    "message": "Lengkap: juga cookie dan penyimpanan"
+  },
+  "presetStrongDesc": {
+    "message": "Logout dari situs termasuk Google; dapat menjeda sinkronisasi"
+  },
+  "sectionDataToClear": {
+    "message": "Data yang dihapus saat keluar"
+  },
+  "browsingHistory": {
+    "message": "Riwayat penjelajahan"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cookies": {
+    "message": "Cookie"
+  },
+  "cookieSyncWarning": {
+    "message": "Logout dari situs termasuk Google dan dapat menjeda Chrome Sync. Tidak menghapus akun dari profil Chrome."
+  },
+  "downloadHistory": {
+    "message": "Riwayat download"
+  },
+  "formData": {
+    "message": "Data formulir"
+  },
+  "localStorage": {
+    "message": "Penyimpanan lokal"
+  },
+  "sectionExclude": {
+    "message": "Situs agar tetap login (simpan cookie)"
+  },
+  "keepLoginNote": {
+    "message": "Cookie domain ini dikecualikan dari penghapusan cookie."
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "mis. google.com"
+  },
+  "addBtn": {
+    "message": "Tambah"
+  },
+  "emptyExclude": {
+    "message": "Belum ada situs yang dikecualikan"
+  },
+  "clearNow": {
+    "message": "Hapus sekarang"
+  },
+  "clearing": {
+    "message": "Menghapus…"
+  },
+  "cleared": {
+    "message": "Terhapus!"
+  },
+  "presetApplied": {
+    "message": "Mode pembersihan diperbarui"
+  },
+  "keepAdded": {
+    "message": "Ditambahkan ke daftar tetap login"
+  },
+  "keepAlreadyAdded": {
+    "message": "Sudah ditambahkan"
+  },
+  "invalidDomain": {
+    "message": "Masukkan domain yang valid"
+  },
+  "clearFailed": {
+    "message": "Gagal menghapus"
+  },
+  "footerMsg": {
+    "message": "Membersihkan saat jendela terakhir ditutup; jika terhenti, mencoba lagi saat dibuka berikutnya."
+  },
+  "settingsReviewLink": {
+    "message": "Tulis ulasan (opsional)"
+  },
+  "settingsReviewNote": {
+    "message": "Bagikan pengalaman di Chrome Web Store. Semua masukan diterima."
+  },
+  "confirmCookiesEnable": {
+    "message": "Pembersihan cookie membuat Anda logout dari situs di luar daftar tetap login. Cookie Google dapat menjeda Chrome Sync. Aktifkan?"
+  },
+  "confirmCookiesClear": {
+    "message": "Cookie di luar daftar tetap login akan dihapus. Ini membuat Anda logout dari situs termasuk Google dan dapat menjeda Chrome Sync. Lanjutkan?"
+  },
+  "confirmStrongPreset": {
+    "message": "Mode lengkap menghapus riwayat, cache, cookie, riwayat download, formulir, dan penyimpanan lokal. Anda akan logout dari situs termasuk Google dan Chrome Sync dapat dijeda. Lanjutkan?"
+  },
+  "notifExit": {
+    "message": "Dihapus saat keluar"
+  },
+  "notifStartup": {
+    "message": "Pembersihan sebelumnya selesai saat dibuka"
+  },
+  "notifManual": {
+    "message": "Dihapus manual"
+  },
+  "notifAuto": {
+    "message": "Dihapus otomatis"
+  },
+  "notifDeleted": {
+    "message": "Dihapus: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "Belum ada catatan pembersihan"
+  },
+  "lastClearEmptyDetail": {
+    "message": "Membersihkan saat jendela terakhir ditutup dan mencoba lagi saat dibuka berikutnya jika terhenti."
+  },
+  "lastClearTitle": {
+    "message": "Pembersihan terakhir: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / Dihapus: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "Pembersihan terakhir gagal: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "Data tertunda akan dicoba lagi saat dibuka berikutnya. Periksa setelan atau gunakan Hapus sekarang."
+  },
+  "onboardingTitle": {
+    "message": "Mulai dengan setelan aman"
+  },
+  "onboardingSafe": {
+    "message": "Secara bawaan, hanya riwayat penjelajahan yang dihapus."
+  },
+  "onboardingCookies": {
+    "message": "Aktifkan Cookie untuk logout dari situs (nonaktif secara bawaan)."
+  },
+  "onboardingGoogle": {
+    "message": "Menghapus cookie Google dapat menjeda Chrome Sync."
+  },
+  "onboardingDone": {
+    "message": "Gunakan setelan ini"
+  },
+  "onboardingKeepLogins": {
+    "message": "Atur daftar tetap login"
+  },
+  "privacyPromise": {
+    "message": "Privasi: URL yang dikunjungi tidak disimpan atau dikirim. Setelan hanya disimpan di browser ini."
+  },
+  "sectionFaq": {
+    "message": "Tanya jawab"
+  },
+  "faqMacQ": {
+    "message": "Apakah menutup jendela di macOS memulai pembersihan?"
+  },
+  "faqMacA": {
+    "message": "Biasanya pembersihan dimulai saat jendela terakhir ditutup. Jika Chrome berhenti sebelum selesai, percobaan ulang dilakukan saat dibuka berikutnya."
+  },
+  "faqGoogleQ": {
+    "message": "Apakah pembersihan cookie membuat saya logout dari Google?"
+  },
+  "faqGoogleA": {
+    "message": "Ya, kecuali Google ada di daftar tetap login. Sesi web Google dihapus dan Chrome Sync dapat dijeda, tetapi akun tidak dihapus dari profil Chrome."
+  },
+  "faqAccountHistoryQ": {
+    "message": "Apakah riwayat penelusuran Akun Google ikut dihapus?"
+  },
+  "faqAccountHistoryA": {
+    "message": "Tidak. Hanya riwayat lokal Chrome yang dihapus. Riwayat di Google dikelola terpisah di Aktivitas Web & Aplikasi."
+  },
+  "faqCookieQ": {
+    "message": "Apa yang terjadi jika cookie dihapus?"
+  },
+  "faqCookieA": {
+    "message": "Opsi ini nonaktif secara bawaan. Mengaktifkannya membuat Anda logout dari banyak situs. Tambahkan situs yang ingin dipertahankan ke daftar tetap login terlebih dahulu."
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "Bagikan pengalaman Anda"
+  },
+  "reviewPromptTitle": {
+    "message": "Bagaimana pengalaman Anda menggunakan Auto Clear History?"
+  },
+  "reviewPromptBody": {
+    "message": "Pilih ulasan publik di Chrome Web Store atau masukan pribadi melalui email. Pengalaman positif dan saran perbaikan sama-sama diterima."
+  },
+  "reviewPromptReview": {
+    "message": "Tulis ulasan"
+  },
+  "reviewPromptFeedback": {
+    "message": "Kirim masukan via email"
+  },
+  "reviewPromptLater": {
+    "message": "Nanti"
+  },
+  "reviewPromptDismiss": {
+    "message": "Jangan tampilkan lagi"
+  },
+  "feedbackEmailBody": {
+    "message": "Halo Kuuloa,\n\nSaya memiliki masukan tentang Auto Clear History on Exit:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "Survei ini tidak mengirim apa pun secara otomatis. Pilihan Anda hanya disimpan di browser ini."
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History – Selesai"
+  },
+  "desktopNotifExitTitle": {
+    "message": "Data penjelajahan dihapus"
+  },
+  "desktopNotifExit": {
+    "message": "Saat Chrome ditutup"
+  },
+  "desktopNotifStartup": {
+    "message": "Pembersihan sebelumnya selesai saat dibuka"
+  },
+  "desktopNotifManual": {
+    "message": "Manual"
+  },
+  "desktopNotifSettings": {
+    "message": "Buka setelan"
+  },
+  "desktopNotifExitBody": {
+    "message": "Pembersihan selesai saat Chrome ditutup ($TIME$). Klik untuk membuka setelan.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "Dihapus: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "Pembersihan: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "Sesi sebelumnya dibersihkan"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "Data sudah dihapus saat Chrome terakhir ditutup ($TIME$). Notifikasi ini terlambat ditampilkan.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "Penyelesaian saat keluar sebelumnya tidak terkonfirmasi. Pembersihan selesai saat mulai kali ini ($TIME$).",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "Hasil"
+  },
+  "serviceTemplates": {
+    "message": "Pilih layanan yang ingin dilindungi"
+  },
+  "serviceTemplatesNote": {
+    "message": "Ini templat pengaturan, bukan verifikasi status masuk. Periksa login setelah pembersihan. SSO organisasi mungkin memerlukan situs tambahan."
+  },
+  "serviceGoogleNote": {
+    "message": "Cookie dilindungi di seluruh google.com. Penyimpanan situs hanya dilindungi pada alamat di bawah ini."
+  },
+  "serviceGitHubNote": {
+    "message": "Mencakup GitHub dan Gist. Tambahkan domain perusahaan dan penyedia login eksternal secara terpisah."
+  },
+  "protectionScope": {
+    "message": "Lihat cakupan perlindungan"
+  },
+  "protectSiteData": {
+    "message": "Lindungi juga cache dan penyimpanan lokal"
+  },
+  "protectSiteDataNote": {
+    "message": "Berlaku untuk jenis data yang dipilih. Riwayat situs yang dilindungi tetap dihapus. Pengaturan lama yang hanya melindungi cookie tidak berubah sebelum disimpan."
+  },
+  "customOrigins": {
+    "message": "Situs login tambahan"
+  },
+  "customOriginNote": {
+    "message": "Hanya protokol, host, dan port yang disimpan. Tambahkan setiap subdomain secara terpisah; jalur dan parameter kueri tidak disimpan."
+  },
+  "legacyCookieSites": {
+    "message": "Daftar domain dan pengaturan lama"
+  },
+  "removeProtection": {
+    "message": "Hapus $SITE$",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "Hapus pengaturan layanan yang tidak didukung"
+  },
+  "reviewChanges": {
+    "message": "Tinjau perubahan"
+  },
+  "discardChanges": {
+    "message": "Buang perubahan"
+  },
+  "changesDiscarded": {
+    "message": "Pengaturan tersimpan dimuat"
+  },
+  "unsavedChanges": {
+    "message": "Perubahan belum disimpan. Pembersihan otomatis masih menggunakan pengaturan tersimpan."
+  },
+  "settingsSaved": {
+    "message": "Pengaturan disimpan. Tidak ada data yang dihapus."
+  },
+  "settingsChanged": {
+    "message": "Pengaturan tersimpan telah berubah. Buang draf ini dan tinjau pengaturan terbaru sebelum melanjutkan."
+  },
+  "previewSaveTitle": {
+    "message": "Tinjau sebelum menyimpan"
+  },
+  "previewClearTitle": {
+    "message": "Tinjau pembersihan ini"
+  },
+  "previewDelete": {
+    "message": "Hapus"
+  },
+  "previewKeep": {
+    "message": "Simpan"
+  },
+  "previewAllTime": {
+    "message": "Rentang waktu: sepanjang waktu"
+  },
+  "previewAllSites": {
+    "message": "semua situs"
+  },
+  "previewExceptProtected": {
+    "message": "kecuali situs yang dilindungi"
+  },
+  "previewNoTargets": {
+    "message": "Tidak ada jenis data yang dipilih"
+  },
+  "previewProtectedTypes": {
+    "message": "Situs yang dilindungi: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "Menyimpan tidak menjalankan pembersihan. Pengaturan berlaku pada pembersihan berikutnya."
+  },
+  "confirmSave": {
+    "message": "Simpan pengaturan"
+  },
+  "confirmClear": {
+    "message": "Hapus dengan pengaturan ini"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "Beberapa pengaturan perlindungan tidak valid. Cookie, cache, dan penyimpanan lokal tidak akan dihapus sampai diperbaiki. Periksa layanan, domain, dan alamat."
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "Cookie dilindungi, tetapi cache atau penyimpanan lokal yang dipilih tetap dihapus. Ini dapat memengaruhi login. Perluas perlindungan atau ubah jenis data."
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "Perlindungan penyimpanan hanya mencakup alamat yang tepat, bukan semua subdomain. Cookie dapat dilindungi di seluruh domain yang dapat didaftarkan."
+  },
+  "fixProtection": {
+    "message": "Perluas perlindungan dan tinjau"
+  },
+  "reportCompleted": {
+    "message": "Pembersihan selesai"
+  },
+  "reportPartial": {
+    "message": "Sebagian tugas pembersihan belum selesai"
+  },
+  "reportFailed": {
+    "message": "Pembersihan gagal"
+  },
+  "reportBlocked": {
+    "message": "Pembersihan dilewati karena masalah perlindungan"
+  },
+  "reportUnknown": {
+    "message": "Penyelesaian tidak dapat dikonfirmasi"
+  },
+  "reportRunning": {
+    "message": "Pembersihan berlangsung"
+  },
+  "reportRetry": {
+    "message": "Dicoba lagi saat mulai"
+  },
+  "reportNotChecked": {
+    "message": "Hasil menunjukkan respons Chrome. Sisa data belum diperiksa secara independen. Pemeriksaan login dikonfirmasi oleh Anda."
+  },
+  "reportProtectionApplied": {
+    "message": "Pengecualian perlindungan diterapkan"
+  },
+  "reportSiteProtection": {
+    "message": "Pengaturan perlindungan: cookie, cache, dan penyimpanan lokal. Lihat hasil tiap jenis."
+  },
+  "reportCookieProtection": {
+    "message": "Pengaturan perlindungan: hanya cookie. Lihat hasil tiap jenis."
+  },
+  "reportPrivacy": {
+    "message": "Laporan terperinci: maksimal 20 pembersihan selama 7 hari di perangkat ini. URL yang dikunjungi, judul halaman, dan nilai cookie tidak dicatat."
+  },
+  "resultCompleted": {
+    "message": "Chrome melaporkan penyelesaian"
+  },
+  "resultFailed": {
+    "message": "Chrome tidak melaporkan penyelesaian yang berhasil"
+  },
+  "resultBlocked": {
+    "message": "Dilewati: pengaturan perlindungan tidak valid"
+  },
+  "loginCheckTitle": {
+    "message": "Periksa login Anda"
+  },
+  "openService": {
+    "message": "Buka $SERVICE$",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "Saya tetap masuk"
+  },
+  "loginSignedOut": {
+    "message": "Saya telah keluar"
+  },
+  "loginNotChecked": {
+    "message": "Status login belum diperiksa"
+  },
+  "loginUserKept": {
+    "message": "Dikonfirmasi oleh Anda: tetap masuk"
+  },
+  "loginUserSignedOut": {
+    "message": "Dilaporkan oleh Anda: keluar"
+  },
+  "loginTroubleshoot": {
+    "message": "Periksa situs login terkait, SSO organisasi, alat pembersih lain, pengaturan keluar Chrome, dan masa berlaku sesi. Tambahkan alamat login yang belum ada ke perlindungan login."
+  },
+  "reportChangedSettings": {
+    "message": "Pengaturan berubah setelah pembersihan ini. Jalankan pembersihan dengan pengaturan baru sebelum mencatat pemeriksaan login."
+  },
+  "sectionNotifications": {
+    "message": "Notifikasi"
+  },
+  "notificationModeLabel": {
+    "message": "Setelah pembersihan otomatis"
+  },
+  "notificationModeAuto": {
+    "message": "Hanya 3 kali pertama"
+  },
+  "notificationModeAlways": {
+    "message": "Setiap kali"
+  },
+  "notificationModeOff": {
+    "message": "Nonaktif"
+  },
+  "notificationModeNote": {
+    "message": "Notifikasi akan tertutup sendiri. Anda selalu dapat melihat hasilnya di tab \"Hasil\"."
+  },
+  "notificationModeSaved": {
+    "message": "Setelan notifikasi disimpan"
+  },
+  "desktopNotifAutoLast": {
+    "message": "Ini notifikasi pembersihan otomatis yang terakhir. Anda dapat mengaktifkannya lagi di setelan."
+  }
+}

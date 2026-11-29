@@ -1,0 +1,592 @@
+{
+  "extName": {
+    "message": "종료 시 방문 기록 자동 삭제 - Auto Clear History on Exit"
+  },
+  "extDescription": {
+    "message": "Chrome을 닫을 때 방문 기록과 선택한 데이터를 삭제합니다. 미완료 시 다음 시작 때 다시 시도합니다."
+  },
+  "headerTitle": {
+    "message": "Auto Clear History"
+  },
+  "enabled": {
+    "message": "사용 중"
+  },
+  "pauseBtn": {
+    "message": "일시 중지"
+  },
+  "pause30": {
+    "message": "30분"
+  },
+  "pause60": {
+    "message": "1시간"
+  },
+  "pauseToday": {
+    "message": "오늘 하루"
+  },
+  "pauseManual": {
+    "message": "다시 시작할 때까지"
+  },
+  "pausedUntil": {
+    "message": "일시 중지 ($TIME$까지)",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedManual": {
+    "message": "일시 중지 (수동 재개)"
+  },
+  "resumeBtn": {
+    "message": "재개"
+  },
+  "tabBasic": {
+    "message": "설정"
+  },
+  "tabExclude": {
+    "message": "로그인 유지"
+  },
+  "tabFaq": {
+    "message": "자주 묻는 질문"
+  },
+  "sectionPreset": {
+    "message": "삭제 모드"
+  },
+  "presetSafeTitle": {
+    "message": "안전: 방문 기록만"
+  },
+  "presetSafeDesc": {
+    "message": "로그아웃 가능성이 낮은 기본 모드"
+  },
+  "presetStandardTitle": {
+    "message": "표준: 방문 기록 + 캐시"
+  },
+  "presetStandardDesc": {
+    "message": "일상적인 탐색을 위한 가벼운 정리"
+  },
+  "presetStrongTitle": {
+    "message": "강력: 쿠키와 저장소도 삭제"
+  },
+  "presetStrongDesc": {
+    "message": "Google 등에서 로그아웃되며 동기화가 일시 중지될 수 있습니다"
+  },
+  "sectionDataToClear": {
+    "message": "종료 시 삭제할 데이터"
+  },
+  "browsingHistory": {
+    "message": "방문 기록"
+  },
+  "cache": {
+    "message": "캐시"
+  },
+  "cookies": {
+    "message": "쿠키"
+  },
+  "cookieSyncWarning": {
+    "message": "Google 등 웹사이트에서 로그아웃되며 Chrome 동기화가 일시 중지될 수 있습니다. Chrome 프로필의 계정은 삭제하지 않습니다."
+  },
+  "downloadHistory": {
+    "message": "다운로드 기록"
+  },
+  "formData": {
+    "message": "양식 데이터"
+  },
+  "localStorage": {
+    "message": "로컬 저장소"
+  },
+  "sectionExclude": {
+    "message": "로그인을 유지할 사이트 (쿠키 보존)"
+  },
+  "keepLoginNote": {
+    "message": "쿠키 삭제 시 이 도메인의 쿠키는 삭제 대상에서 제외됩니다."
+  },
+  "quickGoogle": {
+    "message": "Google"
+  },
+  "quickMicrosoft": {
+    "message": "Microsoft"
+  },
+  "quickGitHub": {
+    "message": "GitHub"
+  },
+  "quickNotion": {
+    "message": "Notion"
+  },
+  "quickSlack": {
+    "message": "Slack"
+  },
+  "quickChatGPT": {
+    "message": "ChatGPT"
+  },
+  "excludePlaceholder": {
+    "message": "예: google.com"
+  },
+  "addBtn": {
+    "message": "추가"
+  },
+  "emptyExclude": {
+    "message": "아직 등록된 사이트가 없습니다"
+  },
+  "clearNow": {
+    "message": "지금 삭제"
+  },
+  "clearing": {
+    "message": "삭제 중…"
+  },
+  "cleared": {
+    "message": "삭제 완료!"
+  },
+  "presetApplied": {
+    "message": "삭제 모드가 변경되었습니다"
+  },
+  "keepAdded": {
+    "message": "로그인 유지 목록에 추가했습니다"
+  },
+  "keepAlreadyAdded": {
+    "message": "이미 추가되어 있습니다"
+  },
+  "invalidDomain": {
+    "message": "올바른 도메인을 입력하세요"
+  },
+  "clearFailed": {
+    "message": "삭제 실패"
+  },
+  "footerMsg": {
+    "message": "마지막 창을 닫을 때 삭제하며, 중단되면 다음 시작 시 다시 시도합니다."
+  },
+  "settingsReviewLink": {
+    "message": "리뷰 작성 (선택 사항)"
+  },
+  "settingsReviewNote": {
+    "message": "Chrome 웹 스토어에서 사용 경험을 공유해 주세요. 모든 의견을 환영합니다."
+  },
+  "confirmCookiesEnable": {
+    "message": "쿠키를 삭제하면 로그인 유지 목록에 없는 사이트에서 로그아웃됩니다. Google 쿠키를 포함하면 Chrome 동기화가 일시 중지될 수 있습니다. 활성화할까요?"
+  },
+  "confirmCookiesClear": {
+    "message": "로그인 유지 목록 밖의 쿠키가 삭제됩니다. Google 등에서 로그아웃되며 Chrome 동기화가 일시 중지될 수 있습니다. 계속할까요?"
+  },
+  "confirmStrongPreset": {
+    "message": "강력 모드는 방문 기록, 캐시, 쿠키, 다운로드 기록, 양식 데이터, 로컬 저장소를 삭제합니다. Google 등에서 로그아웃되며 Chrome 동기화가 일시 중지될 수 있습니다. 계속할까요?"
+  },
+  "notifExit": {
+    "message": "종료 시 삭제 완료"
+  },
+  "notifStartup": {
+    "message": "이전 세션 삭제를 시작 시 완료"
+  },
+  "notifManual": {
+    "message": "수동 삭제 완료"
+  },
+  "notifAuto": {
+    "message": "자동 삭제 완료"
+  },
+  "notifDeleted": {
+    "message": "삭제 항목: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearEmptyTitle": {
+    "message": "아직 삭제 기록이 없습니다"
+  },
+  "lastClearEmptyDetail": {
+    "message": "마지막 창을 닫을 때 삭제하며, 중단되면 다음 시작 시 다시 시도합니다."
+  },
+  "lastClearTitle": {
+    "message": "최근 삭제: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearDetail": {
+    "message": "$REASON$ / 삭제 항목: $TYPES$",
+    "placeholders": {
+      "REASON": {
+        "content": "$1"
+      },
+      "TYPES": {
+        "content": "$2"
+      }
+    }
+  },
+  "lastClearFailedTitle": {
+    "message": "최근 삭제 실패: $TIME$",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "lastClearFailedDetail": {
+    "message": "미완료 데이터는 다음 시작 시 다시 처리합니다. 설정을 확인하거나 지금 삭제를 사용하세요."
+  },
+  "onboardingTitle": {
+    "message": "안전한 설정으로 시작하세요"
+  },
+  "onboardingSafe": {
+    "message": "기본적으로 방문 기록만 삭제합니다."
+  },
+  "onboardingCookies": {
+    "message": "사이트에서 로그아웃하려면 쿠키를 켜세요 (기본값: 꺼짐)."
+  },
+  "onboardingGoogle": {
+    "message": "Google 쿠키를 삭제하면 Chrome 동기화가 일시 중지될 수 있습니다."
+  },
+  "onboardingDone": {
+    "message": "이 설정으로 시작"
+  },
+  "onboardingKeepLogins": {
+    "message": "로그인 유지 목록 설정"
+  },
+  "privacyPromise": {
+    "message": "개인정보 보호: 방문 URL은 저장하거나 전송하지 않습니다. 설정은 이 브라우저에만 저장됩니다."
+  },
+  "sectionFaq": {
+    "message": "자주 묻는 질문"
+  },
+  "faqMacQ": {
+    "message": "macOS에서 창을 닫으면 삭제가 시작되나요?"
+  },
+  "faqMacA": {
+    "message": "보통 마지막 창을 닫을 때 삭제를 시작합니다. 완료 전에 Chrome이 종료되거나 강제 종료되면 다음 시작 시 다시 시도합니다."
+  },
+  "faqGoogleQ": {
+    "message": "쿠키를 삭제하면 Google에서 로그아웃되나요?"
+  },
+  "faqGoogleA": {
+    "message": "Google이 로그인 유지 목록에 없으면 로그아웃됩니다. Google 웹 세션을 삭제하고 Chrome 동기화가 일시 중지될 수 있지만, 프로필의 계정은 삭제하지 않습니다."
+  },
+  "faqAccountHistoryQ": {
+    "message": "Google 계정의 검색 기록도 삭제하나요?"
+  },
+  "faqAccountHistoryA": {
+    "message": "아니요. Chrome의 로컬 방문 기록만 삭제합니다. Google에 저장된 기록은 웹 및 앱 활동에서 별도로 관리하세요."
+  },
+  "faqCookieQ": {
+    "message": "쿠키를 삭제하면 어떻게 되나요?"
+  },
+  "faqCookieA": {
+    "message": "기본적으로 꺼져 있습니다. 켜면 여러 사이트에서 로그아웃됩니다. 유지하려는 사이트를 먼저 로그인 유지 목록에 추가하세요."
+  },
+  "reviewWindowHeader": {
+    "message": "Auto Clear History on Exit"
+  },
+  "reviewPromptEyebrow": {
+    "message": "사용 경험을 공유해 주세요"
+  },
+  "reviewPromptTitle": {
+    "message": "Auto Clear History의 사용 경험을 알려주시겠어요?"
+  },
+  "reviewPromptBody": {
+    "message": "Chrome 웹 스토어의 공개 리뷰 또는 이메일을 통한 비공개 의견을 선택하세요. 좋은 점과 개선 의견 모두 환영합니다."
+  },
+  "reviewPromptReview": {
+    "message": "리뷰 작성"
+  },
+  "reviewPromptFeedback": {
+    "message": "이메일로 의견 보내기"
+  },
+  "reviewPromptLater": {
+    "message": "나중에"
+  },
+  "reviewPromptDismiss": {
+    "message": "다시 표시하지 않기"
+  },
+  "feedbackEmailBody": {
+    "message": "Kuuloa 안녕하세요,\n\nAuto Clear History on Exit에 대한 의견입니다:\n\n"
+  },
+  "reviewPrivacyNote": {
+    "message": "이 설문은 자동으로 전송되지 않습니다. 선택 사항은 이 브라우저에만 저장됩니다."
+  },
+  "desktopNotifTitle": {
+    "message": "Auto Clear History - 완료"
+  },
+  "desktopNotifExitTitle": {
+    "message": "인터넷 사용 기록 삭제 완료"
+  },
+  "desktopNotifExit": {
+    "message": "Chrome 종료 시"
+  },
+  "desktopNotifStartup": {
+    "message": "이전 세션 삭제를 시작 시 완료"
+  },
+  "desktopNotifManual": {
+    "message": "수동"
+  },
+  "desktopNotifSettings": {
+    "message": "설정 열기"
+  },
+  "desktopNotifExitBody": {
+    "message": "Chrome을 닫을 때 삭제를 완료했습니다 ($TIME$). 클릭하여 설정을 여세요.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifContext": {
+    "message": "삭제 항목: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifBody": {
+    "message": "삭제: $TRIGGER$ ($TIME$):\n$TYPES$",
+    "placeholders": {
+      "TRIGGER": {
+        "content": "$1"
+      },
+      "TIME": {
+        "content": "$2"
+      },
+      "TYPES": {
+        "content": "$3"
+      }
+    }
+  },
+  "desktopNotifDeferredTitle": {
+    "message": "이전 세션 삭제 완료"
+  },
+  "desktopNotifDeferredBody": {
+    "message": "지난번 Chrome을 닫을 때 이미 삭제했습니다 ($TIME$). 알림만 늦게 표시됩니다.",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "desktopNotifRecoveryBody": {
+    "message": "이전 종료 시 완료 여부를 확인하지 못했습니다. 이번 시작 시 정리를 완료했습니다($TIME$).",
+    "placeholders": {
+      "TIME": {
+        "content": "$1"
+      }
+    }
+  },
+  "tabResults": {
+    "message": "삭제 결과"
+  },
+  "serviceTemplates": {
+    "message": "보호할 서비스 선택"
+  },
+  "serviceTemplatesNote": {
+    "message": "로그인 상태를 검증한 결과가 아닌 설정 템플릿입니다. 정리 후 로그인을 확인하세요. 조직의 SSO에는 추가 사이트가 필요할 수 있습니다."
+  },
+  "serviceGoogleNote": {
+    "message": "google.com 전체의 쿠키를 보호합니다. 사이트 저장소는 아래 주소만 보호합니다."
+  },
+  "serviceGitHubNote": {
+    "message": "GitHub와 Gist가 포함됩니다. 기업 도메인과 외부 로그인 제공자는 따로 추가하세요."
+  },
+  "protectionScope": {
+    "message": "보호 범위 보기"
+  },
+  "protectSiteData": {
+    "message": "캐시와 로컬 저장소도 보호"
+  },
+  "protectSiteDataNote": {
+    "message": "삭제하도록 선택한 유형에 적용됩니다. 보호한 사이트의 방문 기록도 삭제됩니다. 기존 쿠키 전용 보호 설정은 저장 전까지 바뀌지 않습니다."
+  },
+  "customOrigins": {
+    "message": "추가 로그인 사이트"
+  },
+  "customOriginNote": {
+    "message": "프로토콜, 호스트, 포트만 저장합니다. 하위 도메인은 각각 추가하세요. 경로와 검색 매개변수는 저장하지 않습니다."
+  },
+  "legacyCookieSites": {
+    "message": "도메인 목록 및 기존 설정"
+  },
+  "removeProtection": {
+    "message": "$SITE$ 제거",
+    "placeholders": {
+      "SITE": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeInvalidProtection": {
+    "message": "지원하지 않는 서비스 설정 제거"
+  },
+  "reviewChanges": {
+    "message": "변경 내용 확인"
+  },
+  "discardChanges": {
+    "message": "변경 취소"
+  },
+  "changesDiscarded": {
+    "message": "저장된 설정을 불러왔습니다"
+  },
+  "unsavedChanges": {
+    "message": "변경 사항이 저장되지 않았습니다. 자동 정리는 계속 저장된 설정을 사용합니다."
+  },
+  "settingsSaved": {
+    "message": "설정을 저장했습니다. 데이터를 삭제하지 않았습니다."
+  },
+  "settingsChanged": {
+    "message": "저장된 설정이 변경되었습니다. 현재 변경을 취소하고 최신 설정을 확인한 후 계속하세요."
+  },
+  "previewSaveTitle": {
+    "message": "저장할 설정 확인"
+  },
+  "previewClearTitle": {
+    "message": "이번 삭제 내용 확인"
+  },
+  "previewDelete": {
+    "message": "삭제"
+  },
+  "previewKeep": {
+    "message": "유지"
+  },
+  "previewAllTime": {
+    "message": "기간: 전체 기간"
+  },
+  "previewAllSites": {
+    "message": "모든 사이트"
+  },
+  "previewExceptProtected": {
+    "message": "보호한 사이트 제외"
+  },
+  "previewNoTargets": {
+    "message": "선택한 데이터 유형 없음"
+  },
+  "previewProtectedTypes": {
+    "message": "보호한 사이트: $TYPES$",
+    "placeholders": {
+      "TYPES": {
+        "content": "$1"
+      }
+    }
+  },
+  "previewSaveOnly": {
+    "message": "저장만으로 정리를 실행하지 않습니다. 다음 정리부터 설정을 적용합니다."
+  },
+  "confirmSave": {
+    "message": "설정 저장"
+  },
+  "confirmClear": {
+    "message": "이 설정으로 삭제"
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "diagnosisInvalidProtection": {
+    "message": "일부 보호 설정이 잘못되었습니다. 수정 전까지 쿠키, 캐시, 로컬 저장소를 삭제하지 않습니다. 서비스, 도메인, 주소 목록을 확인하세요."
+  },
+  "diagnosisCookieOnlyProtection": {
+    "message": "쿠키는 보호되지만 선택한 캐시나 로컬 저장소는 삭제됩니다. 로그인에 영향을 줄 수 있습니다. 보호 범위를 넓히거나 삭제 유형을 변경하세요."
+  },
+  "diagnosisExactOriginsOnly": {
+    "message": "사이트 저장소 보호는 정확한 주소에만 적용되며 모든 하위 도메인을 포함하지 않습니다. 쿠키는 등록 가능한 도메인 전체에서 보호될 수 있습니다."
+  },
+  "fixProtection": {
+    "message": "보호 범위를 넓히고 확인"
+  },
+  "reportCompleted": {
+    "message": "정리 작업 완료"
+  },
+  "reportPartial": {
+    "message": "일부 정리 작업이 완료되지 않음"
+  },
+  "reportFailed": {
+    "message": "정리 실패"
+  },
+  "reportBlocked": {
+    "message": "보호 설정 문제로 정리를 건너뜀"
+  },
+  "reportUnknown": {
+    "message": "완료 여부를 확인할 수 없음"
+  },
+  "reportRunning": {
+    "message": "정리 중"
+  },
+  "reportRetry": {
+    "message": "시작 시 재시도"
+  },
+  "reportNotChecked": {
+    "message": "Chrome의 처리 응답을 표시합니다. 남은 데이터를 독립적으로 확인하지 않았습니다. 로그인 확인은 사용자가 직접 합니다."
+  },
+  "reportProtectionApplied": {
+    "message": "보호 대상 제외 규칙 적용됨"
+  },
+  "reportSiteProtection": {
+    "message": "보호 설정: 쿠키, 캐시, 로컬 저장소. 유형별 결과를 확인하세요."
+  },
+  "reportCookieProtection": {
+    "message": "보호 설정: 쿠키만. 유형별 결과를 확인하세요."
+  },
+  "reportPrivacy": {
+    "message": "상세 보고서는 이 기기에 최대 20회, 7일간 보관합니다. 방문 URL, 페이지 제목, 쿠키 값은 기록하지 않습니다."
+  },
+  "resultCompleted": {
+    "message": "Chrome이 처리 완료를 알림"
+  },
+  "resultFailed": {
+    "message": "Chrome이 정상 완료를 알리지 않음"
+  },
+  "resultBlocked": {
+    "message": "실행 안 함: 잘못된 보호 설정"
+  },
+  "loginCheckTitle": {
+    "message": "로그인 확인"
+  },
+  "openService": {
+    "message": "$SERVICE$ 열기",
+    "placeholders": {
+      "SERVICE": {
+        "content": "$1"
+      }
+    }
+  },
+  "loginKept": {
+    "message": "로그인이 유지되었음"
+  },
+  "loginSignedOut": {
+    "message": "로그아웃되었음"
+  },
+  "loginNotChecked": {
+    "message": "로그인 상태를 확인하지 않음"
+  },
+  "loginUserKept": {
+    "message": "사용자 확인: 로그인 유지"
+  },
+  "loginUserSignedOut": {
+    "message": "사용자 보고: 로그아웃됨"
+  },
+  "loginTroubleshoot": {
+    "message": "관련 로그인 사이트, 조직 SSO, 다른 정리 도구, Chrome 종료 설정, 세션 만료를 확인하세요. 누락된 로그인 주소를 보호 목록에 추가할 수 있습니다."
+  },
+  "reportChangedSettings": {
+    "message": "이 정리 이후 설정이 바뀌었습니다. 새 설정으로 정리를 실행한 후 로그인 확인을 기록하세요."
+  },
+  "sectionNotifications": {
+    "message": "알림"
+  },
+  "notificationModeLabel": {
+    "message": "자동 삭제 후"
+  },
+  "notificationModeAuto": {
+    "message": "처음 3번만"
+  },
+  "notificationModeAlways": {
+    "message": "매번"
+  },
+  "notificationModeOff": {
+    "message": "끄기"
+  },
+  "notificationModeNote": {
+    "message": "알림은 자동으로 닫힙니다. 결과는 언제든지 '삭제 결과' 탭에서 확인할 수 있습니다."
+  },
+  "notificationModeSaved": {
+    "message": "알림 설정을 저장했습니다"
+  },
+  "desktopNotifAutoLast": {
+    "message": "자동 삭제 알림은 이번이 마지막입니다. 설정에서 다시 켤 수 있습니다."
+  }
+}
