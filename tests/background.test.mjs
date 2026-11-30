@@ -488,9 +488,9 @@ test("distribution metadata drops obsolete high-risk permissions and password cl
   const popupJs = await readFile(new URL("popup.js", ROOT), "utf8");
   const reviewHtml = await readFile(new URL("review.html", ROOT), "utf8");
 
-  assert.equal(manifest.version, "2.2.0");
+  assert.equal(manifest.version, "2.2.1");
   assert.deepEqual(manifest.permissions, ["browsingData", "storage", "alarms", "notifications", "background"],
-    "2.2.0 adds no permissions");
+    "2.2.x adds no permissions");
   assert.equal(manifest.permissions.includes("background"), true, "last-window cleanup needs the profile kept alive");
   assert.equal(manifest.minimum_chrome_version, "116");
   assert.equal(manifest.permissions.includes("cookies"), false);
@@ -924,4 +924,18 @@ test("localized store names keep the English name and fit the store limit", asyn
     assert.ok(extName.message.includes("Auto Clear History on Exit"), `${locale}: English name kept`);
     assert.ok(extName.message.length <= 75, `${locale}: name length`);
   }
+});
+
+test("toolbar popup keeps a fixed width instead of following the viewport", async () => {
+  const popupHtml = await readFile(new URL("popup.html", ROOT), "utf8");
+  const popupJs = await readFile(new URL("popup.js", ROOT), "utf8");
+  // Chrome sizes the toolbar popup from its content; a vw-based body width
+  // there collapses the popup to a sliver (2.1.0-2.2.0).
+  const bodyRule = popupHtml.match(/\n\s*body\s*\{([^}]*)\}/);
+  assert.ok(bodyRule, "popup.html has a body rule");
+  assert.match(bodyRule[1], /width:\s*360px;/);
+  assert.doesNotMatch(bodyRule[1], /vw/);
+  assert.match(popupHtml, /html\.fluid-width body \{ width: min\(360px, 100vw\); \}/);
+  assert.match(popupJs, /getViews\(\{ type: "popup" \}\)\.includes\(window\)/);
+  assert.match(popupJs, /classList\.add\("fluid-width"\)/);
 });

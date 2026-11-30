@@ -1,3 +1,10 @@
+// The toolbar popup keeps its fixed width; windows and tabs can be narrower.
+(() => {
+  let isToolbarPopup = true;
+  try { isToolbarPopup = chrome.extension.getViews({ type: "popup" }).includes(window); } catch { /* keep fixed */ }
+  if (!isToolbarPopup) document.documentElement.classList.add("fluid-width");
+})();
+
 const TOGGLE_KEYS = [
   "enabled", "clearHistory", "clearCache", "clearCookies",
   "clearDownloads", "clearFormData", "clearLocalStorage"

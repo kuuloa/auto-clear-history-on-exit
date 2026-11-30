@@ -5,8 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
+    /* The toolbar popup sizes its window from the content, so a viewport-based
+       width there collapses the popup to a sliver. Use a fixed width, and only
+       follow the viewport in the settings window or an options tab (popup.js). */
     body {
-      width: min(360px, 100vw);
+      width: 360px;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       font-size: 14px;
       color: #333;
@@ -14,6 +17,7 @@
       max-height: 560px;
       overflow-y: auto;
     }
+    html.fluid-width body { width: min(360px, 100vw); }
     .header {
       background: linear-gradient(135deg, #4285f4, #34a0f4);
       color: #fff;
