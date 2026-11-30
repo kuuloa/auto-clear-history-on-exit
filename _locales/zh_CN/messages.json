@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "通知"
   },
-  "notificationModeLabel": {
-    "message": "自动清除后"
-  },
-  "notificationModeAuto": {
-    "message": "仅前 3 次"
-  },
-  "notificationModeAlways": {
-    "message": "每次"
-  },
-  "notificationModeOff": {
-    "message": "关闭"
+  "notificationToggleLabel": {
+    "message": "每次清除后显示通知"
   },
   "notificationModeNote": {
     "message": "通知会自动关闭。你随时可以在“删除结果”标签页查看结果。"
   },
   "notificationModeSaved": {
     "message": "已保存通知设置"
-  },
-  "desktopNotifAutoLast": {
-    "message": "这是最后一条自动清除通知。你可以在设置中重新开启。"
   }
 }

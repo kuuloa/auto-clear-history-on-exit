@@ -30,8 +30,7 @@ const DEFAULT_SETTINGS = {
   lastSuccessfulClearAt: null,
   lastClearErrorAt: null,
   onboardingCompleted: false,
-  completionNotifications: "auto",
-  autoNotificationsShown: 0,
+  completionNotifications: "always",
   reviewPromptDismissed: false,
   reviewPromptSnoozedUntil: null,
   reviewPromptNegativeUntil: null,
@@ -49,10 +48,9 @@ const REVIEW_PROMPT_MAX_SHOWS = 2;
 const REVIEW_PROMPT_ALARM = "show-review-survey";
 const REPORT_RETENTION_ALARM = "expire-cleanup-reports";
 const CLEAR_NOTIFICATION_PREFIX = "clear-done-";
-// "auto" shows the first few automatic cleanups so people can see the
-// extension working, then stays quiet. Manual results are shown in the popup.
-const NOTIFICATION_MODES = ["auto", "always", "off"];
-const AUTO_NOTIFICATION_LIMIT = 3;
+// Every cleanup shows a notification unless the person turns them off.
+// 2.2.0 had a "first 3 times only" default ("auto"); it now means "always".
+const NOTIFICATION_MODES = ["always", "off"];
 const UNINSTALL_SURVEY_URL = "https://kuuloa.com/auto-clear-history/uninstalled";
 const SETTINGS_WINDOW_IDS_KEY = "settingsWindowIds";
 const SETTINGS_WINDOW = {
@@ -476,22 +474,12 @@ async function showReviewSurveyIfPending() {
 }
 
 // ====== デスクトップ通知 ======
+// Only an explicit "off" silences notifications.
 function normalizeNotificationMode(value) {
-  return NOTIFICATION_MODES.includes(value) ? value : "auto";
+  return value === "off" ? "off" : "always";
 }
 
-function planClearNotification(settings, trigger) {
-  const mode = normalizeNotificationMode(settings.completionNotifications);
-  if (mode === "off") return { show: false };
-  if (mode === "always") return { show: true, last: false, countsTowardLimit: false };
-  if (trigger === "manual") return { show: false };
-  const shown = Number.isSafeInteger(settings.autoNotificationsShown)
-    ? Math.max(0, settings.autoNotificationsShown) : 0;
-  if (shown >= AUTO_NOTIFICATION_LIMIT) return { show: false };
-  return { show: true, last: shown + 1 === AUTO_NOTIFICATION_LIMIT, countsTowardLimit: true, shown };
-}
-
-async function showClearNotification(receipt, { deferred = false, last = false } = {}) {
+async function showClearNotification(receipt, { deferred = false } = {}) {
   const m = chrome.i18n.getMessage;
   const trigger = receipt.trigger;
   const clearedTypes = Array.isArray(receipt.clearedTypeKeys)
@@ -529,9 +517,7 @@ async function showClearNotification(receipt, { deferred = false, last = false }
     ]
   };
 
-  if (last) {
-    notificationOptions.contextMessage = m("desktopNotifAutoLast");
-  } else if (clearedTypeText) {
+  if (clearedTypeText) {
     notificationOptions.contextMessage = m("desktopNotifContext", [clearedTypeText]);
   }
 
@@ -552,20 +538,15 @@ async function deliverPendingClearNotification(receipt, options = {}) {
   if (!receipt || typeof receipt.id !== "string") return false;
 
   try {
-    const settings = await chrome.storage.local.get({
-      completionNotifications: DEFAULT_SETTINGS.completionNotifications,
-      autoNotificationsShown: DEFAULT_SETTINGS.autoNotificationsShown
+    const { completionNotifications } = await chrome.storage.local.get({
+      completionNotifications: DEFAULT_SETTINGS.completionNotifications
     });
-    const plan = planClearNotification(settings, receipt.trigger);
-    if (!plan.show) {
+    if (normalizeNotificationMode(completionNotifications) === "off") {
       await acknowledgeClearNotification(receipt);
       return false;
     }
-    await showClearNotification(receipt, { ...options, last: plan.last });
-    await acknowledgeClearNotification(receipt, {
-      lastNotificationErrorAt: null,
-      ...(plan.countsTowardLimit ? { autoNotificationsShown: plan.shown + 1 } : {})
-    });
+    await showClearNotification(receipt, options);
+    await acknowledgeClearNotification(receipt, { lastNotificationErrorAt: null });
     return true;
   } catch (error) {
     await chrome.storage.local.set({ lastNotificationErrorAt: new Date().toISOString() });
@@ -773,11 +754,11 @@ chrome.runtime.onInstalled.addListener(async () => {
   if (!existing.installDate) {
     toSet.installDate = new Date().toISOString();
   }
-  // Before 2.2.0 every cleanup showed a notification. People who have already
-  // seen the introductory ones should not get them again after updating.
-  if (!("autoNotificationsShown" in existing)) {
-    const previousRuns = Number.isSafeInteger(existing.successfulClearCount) ? existing.successfulClearCount : 0;
-    toSet.autoNotificationsShown = Math.min(Math.max(0, previousRuns), AUTO_NOTIFICATION_LIMIT);
+  // 2.2.0's "first 3 times only" default becomes "every time"; an explicit
+  // "off" is kept.
+  if ("completionNotifications" in existing &&
+      !NOTIFICATION_MODES.includes(existing.completionNotifications)) {
+    toSet.completionNotifications = normalizeNotificationMode(existing.completionNotifications);
   }
   // Chrome 144以降は拡張APIからパスワードを削除できない。
   toSet.clearPasswords = false;

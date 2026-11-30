@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "Notifications"
   },
-  "notificationModeLabel": {
-    "message": "After automatic cleanup"
-  },
-  "notificationModeAuto": {
-    "message": "First 3 times only"
-  },
-  "notificationModeAlways": {
-    "message": "Every time"
-  },
-  "notificationModeOff": {
-    "message": "Off"
+  "notificationToggleLabel": {
+    "message": "Show a notification after each cleanup"
   },
   "notificationModeNote": {
     "message": "Notifications close on their own. You can always check results in the “Results” tab."
   },
   "notificationModeSaved": {
     "message": "Notification setting saved"
-  },
-  "desktopNotifAutoLast": {
-    "message": "This is the last automatic cleanup notification. You can turn them back on in settings."
   }
 }

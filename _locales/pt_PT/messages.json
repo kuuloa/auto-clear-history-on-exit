@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "Notificações"
   },
-  "notificationModeLabel": {
-    "message": "Após a limpeza automática"
-  },
-  "notificationModeAuto": {
-    "message": "Só nas 3 primeiras vezes"
-  },
-  "notificationModeAlways": {
-    "message": "Sempre"
-  },
-  "notificationModeOff": {
-    "message": "Desativadas"
+  "notificationToggleLabel": {
+    "message": "Mostrar notificação após cada limpeza"
   },
   "notificationModeNote": {
     "message": "As notificações fecham-se sozinhas. Pode ver os resultados a qualquer momento no separador \"Resultados\"."
   },
   "notificationModeSaved": {
     "message": "Definição de notificações guardada"
-  },
-  "desktopNotifAutoLast": {
-    "message": "Esta é a última notificação de limpeza automática. Pode reativá-las nas definições."
   }
 }

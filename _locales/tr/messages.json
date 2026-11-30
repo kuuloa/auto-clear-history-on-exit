@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "Bildirimler"
   },
-  "notificationModeLabel": {
-    "message": "Otomatik temizlikten sonra"
-  },
-  "notificationModeAuto": {
-    "message": "Yalnızca ilk 3 kez"
-  },
-  "notificationModeAlways": {
-    "message": "Her seferinde"
-  },
-  "notificationModeOff": {
-    "message": "Kapalı"
+  "notificationToggleLabel": {
+    "message": "Her temizlikten sonra bildirim göster"
   },
   "notificationModeNote": {
     "message": "Bildirimler kendiliğinden kapanır. Sonuçları her zaman \"Sonuçlar\" sekmesinde görebilirsiniz."
   },
   "notificationModeSaved": {
     "message": "Bildirim ayarı kaydedildi"
-  },
-  "desktopNotifAutoLast": {
-    "message": "Bu, son otomatik temizlik bildirimidir. Bildirimleri ayarlardan yeniden açabilirsiniz."
   }
 }

@@ -249,7 +249,6 @@ test("notification failure does not turn a completed deletion into a failure", a
   assert.ok(harness.state.lastClearTime);
   assert.equal(harness.state.lastClearErrorAt, null);
   assert.ok(harness.state.lastNotificationErrorAt);
-  assert.equal(harness.state.autoNotificationsShown, undefined, "a failed notification is not counted as shown");
 });
 
 test("a new session generation is not cleared by an older cleanup", async () => {
@@ -824,35 +823,30 @@ test("the retention alarm prunes records without running cleanup", async () => {
   assert.equal(h.calls.browsingDataRemove.length + h.calls.browsingDataRemoveCookies.length, 0);
 });
 
-test("automatic cleanup shows only the first three notifications by default, and none stay on screen", async () => {
+test("every cleanup shows a notification by default, and none stay on screen", async () => {
   const h = createHarness({ clearHistory: true });
   for (let run = 0; run < 4; run += 1) {
     await h.api.performClear("exit");
     await flushAsyncWork();
   }
-  assert.equal(h.calls.notificationsCreate.length, 3);
-  assert.equal(h.calls.notificationsCreate[0].options.contextMessage, "desktopNotifContext");
-  assert.equal(h.calls.notificationsCreate[2].options.contextMessage, "desktopNotifAutoLast");
+  await h.api.performClear("manual", { ignoreAutomationState: true });
+  await flushAsyncWork();
+  assert.equal(h.calls.notificationsCreate.length, 5);
+  assert.ok(h.calls.notificationsCreate.every(call => call.options.contextMessage === "desktopNotifContext"));
   assert.ok(h.calls.notificationsCreate.every(call => call.options.requireInteraction === false));
-  assert.equal(h.state.autoNotificationsShown, 3);
   assert.equal(h.state.pendingClearNotification, null);
-  assert.equal(h.state.successfulClearCount, 4);
+  assert.equal(h.state.successfulClearCount, 5);
 });
 
-test("manual results stay in the popup unless every-time notifications are chosen", async () => {
-  const quiet = createHarness({ clearHistory: true });
-  await quiet.api.performClear("manual", { ignoreAutomationState: true });
-  await flushAsyncWork();
-  assert.equal(quiet.calls.notificationsCreate.length, 0);
-  assert.equal(quiet.state.pendingClearNotification, null);
-
-  const always = createHarness({ clearHistory: true, completionNotifications: "always", autoNotificationsShown: 3 });
-  for (const trigger of ["manual", "exit"]) {
-    await always.api.performClear(trigger, { ignoreAutomationState: true });
+test("turning notifications off silences exit, startup and manual cleanups", async () => {
+  const h = createHarness({ clearHistory: true, completionNotifications: "off" });
+  for (const trigger of ["exit", "startup", "manual"]) {
+    await h.api.performClear(trigger, { ignoreAutomationState: true });
     await flushAsyncWork();
   }
-  assert.equal(always.calls.notificationsCreate.length, 2);
-  assert.equal(always.state.autoNotificationsShown, 3, "every-time mode does not use the introductory count");
+  assert.equal(h.calls.notificationsCreate.length, 0);
+  assert.equal(h.state.pendingClearNotification, null);
+  assert.equal(h.state.successfulClearCount, 3, "turning notifications off does not stop cleanup");
 });
 
 test("turning notifications off also drops an exit receipt waiting for startup", async () => {
@@ -868,27 +862,32 @@ test("turning notifications off also drops an exit receipt waiting for startup",
   assert.equal(h.state.pendingClearNotification, null);
 });
 
-test("an unknown notification preference falls back to the quiet default", async () => {
-  const h = createHarness({ clearHistory: true, completionNotifications: "loud", autoNotificationsShown: 3 });
-  await h.api.performClear("exit");
-  await flushAsyncWork();
-  assert.equal(h.calls.notificationsCreate.length, 0);
+test("2.2.0's 'first 3 times' and unknown preferences fall back to every time", async () => {
+  for (const value of ["auto", "loud"]) {
+    const h = createHarness({ clearHistory: true, completionNotifications: value, autoNotificationsShown: 3 });
+    await h.api.performClear("exit");
+    await flushAsyncWork();
+    assert.equal(h.calls.notificationsCreate.length, 1, `${value}: notification shown`);
+  }
 });
 
-test("updating keeps people who already saw notifications quiet; new installs see the introduction", async () => {
-  const upgraded = createHarness({ installDate: "2026-07-01T00:00:00.000Z", successfulClearCount: 12, clearHistory: true });
+test("updating moves the 2.2.0 default to every time and keeps an explicit off", async () => {
+  const upgraded = createHarness({ installDate: "2026-07-01T00:00:00.000Z", successfulClearCount: 12,
+    clearHistory: true, completionNotifications: "auto", autoNotificationsShown: 3 });
   await upgraded.events.installed.listeners[0]({ reason: "update" });
-  assert.equal(upgraded.state.autoNotificationsShown, 3);
-  assert.equal(upgraded.state.completionNotifications, "auto");
+  assert.equal(upgraded.state.completionNotifications, "always");
+
+  const fromOlder = createHarness({ installDate: "2026-07-01T00:00:00.000Z", successfulClearCount: 12, clearHistory: true });
+  await fromOlder.events.installed.listeners[0]({ reason: "update" });
+  assert.equal(fromOlder.state.completionNotifications, "always");
 
   const fresh = createHarness({});
   await fresh.events.installed.listeners[0]({ reason: "install" });
-  assert.equal(fresh.state.autoNotificationsShown, 0);
+  assert.equal(fresh.state.completionNotifications, "always");
 
-  const chosen = createHarness({ successfulClearCount: 12, autoNotificationsShown: 1, completionNotifications: "always" });
-  await chosen.events.installed.listeners[0]({ reason: "update" });
-  assert.equal(chosen.state.autoNotificationsShown, 1);
-  assert.equal(chosen.state.completionNotifications, "always");
+  const off = createHarness({ successfulClearCount: 12, completionNotifications: "off" });
+  await off.events.installed.listeners[0]({ reason: "update" });
+  assert.equal(off.state.completionNotifications, "off");
 });
 
 test("the uninstall survey receives only version, language and coarse usage buckets", async () => {

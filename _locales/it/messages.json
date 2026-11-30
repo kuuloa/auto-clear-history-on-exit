@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "Notifiche"
   },
-  "notificationModeLabel": {
-    "message": "Dopo la pulizia automatica"
-  },
-  "notificationModeAuto": {
-    "message": "Solo le prime 3 volte"
-  },
-  "notificationModeAlways": {
-    "message": "Ogni volta"
-  },
-  "notificationModeOff": {
-    "message": "Disattivate"
+  "notificationToggleLabel": {
+    "message": "Mostra una notifica dopo ogni pulizia"
   },
   "notificationModeNote": {
     "message": "Le notifiche si chiudono da sole. I risultati sono sempre disponibili nella scheda «Risultati»."
   },
   "notificationModeSaved": {
     "message": "Impostazione delle notifiche salvata"
-  },
-  "desktopNotifAutoLast": {
-    "message": "Questa è l’ultima notifica della pulizia automatica. Si possono riattivare nelle impostazioni."
   }
 }

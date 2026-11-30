@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "การแจ้งเตือน"
   },
-  "notificationModeLabel": {
-    "message": "หลังล้างข้อมูลอัตโนมัติ"
-  },
-  "notificationModeAuto": {
-    "message": "เฉพาะ 3 ครั้งแรก"
-  },
-  "notificationModeAlways": {
-    "message": "ทุกครั้ง"
-  },
-  "notificationModeOff": {
-    "message": "ปิด"
+  "notificationToggleLabel": {
+    "message": "แสดงการแจ้งเตือนทุกครั้งหลังล้างข้อมูล"
   },
   "notificationModeNote": {
     "message": "การแจ้งเตือนจะปิดเอง คุณดูผลลัพธ์ได้ทุกเมื่อในแท็บ \"ผลลัพธ์\""
   },
   "notificationModeSaved": {
     "message": "บันทึกการตั้งค่าการแจ้งเตือนแล้ว"
-  },
-  "desktopNotifAutoLast": {
-    "message": "นี่คือการแจ้งเตือนการล้างข้อมูลอัตโนมัติครั้งสุดท้าย คุณเปิดอีกครั้งได้ในการตั้งค่า"
   }
 }

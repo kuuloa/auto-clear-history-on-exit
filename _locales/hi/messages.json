@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "सूचनाएँ"
   },
-  "notificationModeLabel": {
-    "message": "अपने-आप सफ़ाई के बाद"
-  },
-  "notificationModeAuto": {
-    "message": "सिर्फ़ पहली 3 बार"
-  },
-  "notificationModeAlways": {
-    "message": "हर बार"
-  },
-  "notificationModeOff": {
-    "message": "बंद"
+  "notificationToggleLabel": {
+    "message": "हर सफ़ाई के बाद सूचना दिखाएँ"
   },
   "notificationModeNote": {
     "message": "सूचनाएँ अपने-आप बंद हो जाती हैं। नतीजे आप कभी भी \"नतीजे\" टैब में देख सकते हैं।"
   },
   "notificationModeSaved": {
     "message": "सूचना सेटिंग सहेजी गई"
-  },
-  "desktopNotifAutoLast": {
-    "message": "यह अपने-आप सफ़ाई की आख़िरी सूचना है। आप सेटिंग में इन्हें फिर से चालू कर सकते हैं।"
   }
 }

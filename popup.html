@@ -205,11 +205,6 @@
       line-height: 1.45;
     }
     .option-label { flex: 1; font-size: 13px; }
-    .option-select {
-      max-width: 55%; margin-inline-start: 8px; padding: 4px 6px;
-      border: 1px solid #c9d1da; border-radius: 6px; background: #fff;
-      color: #263238; font-size: 12px;
-    }
     .option-hint {
       margin: 0 16px; padding: 2px 0 8px;
       color: #6f7780; font-size: 10px; line-height: 1.45;
@@ -509,12 +504,8 @@
     <div class="section">
       <div class="section-title" data-i18n="sectionNotifications"></div>
       <div class="option">
-        <label class="option-label" for="completionNotifications" data-i18n="notificationModeLabel"></label>
-        <select id="completionNotifications" class="option-select">
-          <option value="auto" data-i18n="notificationModeAuto"></option>
-          <option value="always" data-i18n="notificationModeAlways"></option>
-          <option value="off" data-i18n="notificationModeOff"></option>
-        </select>
+        <label class="option-label" for="completionNotifications" data-i18n="notificationToggleLabel"></label>
+        <label class="switch"><input type="checkbox" id="completionNotifications"><span class="slider"></span></label>
       </div>
       <div class="option-hint" data-i18n="notificationModeNote"></div>
     </div>

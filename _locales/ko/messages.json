@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "알림"
   },
-  "notificationModeLabel": {
-    "message": "자동 삭제 후"
-  },
-  "notificationModeAuto": {
-    "message": "처음 3번만"
-  },
-  "notificationModeAlways": {
-    "message": "매번"
-  },
-  "notificationModeOff": {
-    "message": "끄기"
+  "notificationToggleLabel": {
+    "message": "삭제할 때마다 알림 표시"
   },
   "notificationModeNote": {
     "message": "알림은 자동으로 닫힙니다. 결과는 언제든지 '삭제 결과' 탭에서 확인할 수 있습니다."
   },
   "notificationModeSaved": {
     "message": "알림 설정을 저장했습니다"
-  },
-  "desktopNotifAutoLast": {
-    "message": "자동 삭제 알림은 이번이 마지막입니다. 설정에서 다시 켤 수 있습니다."
   }
 }

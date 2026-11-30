@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "Thông báo"
   },
-  "notificationModeLabel": {
-    "message": "Sau khi tự động xóa"
-  },
-  "notificationModeAuto": {
-    "message": "Chỉ 3 lần đầu"
-  },
-  "notificationModeAlways": {
-    "message": "Mọi lần"
-  },
-  "notificationModeOff": {
-    "message": "Tắt"
+  "notificationToggleLabel": {
+    "message": "Hiện thông báo sau mỗi lần xóa"
   },
   "notificationModeNote": {
     "message": "Thông báo sẽ tự đóng. Bạn luôn có thể xem kết quả trong thẻ \"Kết quả\"."
   },
   "notificationModeSaved": {
     "message": "Đã lưu cài đặt thông báo"
-  },
-  "desktopNotifAutoLast": {
-    "message": "Đây là thông báo tự động xóa cuối cùng. Bạn có thể bật lại trong cài đặt."
   }
 }

@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "Meldingen"
   },
-  "notificationModeLabel": {
-    "message": "Na automatisch opschonen"
-  },
-  "notificationModeAuto": {
-    "message": "Alleen de eerste 3 keer"
-  },
-  "notificationModeAlways": {
-    "message": "Elke keer"
-  },
-  "notificationModeOff": {
-    "message": "Uit"
+  "notificationToggleLabel": {
+    "message": "Melding tonen na elke opschoning"
   },
   "notificationModeNote": {
     "message": "Meldingen sluiten vanzelf. U vindt de resultaten altijd op het tabblad ‘Resultaten’."
   },
   "notificationModeSaved": {
     "message": "Meldingsinstelling opgeslagen"
-  },
-  "desktopNotifAutoLast": {
-    "message": "Dit is de laatste melding over automatisch opschonen. U kunt meldingen weer inschakelen in de instellingen."
   }
 }

@@ -171,16 +171,14 @@ function setupToggleListeners() {
 
 // Notification preference is not a deletion setting: it applies immediately,
 // like the enable switch, and never enters the review-and-save draft.
-const NOTIFICATION_MODES = ["auto", "always", "off"];
-
+// Notifications are shown after every cleanup unless switched off.
 async function setupNotificationMode() {
-  const select = document.getElementById("completionNotifications");
-  if (!select) return;
-  const { completionNotifications } = await chrome.storage.local.get({ completionNotifications: "auto" });
-  select.value = NOTIFICATION_MODES.includes(completionNotifications) ? completionNotifications : "auto";
-  select.addEventListener("change", async () => {
-    if (!NOTIFICATION_MODES.includes(select.value)) return;
-    await chrome.storage.local.set({ completionNotifications: select.value });
+  const toggle = document.getElementById("completionNotifications");
+  if (!toggle) return;
+  const { completionNotifications } = await chrome.storage.local.get({ completionNotifications: "always" });
+  toggle.checked = completionNotifications !== "off";
+  toggle.addEventListener("change", async () => {
+    await chrome.storage.local.set({ completionNotifications: toggle.checked ? "always" : "off" });
     showStatus("notificationModeSaved");
   });
 }

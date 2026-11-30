@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "通知"
   },
-  "notificationModeLabel": {
-    "message": "自動削除のあと"
-  },
-  "notificationModeAuto": {
-    "message": "最初の3回だけ表示"
-  },
-  "notificationModeAlways": {
-    "message": "毎回表示"
-  },
-  "notificationModeOff": {
-    "message": "表示しない"
+  "notificationToggleLabel": {
+    "message": "削除のたびに通知を表示"
   },
   "notificationModeNote": {
     "message": "通知はしばらくすると自動で消えます。結果はいつでも「削除結果」タブで確認できます。"
   },
   "notificationModeSaved": {
     "message": "通知の設定を保存しました"
-  },
-  "desktopNotifAutoLast": {
-    "message": "自動削除の通知はこれで最後です。設定からいつでも再び表示できます。"
   }
 }

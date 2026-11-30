@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "Benachrichtigungen"
   },
-  "notificationModeLabel": {
-    "message": "Nach automatischer Bereinigung"
-  },
-  "notificationModeAuto": {
-    "message": "Nur die ersten 3 Male"
-  },
-  "notificationModeAlways": {
-    "message": "Jedes Mal"
-  },
-  "notificationModeOff": {
-    "message": "Aus"
+  "notificationToggleLabel": {
+    "message": "Nach jeder Bereinigung benachrichtigen"
   },
   "notificationModeNote": {
     "message": "Benachrichtigungen schließen sich von selbst. Ergebnisse finden Sie jederzeit im Tab „Ergebnisse“."
   },
   "notificationModeSaved": {
     "message": "Benachrichtigungseinstellung gespeichert"
-  },
-  "desktopNotifAutoLast": {
-    "message": "Dies ist die letzte Benachrichtigung zur automatischen Bereinigung. In den Einstellungen können Sie sie wieder aktivieren."
   }
 }

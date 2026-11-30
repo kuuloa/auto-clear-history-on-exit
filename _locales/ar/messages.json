@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "الإشعارات"
   },
-  "notificationModeLabel": {
-    "message": "بعد المسح التلقائي"
-  },
-  "notificationModeAuto": {
-    "message": "أول 3 مرات فقط"
-  },
-  "notificationModeAlways": {
-    "message": "في كل مرة"
-  },
-  "notificationModeOff": {
-    "message": "إيقاف"
+  "notificationToggleLabel": {
+    "message": "إظهار إشعار بعد كل عملية مسح"
   },
   "notificationModeNote": {
     "message": "تُغلق الإشعارات تلقائيًا. يمكنك دائمًا مراجعة النتائج في علامة التبويب \"النتائج\"."
   },
   "notificationModeSaved": {
     "message": "تم حفظ إعداد الإشعارات"
-  },
-  "desktopNotifAutoLast": {
-    "message": "هذا آخر إشعار للمسح التلقائي. يمكنك إعادة تفعيل الإشعارات من الإعدادات."
   }
 }

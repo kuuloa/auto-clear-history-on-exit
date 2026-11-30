@@ -70,6 +70,16 @@ version in `manifest.json`. `npm run release` runs the unit and syntax checks,
 then rebuilds that archive. Run the browser smoke test separately before release.
 The archive excludes development dependencies, tests, and documentation.
 
+## 2.2.1
+
+- The toolbar popup no longer collapses to a narrow strip. Since 2.1.0 its
+  width followed the viewport, which Chrome sizes from the popup content; the
+  popup now has a fixed width, and only the settings window and options tab
+  follow the viewport.
+- Notifications are shown after every cleanup again, as before 2.2.0, with a
+  single on/off switch under **Notifications**. 2.2.0's *First 3 times only*
+  default becomes *on*; people who chose *Off* stay off.
+
 ## 2.2.0
 
 - Completion notifications no longer stay on screen until clicked. A new

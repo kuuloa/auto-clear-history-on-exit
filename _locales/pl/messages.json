@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "Powiadomienia"
   },
-  "notificationModeLabel": {
-    "message": "Po automatycznym czyszczeniu"
-  },
-  "notificationModeAuto": {
-    "message": "Tylko pierwsze 3 razy"
-  },
-  "notificationModeAlways": {
-    "message": "Za każdym razem"
-  },
-  "notificationModeOff": {
-    "message": "Wyłączone"
+  "notificationToggleLabel": {
+    "message": "Pokazuj powiadomienie po każdym czyszczeniu"
   },
   "notificationModeNote": {
     "message": "Powiadomienia zamykają się same. Wyniki zawsze znajdziesz na karcie „Wyniki”."
   },
   "notificationModeSaved": {
     "message": "Zapisano ustawienie powiadomień"
-  },
-  "desktopNotifAutoLast": {
-    "message": "To ostatnie powiadomienie o automatycznym czyszczeniu. Możesz je ponownie włączyć w ustawieniach."
   }
 }

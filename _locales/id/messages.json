@@ -568,25 +568,13 @@
   "sectionNotifications": {
     "message": "Notifikasi"
   },
-  "notificationModeLabel": {
-    "message": "Setelah pembersihan otomatis"
-  },
-  "notificationModeAuto": {
-    "message": "Hanya 3 kali pertama"
-  },
-  "notificationModeAlways": {
-    "message": "Setiap kali"
-  },
-  "notificationModeOff": {
-    "message": "Nonaktif"
+  "notificationToggleLabel": {
+    "message": "Tampilkan notifikasi setiap selesai pembersihan"
   },
   "notificationModeNote": {
     "message": "Notifikasi akan tertutup sendiri. Anda selalu dapat melihat hasilnya di tab \"Hasil\"."
   },
   "notificationModeSaved": {
     "message": "Setelan notifikasi disimpan"
-  },
-  "desktopNotifAutoLast": {
-    "message": "Ini notifikasi pembersihan otomatis yang terakhir. Anda dapat mengaktifkannya lagi di setelan."
   }
 }

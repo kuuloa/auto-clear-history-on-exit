@@ -176,7 +176,7 @@ try {
     await localized.goto(`chrome-extension://${id}/popup.html`);
     await localized.waitForFunction(() => document.querySelectorAll("[data-service]").length === 2);
     assert.equal(await localized.locator("#enabled").isChecked(), false, `${locale}: saved automation preference`);
-    assert.equal(await localized.locator("#completionNotifications").inputValue(), "auto", `${locale}: notification default`);
+    assert.equal(await localized.locator("#completionNotifications").isChecked(), true, `${locale}: notification default`);
     const basicOverflow = await localized.evaluate(() => document.body.scrollWidth > document.body.clientWidth + 1);
     assert.equal(basicOverflow, false, `${locale}: basic tab horizontal overflow`);
     if (["en", "ja", "ar", "de", "hi", "th"].includes(locale)) await localized.screenshot({ path: path.join(artifacts, `basic-${locale}.png`), fullPage: true, animations: "disabled" });
@@ -201,14 +201,15 @@ try {
   });
   const notificationsUi = await context.newPage();
   await notificationsUi.goto(`chrome-extension://${id}/popup.html`);
-  await notificationsUi.locator("#completionNotifications").selectOption("off");
+  // Click the visible slider, as a person would; the checkbox itself is hidden.
+  await notificationsUi.locator("label.switch:has(#completionNotifications)").click();
+  assert.equal(await notificationsUi.locator("#completionNotifications").isChecked(), false);
   await waitForState(() => worker.evaluate(async () => (await chrome.storage.local.get("completionNotifications")).completionNotifications === "off"));
   assert.equal(await notificationsUi.locator("#saveBar").isHidden(), true, "notification preference must not create an unsaved draft");
   assert.deepEqual(await worker.evaluate(async () => {
     const state = await chrome.storage.local.get(null);
     return { token: CleanupCore.settingsToken(state), revision: state.settingsRevision };
   }), deletionStateBefore);
-  assert.equal(await worker.evaluate(async () => (await chrome.storage.local.get("autoNotificationsShown")).autoNotificationsShown), 0);
   // Exercise the actual final-window event, with the same native deletion plan.
   await seedFixtures();
   await worker.evaluate(async () => chrome.storage.local.set({ enabled: true, paused: false }));
@@ -220,8 +221,8 @@ try {
   const exitReport = await worker.evaluate(async () => (await chrome.storage.local.get("lastCleanupReport")).lastCleanupReport);
   assert.equal(exitReport.items.find(item => item.type === "cookies").protectionApplied, true);
   assert.equal(exitReport.items.find(item => item.type === "localStorage").protectionApplied, true);
-  const quietState = await worker.evaluate(async () => chrome.storage.local.get(["autoNotificationsShown", "pendingClearNotification"]));
-  assert.equal(quietState.autoNotificationsShown, 0, "notifications off: exit cleanup shows nothing");
+  const quietState = await worker.evaluate(async () => chrome.storage.local.get(["completionNotifications", "pendingClearNotification"]));
+  assert.equal(quietState.completionNotifications, "off", "notifications off survives the exit cleanup");
   assert.equal(quietState.pendingClearNotification, null, "notifications off: no receipt waits for startup");
   await worker.evaluate(async () => chrome.storage.local.set({ enabled: false }));
   assert.deepEqual(errors, []);
